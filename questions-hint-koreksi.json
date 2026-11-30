@@ -1,0 +1,1139 @@
+{
+  "subjects": [
+    {
+      "id": "pkn",
+      "name": "Pendidikan Pancasila",
+      "short": "PKN",
+      "duration": 60,
+      "questions": [
+        {
+          "q": "Aturan dalam keluarga dibuat agar kehidupan di rumah menjadi ....",
+          "options": [
+            "Berantakan",
+            "Tertib dan teratur",
+            "Tidak nyaman"
+          ],
+          "answer": 1,
+          "hint": "B. Tertib dan teratur",
+          "explanation": "Jawaban yang tepat adalah Tertib dan teratur. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Setelah bangun tidur, sebaiknya kita ....",
+          "options": [
+            "Membiarkan tempat tidur berantakan",
+            "Langsung bermain",
+            "Membersihkan dan merapikan tempat tidur"
+          ],
+          "answer": 2,
+          "hint": "C. Membersihkan dan merapikan tempat tidur",
+          "explanation": "Jawaban yang tepat adalah Membersihkan dan merapikan tempat tidur. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Ibu sedang memasak. Ayah meminta kita menyapu lantai. Sikap yang tepat adalah ....",
+          "options": [
+            "Berpura-pura tidak mendengar",
+            "Segera melaksanakan perintah ayah",
+            "Menyuruh adik melakukannya"
+          ],
+          "answer": 1,
+          "hint": "B. Segera melaksanakan perintah ayah",
+          "explanation": "Jawaban yang tepat adalah Segera melaksanakan perintah ayah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Sebelum pergi bermain ke rumah teman, kita harus ....",
+          "options": [
+            "Langsung pergi",
+            "Bersembunyi dari orang tua",
+            "Meminta izin kepada orang tua"
+          ],
+          "answer": 2,
+          "hint": "C. Meminta izin kepada orang tua",
+          "explanation": "Jawaban yang tepat adalah Meminta izin kepada orang tua. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Ketika melewati orang tua yang sedang duduk, sebaiknya kita mengucapkan ....",
+          "options": [
+            "Selamat tinggal",
+            "Permisi",
+            "Terima kasih"
+          ],
+          "answer": 1,
+          "hint": "B. Permisi",
+          "explanation": "Jawaban yang tepat adalah Permisi. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Contoh sikap sopan kepada orang tua adalah ....",
+          "options": [
+            "Membentak ketika dinasihati",
+            "Berbicara dengan suara keras",
+            "Berkata dengan baik dan lembut"
+          ],
+          "answer": 2,
+          "hint": "C. Berkata dengan baik dan lembut",
+          "explanation": "Jawaban yang tepat adalah Berkata dengan baik dan lembut. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Ketika ibu memberikan nasihat, sikap kita sebaiknya ....",
+          "options": [
+            "Mengabaikannya",
+            "Mendengarkan dengan baik",
+            "Menutup telinga"
+          ],
+          "answer": 1,
+          "hint": "B. Mendengarkan dengan baik",
+          "explanation": "Jawaban yang tepat adalah Mendengarkan dengan baik. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Agar kegiatan belajar teratur, kita sebaiknya ....",
+          "options": [
+            "Belajar hanya ketika ingin",
+            "Bermain sepanjang hari",
+            "Membuat jadwal belajar"
+          ],
+          "answer": 2,
+          "hint": "C. Membuat jadwal belajar",
+          "explanation": "Jawaban yang tepat adalah Membuat jadwal belajar. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Sebelum mulai belajar, kita sebaiknya ....",
+          "options": [
+            "Menonton televisi",
+            "Membaca doa",
+            "Mengganggu teman"
+          ],
+          "answer": 1,
+          "hint": "B. Membaca doa",
+          "explanation": "Jawaban yang tepat adalah Membaca doa. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Agar tidak mengganggu waktu belajar, penggunaan HP dan televisi harus ....",
+          "options": [
+            "Diperbanyak",
+            "Digunakan sepanjang hari",
+            "Dibatasi"
+          ],
+          "answer": 2,
+          "hint": "C. Dibatasi",
+          "explanation": "Jawaban yang tepat adalah Dibatasi. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Saat makan bersama keluarga, sikap yang benar adalah ....",
+          "options": [
+            "Makan sambil berlari",
+            "Makan sambil duduk",
+            "Makan sambil bermain"
+          ],
+          "answer": 1,
+          "hint": "B. Makan sambil duduk",
+          "explanation": "Jawaban yang tepat adalah Makan sambil duduk. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Saat makan, kita dianjurkan menggunakan tangan ....",
+          "options": [
+            "Kiri",
+            "Kedua tangan bergantian",
+            "Kanan"
+          ],
+          "answer": 2,
+          "hint": "C. Kanan",
+          "explanation": "Jawaban yang tepat adalah Kanan. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Sebelum makan, kita sebaiknya ....",
+          "options": [
+            "Langsung mengambil makanan",
+            "Berdoa terlebih dahulu",
+            "Bermain terlebih dahulu"
+          ],
+          "answer": 1,
+          "hint": "B. Berdoa terlebih dahulu",
+          "explanation": "Jawaban yang tepat adalah Berdoa terlebih dahulu. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Saat sedang makan, sebaiknya kita tidak ....",
+          "options": [
+            "Mengunyah makanan",
+            "Duduk dengan tenang",
+            "Berbicara dengan mulut penuh"
+          ],
+          "answer": 2,
+          "hint": "C. Berbicara dengan mulut penuh",
+          "explanation": "Jawaban yang tepat adalah Berbicara dengan mulut penuh. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Adik sedang kesulitan mengambil mainan. Sikap yang baik adalah ....",
+          "options": [
+            "Membiarkannya",
+            "Mengejeknya",
+            "Membantu adik"
+          ],
+          "answer": 2,
+          "hint": "C. Membantu adik",
+          "explanation": "Jawaban yang tepat adalah Membantu adik. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Kakak sedang memberikan nasihat kepada kita. Sebaiknya kita ....",
+          "options": [
+            "Membantah dengan kasar",
+            "Mendengarkan nasihat kakak",
+            "Pergi meninggalkannya"
+          ],
+          "answer": 1,
+          "hint": "B. Mendengarkan nasihat kakak",
+          "explanation": "Jawaban yang tepat adalah Mendengarkan nasihat kakak. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Setelah selesai bermain, mainan sebaiknya ....",
+          "options": [
+            "Dibiarkan berserakan",
+            "Disembunyikan di bawah tempat tidur",
+            "Dirapikan kembali"
+          ],
+          "answer": 2,
+          "hint": "C. Dirapikan kembali",
+          "explanation": "Jawaban yang tepat adalah Dirapikan kembali. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Ketika bermain bersama adik, kita harus ....",
+          "options": [
+            "Menguasai semua mainan",
+            "Merebut mainannya",
+            "Berbagi mainan"
+          ],
+          "answer": 2,
+          "hint": "C. Berbagi mainan",
+          "explanation": "Jawaban yang tepat adalah Berbagi mainan. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Jika memiliki kakak atau adik, sebaiknya kita saling ....",
+          "options": [
+            "Bertengkar",
+            "Mengejek",
+            "Menyayangi"
+          ],
+          "answer": 2,
+          "hint": "C. Menyayangi",
+          "explanation": "Jawaban yang tepat adalah Menyayangi. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Contoh aturan menjaga kebersihan rumah adalah ....",
+          "options": [
+            "Membuang sampah di lantai",
+            "Membiarkan kamar kotor",
+            "Membuang sampah pada tempatnya"
+          ],
+          "answer": 2,
+          "hint": "C. Membuang sampah pada tempatnya",
+          "explanation": "Jawaban yang tepat adalah Membuang sampah pada tempatnya. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Dasar negara Indonesia adalah ....",
+          "options": [
+            "Undang-Undang",
+            "Pancasila",
+            "Peraturan sekolah"
+          ],
+          "answer": 1,
+          "hint": "B. Pancasila",
+          "explanation": "Jawaban yang tepat adalah Pancasila. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Pancasila terdiri atas ... sila.",
+          "options": [
+            "Tiga",
+            "Empat",
+            "Lima"
+          ],
+          "answer": 2,
+          "hint": "C. Lima",
+          "explanation": "Jawaban yang tepat adalah Lima. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Lambang negara Indonesia adalah ....",
+          "options": [
+            "Pohon beringin",
+            "Burung merpati",
+            "Burung Garuda"
+          ],
+          "answer": 2,
+          "hint": "C. Burung Garuda",
+          "explanation": "Jawaban yang tepat adalah Burung Garuda. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Semboyan pada pita yang dicengkeram Garuda Pancasila adalah ....",
+          "options": [
+            "Tut Wuri Handayani",
+            "Bhinneka Tunggal Ika",
+            "Indonesia Raya"
+          ],
+          "answer": 1,
+          "hint": "B. Bhinneka Tunggal Ika",
+          "explanation": "Jawaban yang tepat adalah Bhinneka Tunggal Ika. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Jumlah bulu pada masing-masing sayap burung Garuda adalah ....",
+          "options": [
+            "8 helai",
+            "17 helai",
+            "45 helai"
+          ],
+          "answer": 1,
+          "hint": "B. 17 helai",
+          "explanation": "Jawaban yang tepat adalah 17 helai. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Jumlah bulu pada ekor burung Garuda adalah ....",
+          "options": [
+            "8 helai",
+            "17 helai",
+            "19 helai"
+          ],
+          "answer": 0,
+          "hint": "A. 8 helai",
+          "explanation": "Jawaban yang tepat adalah 8 helai. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Jumlah bulu pada leher burung Garuda adalah ....",
+          "options": [
+            "17 helai",
+            "8 helai",
+            "45 helai"
+          ],
+          "answer": 2,
+          "hint": "C. 45 helai",
+          "explanation": "Jawaban yang tepat adalah 45 helai. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Tokoh yang menyampaikan pidato tentang dasar negara pada 1 Juni 1945 adalah ....",
+          "options": [
+            "Mohammad Hatta",
+            "Ir. Soekarno",
+            "Ki Hajar Dewantara"
+          ],
+          "answer": 1,
+          "hint": "B. Ir. Soekarno",
+          "explanation": "Jawaban yang tepat adalah Ir. Soekarno. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Salah satu tokoh yang mengusulkan dasar negara dalam sidang BPUPKI adalah ....",
+          "options": [
+            "R.A. Kartini",
+            "Pattimura",
+            "Mohammad Yamin"
+          ],
+          "answer": 2,
+          "hint": "C. Mohammad Yamin",
+          "explanation": "Jawaban yang tepat adalah Mohammad Yamin. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Tokoh lain yang mengusulkan rumusan dasar negara dalam sidang BPUPKI adalah ....",
+          "options": [
+            "Soepomo",
+            "Jenderal Sudirman",
+            "Cut Nyak Dien"
+          ],
+          "answer": 0,
+          "hint": "A. Soepomo",
+          "explanation": "Jawaban yang tepat adalah Soepomo. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Lambang sila pertama Pancasila adalah ....",
+          "options": [
+            "Rantai",
+            "Pohon beringin",
+            "Bintang"
+          ],
+          "answer": 2,
+          "hint": "C. Bintang",
+          "explanation": "Jawaban yang tepat adalah Bintang. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Bunyi sila pertama Pancasila adalah ....",
+          "options": [
+            "Kemanusiaan yang Adil dan Beradab",
+            "Ketuhanan Yang Maha Esa",
+            "Persatuan Indonesia"
+          ],
+          "answer": 1,
+          "hint": "B. Ketuhanan Yang Maha Esa",
+          "explanation": "Jawaban yang tepat adalah Ketuhanan Yang Maha Esa. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Lambang sila kedua Pancasila adalah ....",
+          "options": [
+            "Kepala banteng",
+            "Padi dan kapas",
+            "Rantai"
+          ],
+          "answer": 2,
+          "hint": "C. Rantai",
+          "explanation": "Jawaban yang tepat adalah Rantai. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Bunyi sila ketiga Pancasila adalah ....",
+          "options": [
+            "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+            "Persatuan Indonesia",
+            "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+          ],
+          "answer": 1,
+          "hint": "B. Persatuan Indonesia",
+          "explanation": "Jawaban yang tepat adalah Persatuan Indonesia. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Pohon beringin merupakan lambang sila ke ....",
+          "options": [
+            "Tiga",
+            "Dua",
+            "Lima"
+          ],
+          "answer": 0,
+          "hint": "A. Tiga",
+          "explanation": "Jawaban yang tepat adalah Tiga. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Lambang sila keempat Pancasila adalah ....",
+          "options": [
+            "Bintang",
+            "Kepala banteng",
+            "Rantai"
+          ],
+          "answer": 1,
+          "hint": "B. Kepala banteng",
+          "explanation": "Jawaban yang tepat adalah Kepala banteng. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Bunyi sila kelima Pancasila adalah ....",
+          "options": [
+            "Persatuan Indonesia",
+            "Ketuhanan Yang Maha Esa",
+            "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+          ],
+          "answer": 2,
+          "hint": "C. Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+          "explanation": "Jawaban yang tepat adalah Keadilan Sosial bagi Seluruh Rakyat Indonesia. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Membantu teman yang mengalami kesulitan merupakan contoh pengamalan sila ....",
+          "options": [
+            "Pertama",
+            "Kedua",
+            "Kelima"
+          ],
+          "answer": 1,
+          "hint": "B. Kedua",
+          "explanation": "Jawaban yang tepat adalah Kedua. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Bermusyawarah menentukan ketua kelas merupakan contoh pengamalan sila ....",
+          "options": [
+            "Kedua",
+            "Ketiga",
+            "Keempat"
+          ],
+          "answer": 2,
+          "hint": "C. Keempat",
+          "explanation": "Jawaban yang tepat adalah Keempat. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Membagi tugas piket secara adil merupakan contoh pengamalan sila ....",
+          "options": [
+            "Pertama",
+            "Keempat",
+            "Kelima"
+          ],
+          "answer": 2,
+          "hint": "C. Kelima",
+          "explanation": "Jawaban yang tepat adalah Kelima. Ingat kembali materi ini agar semakin mudah memahaminya."
+        }
+      ],
+      "fill": [
+        {
+          "q": "Aturan dalam keluarga harus kita ... agar kehidupan menjadi tertib.",
+          "answers": [
+            "Patuhi",
+            "Taati"
+          ],
+          "hint": "Patuhi",
+          "explanation": "Contoh jawaban yang tepat: Patuhi. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Sebelum bepergian, kita harus meminta ... kepada orang tua.",
+          "answers": [
+            "Izin"
+          ],
+          "hint": "Izin",
+          "explanation": "Contoh jawaban yang tepat: Izin. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Setelah selesai bermain, mainan harus ... kembali.",
+          "answers": [
+            "Dirapikan",
+            "Dirapikan kembali"
+          ],
+          "hint": "Dirapikan",
+          "explanation": "Contoh jawaban yang tepat: Dirapikan. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Sebelum dan sesudah makan, kita dianjurkan membaca ....",
+          "answers": [
+            "Doa"
+          ],
+          "hint": "Doa",
+          "explanation": "Contoh jawaban yang tepat: Doa. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Dasar negara Indonesia adalah ....",
+          "answers": [
+            "Pancasila"
+          ],
+          "hint": "Pancasila",
+          "explanation": "Contoh jawaban yang tepat: Pancasila. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Lambang negara Indonesia adalah ....",
+          "answers": [
+            "Garuda Pancasila",
+            "Burung Garuda"
+          ],
+          "hint": "Garuda Pancasila",
+          "explanation": "Contoh jawaban yang tepat: Garuda Pancasila. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Jumlah bulu pada leher burung Garuda adalah ... helai.",
+          "answers": [
+            "45"
+          ],
+          "hint": "45",
+          "explanation": "Contoh jawaban yang tepat: 45. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Tokoh yang menyampaikan pidato tentang dasar negara pada 1 Juni 1945 adalah ....",
+          "answers": [
+            "Ir. Soekarno",
+            "Soekarno"
+          ],
+          "hint": "Ir. Soekarno",
+          "explanation": "Contoh jawaban yang tepat: Ir. Soekarno. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Lambang sila ketiga Pancasila adalah ....",
+          "answers": [
+            "Pohon beringin"
+          ],
+          "hint": "Pohon beringin",
+          "explanation": "Contoh jawaban yang tepat: Pohon beringin. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Bunyi sila kedua Pancasila adalah ....",
+          "answers": [
+            "Kemanusiaan yang Adil dan Beradab"
+          ],
+          "hint": "Kemanusiaan yang Adil dan Beradab",
+          "explanation": "Contoh jawaban yang tepat: Kemanusiaan yang Adil dan Beradab. Pelajari kembali materi terkait."
+        }
+      ]
+    },
+    {
+      "id": "qh",
+      "name": "Al-Qur'an Hadis",
+      "short": "Qur'an Hadis",
+      "duration": 60,
+      "questions": [
+        {
+          "q": "Surah Al-Lahab diturunkan di kota ....",
+          "options": [
+            "Madinah",
+            "Makkah",
+            "Mesir"
+          ],
+          "answer": 1,
+          "hint": "B. Makkah",
+          "explanation": "Jawaban yang tepat adalah Makkah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah Al-Lahab diawali dengan lafaz ....",
+          "options": [
+            "قُلْ هُوَ اللّٰهُ أَحَدٌ",
+            "تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ",
+            "إِذَا جَاءَ نَصْرُ اللّٰهِ"
+          ],
+          "answer": 1,
+          "hint": "B. تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ",
+          "explanation": "Jawaban yang tepat adalah تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah Al-Lahab merupakan surah ke-... dalam Al-Qur'an.",
+          "options": [
+            "110",
+            "111",
+            "112"
+          ],
+          "answer": 1,
+          "hint": "B. 111",
+          "explanation": "Jawaban yang tepat adalah 111. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah Al-Lahab terdiri atas ... ayat.",
+          "options": [
+            "3 ayat",
+            "4 ayat",
+            "5 ayat"
+          ],
+          "answer": 2,
+          "hint": "C. 5 ayat",
+          "explanation": "Jawaban yang tepat adalah 5 ayat. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Arti lafaz لَهَبٍ adalah ....",
+          "options": [
+            "Air",
+            "Api yang menyala",
+            "Angin"
+          ],
+          "answer": 1,
+          "hint": "B. Api yang menyala",
+          "explanation": "Jawaban yang tepat adalah Api yang menyala. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Abu Lahab adalah paman dari ....",
+          "options": [
+            "Nabi Ibrahim a.s.",
+            "Nabi Muhammad saw.",
+            "Nabi Musa a.s."
+          ],
+          "answer": 1,
+          "hint": "B. Nabi Muhammad saw.",
+          "explanation": "Jawaban yang tepat adalah Nabi Muhammad saw.. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Nama asli Abu Lahab adalah ....",
+          "options": [
+            "Abdul Uzza bin Abdul Muthalib",
+            "Abu Bakar",
+            "Abdullah bin Umar"
+          ],
+          "answer": 0,
+          "hint": "A. Abdul Uzza bin Abdul Muthalib",
+          "explanation": "Jawaban yang tepat adalah Abdul Uzza bin Abdul Muthalib. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Abu Lahab mendapat julukan tersebut karena wajahnya ....",
+          "options": [
+            "Putih seperti kapas",
+            "Kemerahan seperti nyala api",
+            "Hitam seperti arang"
+          ],
+          "answer": 1,
+          "hint": "B. Kemerahan seperti nyala api",
+          "explanation": "Jawaban yang tepat adalah Kemerahan seperti nyala api. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Pekerjaan Abu Lahab adalah ....",
+          "options": [
+            "Petani",
+            "Nelayan",
+            "Pedagang"
+          ],
+          "answer": 2,
+          "hint": "C. Pedagang",
+          "explanation": "Jawaban yang tepat adalah Pedagang. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Nama istri Abu Lahab adalah ....",
+          "options": [
+            "Khadijah",
+            "Arwa binti Harb",
+            "Aisyah"
+          ],
+          "answer": 1,
+          "hint": "B. Arwa binti Harb",
+          "explanation": "Jawaban yang tepat adalah Arwa binti Harb. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Istri Abu Lahab dikenal dengan julukan ....",
+          "options": [
+            "Ummu Salamah",
+            "Ummu Jamil",
+            "Ummu Aiman"
+          ],
+          "answer": 1,
+          "hint": "B. Ummu Jamil",
+          "explanation": "Jawaban yang tepat adalah Ummu Jamil. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Arti julukan Ummu Jamil adalah ....",
+          "options": [
+            "Ibu Kebaikan",
+            "Ibu Kecantikan",
+            "Ibu Kebahagiaan"
+          ],
+          "answer": 1,
+          "hint": "B. Ibu Kecantikan",
+          "explanation": "Jawaban yang tepat adalah Ibu Kecantikan. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Julukan Ummu Jamil berarti ....",
+          "options": [
+            "Ibu Kecantikan",
+            "Ibu Pedagang",
+            "Ibu Pemimpin"
+          ],
+          "answer": 0,
+          "hint": "A. Ibu Kecantikan",
+          "explanation": "Jawaban yang tepat adalah Ibu Kecantikan. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Abu Lahab dan istrinya menentang dakwah ....",
+          "options": [
+            "Nabi Isa a.s.",
+            "Nabi Muhammad saw.",
+            "Nabi Musa a.s."
+          ],
+          "answer": 1,
+          "hint": "B. Nabi Muhammad saw.",
+          "explanation": "Jawaban yang tepat adalah Nabi Muhammad saw.. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Istri Abu Lahab dikenal suka ....",
+          "options": [
+            "Membantu Rasulullah",
+            "Mengganggu Rasulullah",
+            "Menolong kaum muslimin"
+          ],
+          "answer": 1,
+          "hint": "B. Mengganggu Rasulullah",
+          "explanation": "Jawaban yang tepat adalah Mengganggu Rasulullah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Arti lafaz وَتَبَّ adalah ....",
+          "options": [
+            "Beruntunglah",
+            "Binasalah",
+            "Bersyukurlah"
+          ],
+          "answer": 1,
+          "hint": "B. Binasalah",
+          "explanation": "Jawaban yang tepat adalah Binasalah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah Al-Lahab mengajarkan kita agar tidak ....",
+          "options": [
+            "Menyayangi sesama",
+            "Membantu teman",
+            "Memusuhi dan menyakiti orang lain"
+          ],
+          "answer": 2,
+          "hint": "C. Memusuhi dan menyakiti orang lain",
+          "explanation": "Jawaban yang tepat adalah Memusuhi dan menyakiti orang lain. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah Al-Lahab terletak setelah surah ....",
+          "options": [
+            "An-Nasr",
+            "Al-Ikhlas",
+            "Al-Falaq"
+          ],
+          "answer": 0,
+          "hint": "A. An-Nasr",
+          "explanation": "Jawaban yang tepat adalah An-Nasr. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah yang terletak setelah Al-Lahab adalah ....",
+          "options": [
+            "Al-Ikhlas",
+            "An-Nasr",
+            "Al-Falaq"
+          ],
+          "answer": 0,
+          "hint": "A. Al-Ikhlas",
+          "explanation": "Jawaban yang tepat adalah Al-Ikhlas. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah Al-Lahab termasuk golongan surah ....",
+          "options": [
+            "Madaniyah",
+            "Makkiyah",
+            "Panjang"
+          ],
+          "answer": 1,
+          "hint": "B. Makkiyah",
+          "explanation": "Jawaban yang tepat adalah Makkiyah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Ilmu tajwid adalah ilmu untuk mempelajari cara ....",
+          "options": [
+            "Menulis huruf Arab",
+            "Membaca Al-Qur'an dengan benar",
+            "Menghitung ayat"
+          ],
+          "answer": 1,
+          "hint": "B. Membaca Al-Qur'an dengan benar",
+          "explanation": "Jawaban yang tepat adalah Membaca Al-Qur'an dengan benar. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Membaca Al-Qur'an dengan benar harus memperhatikan ....",
+          "options": [
+            "Makharijul huruf dan sifat huruf",
+            "Kecepatan saja",
+            "Suara keras saja"
+          ],
+          "answer": 0,
+          "hint": "A. Makharijul huruf dan sifat huruf",
+          "explanation": "Jawaban yang tepat adalah Makharijul huruf dan sifat huruf. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Ghunnah artinya ....",
+          "options": [
+            "Pantulan",
+            "Dengung",
+            "Jelas"
+          ],
+          "answer": 1,
+          "hint": "B. Dengung",
+          "explanation": "Jawaban yang tepat adalah Dengung. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Suara dengung ghunnah keluar dari ....",
+          "options": [
+            "Lidah",
+            "Tenggorokan",
+            "Pangkal hidung (khaisyum)"
+          ],
+          "answer": 2,
+          "hint": "C. Pangkal hidung (khaisyum)",
+          "explanation": "Jawaban yang tepat adalah Pangkal hidung (khaisyum). Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Huruf yang memiliki sifat ghunnah adalah ....",
+          "options": [
+            "ن dan م",
+            "ب dan ت",
+            "ل dan ر"
+          ],
+          "answer": 0,
+          "hint": "A. ن dan م",
+          "explanation": "Jawaban yang tepat adalah ن dan م. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Bacaan ghunnah pada nun dan mim bertasydid dibaca sepanjang ....",
+          "options": [
+            "Satu harakat",
+            "Dua harakat",
+            "Empat harakat"
+          ],
+          "answer": 1,
+          "hint": "B. Dua harakat",
+          "explanation": "Jawaban yang tepat adalah Dua harakat. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Jika menemukan huruf نّ, kita membacanya dengan ....",
+          "options": [
+            "Dengung",
+            "Pantulan",
+            "Jelas tanpa dengung"
+          ],
+          "answer": 0,
+          "hint": "A. Dengung",
+          "explanation": "Jawaban yang tepat adalah Dengung. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Jika menemukan huruf مّ, kita membacanya dengan ....",
+          "options": [
+            "Pantulan",
+            "Dengung",
+            "Samar tanpa dengung"
+          ],
+          "answer": 1,
+          "hint": "B. Dengung",
+          "explanation": "Jawaban yang tepat adalah Dengung. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Hukum mempelajari ilmu tajwid secara teori adalah ....",
+          "options": [
+            "Fardu ain",
+            "Fardu kifayah",
+            "Haram"
+          ],
+          "answer": 1,
+          "hint": "B. Fardu kifayah",
+          "explanation": "Jawaban yang tepat adalah Fardu kifayah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Membaca Al-Qur'an dengan memperhatikan kaidah tajwid hukumnya ....",
+          "options": [
+            "Wajib menjaga bacaan dari kesalahan",
+            "Haram",
+            "Makruh"
+          ],
+          "answer": 0,
+          "hint": "A. Wajib menjaga bacaan dari kesalahan",
+          "explanation": "Jawaban yang tepat adalah Wajib menjaga bacaan dari kesalahan. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Tujuan mempelajari ilmu tajwid adalah ....",
+          "options": [
+            "Agar cepat selesai membaca",
+            "Agar bacaan Al-Qur'an benar",
+            "Agar terlihat hebat"
+          ],
+          "answer": 1,
+          "hint": "B. Agar bacaan Al-Qur'an benar",
+          "explanation": "Jawaban yang tepat adalah Agar bacaan Al-Qur'an benar. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Orang yang membaca Al-Qur'an dengan baik akan mendapatkan ....",
+          "options": [
+            "Kerugian",
+            "Hukuman",
+            "Pahala dari Allah Swt."
+          ],
+          "answer": 2,
+          "hint": "C. Pahala dari Allah Swt.",
+          "explanation": "Jawaban yang tepat adalah Pahala dari Allah Swt.. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Nun bertasydid harus dibaca dengan ....",
+          "options": [
+            "Dengung",
+            "Pantulan",
+            "Tanpa suara"
+          ],
+          "answer": 0,
+          "hint": "A. Dengung",
+          "explanation": "Jawaban yang tepat adalah Dengung. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah An-Nasr merupakan surah ke-... dalam Al-Qur'an.",
+          "options": [
+            "108",
+            "109",
+            "110"
+          ],
+          "answer": 2,
+          "hint": "C. 110",
+          "explanation": "Jawaban yang tepat adalah 110. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah An-Nasr terdiri atas ... ayat.",
+          "options": [
+            "2 ayat",
+            "3 ayat",
+            "5 ayat"
+          ],
+          "answer": 1,
+          "hint": "B. 3 ayat",
+          "explanation": "Jawaban yang tepat adalah 3 ayat. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah An-Nasr termasuk golongan surah ....",
+          "options": [
+            "Makkiyah",
+            "Madaniyah",
+            "Panjang"
+          ],
+          "answer": 1,
+          "hint": "B. Madaniyah",
+          "explanation": "Jawaban yang tepat adalah Madaniyah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah An-Nasr diawali dengan lafaz ....",
+          "options": [
+            "تَبَّتْ يَدَا أَبِي لَهَبٍ",
+            "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+            "إِذَا جَاءَ نَصْرُ اللّٰهِ وَالْفَتْحُ"
+          ],
+          "answer": 2,
+          "hint": "C. إِذَا جَاءَ نَصْرُ اللّٰهِ وَالْفَتْحُ",
+          "explanation": "Jawaban yang tepat adalah إِذَا جَاءَ نَصْرُ اللّٰهِ وَالْفَتْحُ. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Arti kata An-Nasr adalah ....",
+          "options": [
+            "Manusia",
+            "Pertolongan",
+            "Waktu"
+          ],
+          "answer": 1,
+          "hint": "B. Pertolongan",
+          "explanation": "Jawaban yang tepat adalah Pertolongan. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Surah An-Nasr menceritakan tentang pertolongan dan ....",
+          "options": [
+            "Kekayaan",
+            "Kemenangan dari Allah",
+            "Perdagangan"
+          ],
+          "answer": 1,
+          "hint": "B. Kemenangan dari Allah",
+          "explanation": "Jawaban yang tepat adalah Kemenangan dari Allah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        },
+        {
+          "q": "Ketika mendapatkan nikmat dari Allah, kita harus ....",
+          "options": [
+            "Sombong",
+            "Melupakan Allah",
+            "Bersyukur dan memuji Allah"
+          ],
+          "answer": 2,
+          "hint": "C. Bersyukur dan memuji Allah",
+          "explanation": "Jawaban yang tepat adalah Bersyukur dan memuji Allah. Ingat kembali materi ini agar semakin mudah memahaminya."
+        }
+      ],
+      "fill": [
+        {
+          "q": "Surah Al-Lahab diturunkan di kota ....",
+          "answers": [
+            "Makkah"
+          ],
+          "hint": "Makkah",
+          "explanation": "Contoh jawaban yang tepat: Makkah. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Surah Al-Lahab merupakan surah ke-... dalam Al-Qur'an.",
+          "answers": [
+            "111"
+          ],
+          "hint": "111",
+          "explanation": "Contoh jawaban yang tepat: 111. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Surah Al-Lahab diawali dengan lafaz ....",
+          "answers": [
+            "تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ"
+          ],
+          "hint": "تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ",
+          "explanation": "Contoh jawaban yang tepat: تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Arti lafaz لَهَبٍ adalah ....",
+          "answers": [
+            "Api yang menyala"
+          ],
+          "hint": "Api yang menyala",
+          "explanation": "Contoh jawaban yang tepat: Api yang menyala. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Nama asli Abu Lahab adalah ....",
+          "answers": [
+            "Abdul Uzza bin Abdul Muthalib"
+          ],
+          "hint": "Abdul Uzza bin Abdul Muthalib",
+          "explanation": "Contoh jawaban yang tepat: Abdul Uzza bin Abdul Muthalib. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Istri Abu Lahab bernama ....",
+          "answers": [
+            "Arwa binti Harb"
+          ],
+          "hint": "Arwa binti Harb",
+          "explanation": "Contoh jawaban yang tepat: Arwa binti Harb. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Arti julukan Ummu Jamil adalah ....",
+          "answers": [
+            "Ibu Kecantikan"
+          ],
+          "hint": "Ibu Kecantikan",
+          "explanation": "Contoh jawaban yang tepat: Ibu Kecantikan. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Ghunnah artinya ....",
+          "answers": [
+            "Dengung"
+          ],
+          "hint": "Dengung",
+          "explanation": "Contoh jawaban yang tepat: Dengung. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Suara dengung keluar dari pangkal ....",
+          "answers": [
+            "Hidung",
+            "Khaisyum"
+          ],
+          "hint": "Hidung",
+          "explanation": "Contoh jawaban yang tepat: Hidung. Pelajari kembali materi terkait."
+        },
+        {
+          "q": "Surah An-Nasr termasuk golongan surah ....",
+          "answers": [
+            "Madaniyah"
+          ],
+          "hint": "Madaniyah",
+          "explanation": "Contoh jawaban yang tepat: Madaniyah. Pelajari kembali materi terkait."
+        }
+      ]
+    },
+    {
+      "id": "seni",
+      "name": "Seni",
+      "short": "SENI",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "tahfizh",
+      "name": "Tahfizh",
+      "short": "TAHFIZH",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "matematika",
+      "name": "Matematika",
+      "short": "MTK",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "fikih",
+      "name": "Fikih",
+      "short": "FIKIH",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "inggris",
+      "name": "Bahasa Inggris",
+      "short": "INGGRIS",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "bmr",
+      "name": "BMR",
+      "short": "BMR",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "indonesia",
+      "name": "Bahasa Indonesia",
+      "short": "INDONESIA",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "pjok",
+      "name": "PJOK",
+      "short": "PJOK",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "arab",
+      "name": "Bahasa Arab",
+      "short": "ARAB",
+      "duration": 60,
+      "status": "unavailable"
+    },
+    {
+      "id": "akidah",
+      "name": "Akidah Akhlak",
+      "short": "AKIDAH",
+      "duration": 60,
+      "status": "unavailable"
+    }
+  ]
+}
