@@ -2261,7 +2261,573 @@
       "name": "Fikih",
       "short": "FIKIH",
       "duration": 60,
-      "status": "unavailable"
+      "questions": [
+        {
+          "q": "Panggilan atau seruan sebagai tanda telah masuknya waktu salat fardu disebut ....",
+          "options": [
+            "adzan",
+            "ikamah",
+            "selawat"
+          ],
+          "answer": 0,
+          "hint": "A. adzan",
+          "explanation": "Jawaban yang tepat adalah adzan. Adzan adalah seruan tanda masuknya waktu salat fardu."
+        },
+        {
+          "q": "Seruan yang dikumandangkan sebagai tanda bahwa salat berjamaah akan segera dimulai disebut ....",
+          "options": [
+            "adzan",
+            "ikamah",
+            "takbir"
+          ],
+          "answer": 1,
+          "hint": "B. ikamah",
+          "explanation": "Jawaban yang tepat adalah ikamah. Ikamah dikumandangkan sebagai tanda salat berjamaah akan segera dimulai."
+        },
+        {
+          "q": "Sahabat Nabi Muhammad saw. yang pertama kali mengumandangkan adzan adalah ....",
+          "options": [
+            "Umar bin Khattab",
+            "Abu Bakar Ash-Shiddiq",
+            "Bilal bin Rabah"
+          ],
+          "answer": 2,
+          "hint": "C. Bilal bin Rabah",
+          "explanation": "Jawaban yang tepat adalah Bilal bin Rabah. Bilal bin Rabah adalah muazin pertama dalam Islam."
+        },
+        {
+          "q": "Orang yang bertugas mengumandangkan adzan disebut ....",
+          "options": [
+            "imam",
+            "muazin",
+            "makmum"
+          ],
+          "answer": 1,
+          "hint": "B. muazin",
+          "explanation": "Jawaban yang tepat adalah muazin. Orang yang mengumandangkan adzan disebut muazin."
+        },
+        {
+          "q": "Orang yang mendengarkan adzan dan menjawab lafalnya disebut ....",
+          "options": [
+            "pendengar adzan",
+            "muazin",
+            "khatib"
+          ],
+          "answer": 0,
+          "hint": "A. pendengar adzan",
+          "explanation": "Jawaban yang tepat adalah pendengar adzan. Muazin mengumandangkan adzan dan khatib berkhotbah, sedangkan yang mendengarkan adzan disebut pendengar adzan."
+        },
+        {
+          "q": "Lafal yang mengawali bacaan adzan adalah ....",
+          "options": [
+            "Hayya 'alash shalah",
+            "Allahu Akbar, Allahu Akbar",
+            "Qad qamatish shalah"
+          ],
+          "answer": 1,
+          "hint": "B. Allahu Akbar, Allahu Akbar",
+          "explanation": "Jawaban yang tepat adalah Allahu Akbar, Allahu Akbar. Adzan diawali dengan lafal Allahu Akbar, Allahu Akbar."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Gerakan yang dilakukan muazin pada gambar tersebut bertujuan untuk ....",
+          "options": [
+            "membuat suara terdengar lebih nyaring dan jelas",
+            "menutupi kepala dari panas matahari",
+            "memberi tanda salat sudah selesai"
+          ],
+          "answer": 0,
+          "hint": "A. membuat suara terdengar lebih nyaring dan jelas",
+          "explanation": "Jawaban yang tepat adalah membuat suara terdengar lebih nyaring dan jelas. Meletakkan jari di telinga membantu muazin mengeraskan suara agar terdengar nyaring dan jelas.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzODAgMjE1IiB3aWR0aD0iMzgwIiBoZWlnaHQ9IjIxNSIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTAiIHkxPSIxOTAiIHgyPSIzNzAiIHkyPSIxOTAiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwLDE5MCkgc2NhbGUoMS4xNSkiPjxwYXRoIGQ9Ik0wLC02MiBMMCwtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNjIgTDAsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zLC0zIEwxNCwtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTMsLTMgTDE0LC0zIiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZDQwMzciIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC0xMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC0xMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UzZjJmZCIgc3Ryb2tlLXdpZHRoPSIyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMiIgY3k9Ii0xMzYiIHI9IjEzIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMTQsLTEzNiAxOSwtMTMyIDE0LC0xMzAiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI4IiBjeT0iLTEzNyIgcj0iMS44IiBmaWxsPSIjMjEyMTIxIi8+PGVsbGlwc2UgY3g9IjEwIiBjeT0iLTEyOCIgcng9IjMiIHJ5PSIzLjYiIGZpbGw9IiNiNzFjMWMiLz48cGF0aCBkPSJNLTExIC0xMzkgUS0xMSAtMTU1IDIgLTE1NSBRMTUgLTE1NSAxNSAtMTM5IFoiIGZpbGw9IiMyNjMyMzgiLz48cGF0aCBkPSJNMiwtMTA2IEwtMTEsLTk3IEwtNSwtMTMxIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yLC0xMDYgTC0xMSwtOTcgTC01LC0xMzEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UzZjJmZCIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSItNCIgY3k9Ii0xMzQiIHI9IjQuNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48cGF0aCBkPSJNMTM4IDQwIFExNDggNTQgMTM4IDc0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYjhjMDAiIHN0cm9rZS13aWR0aD0iMy41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjEuMCIvPjxwYXRoIGQ9Ik0xNTQgMzQgUTE2NiA1NCAxNTQgNzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZiOGMwMCIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC43NSIvPjxwYXRoIGQ9Ik0xNzAgMjggUTE4NCA1NCAxNzAgNzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZiOGMwMCIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC41Ii8+PHJlY3QgeD0iMjkwIiB5PSIxNDAiIHdpZHRoPSI1NiIgaGVpZ2h0PSI1MCIgZmlsbD0iIzIxMjEyMSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyOTAiIHk9IjE1MiIgd2lkdGg9IjU2IiBoZWlnaHQ9IjciIGZpbGw9IiNmZmMxMDciLz48dGV4dCB4PSIzMTgiIHk9IjEyOCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzU1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPmtpYmxhdDwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Muazin berdiri menghadap Kakbah (kiblat) dengan jari telunjuk di telinga dan suara adzan keluar dari mulutnya"
+        },
+        {
+          "q": "Ibadah yang diawali dengan takbiratulihram dan diakhiri dengan salam disebut ....",
+          "options": [
+            "puasa",
+            "salat",
+            "zakat"
+          ],
+          "answer": 1,
+          "hint": "B. salat",
+          "explanation": "Jawaban yang tepat adalah salat. Salat diawali takbiratulihram dan diakhiri salam."
+        },
+        {
+          "q": "Gerakan pertama yang menandai dimulainya salat adalah ....",
+          "options": [
+            "rukuk",
+            "sujud",
+            "takbiratulihram"
+          ],
+          "answer": 2,
+          "hint": "C. takbiratulihram",
+          "explanation": "Jawaban yang tepat adalah takbiratulihram. Salat dimulai dengan takbiratulihram."
+        },
+        {
+          "q": "Salat lima waktu yang wajib dikerjakan oleh umat Islam disebut salat ....",
+          "options": [
+            "sunah",
+            "fardu",
+            "duha"
+          ],
+          "answer": 1,
+          "hint": "B. fardu",
+          "explanation": "Jawaban yang tepat adalah fardu. Salat lima waktu hukumnya wajib, disebut salat fardu."
+        },
+        {
+          "q": "Jumlah salat fardu sehari semalam adalah ....",
+          "options": [
+            "3 waktu",
+            "4 waktu",
+            "5 waktu"
+          ],
+          "answer": 2,
+          "hint": "C. 5 waktu",
+          "explanation": "Jawaban yang tepat adalah 5 waktu. Salat fardu ada 5 waktu: Subuh, Zuhur, Asar, Magrib, dan Isya."
+        },
+        {
+          "q": "Jumlah rakaat salat Subuh adalah ....",
+          "options": [
+            "2 rakaat",
+            "3 rakaat",
+            "4 rakaat"
+          ],
+          "answer": 0,
+          "hint": "A. 2 rakaat",
+          "explanation": "Jawaban yang tepat adalah 2 rakaat. Salat Subuh dikerjakan 2 rakaat."
+        },
+        {
+          "q": "Jumlah rakaat salat Magrib adalah ....",
+          "options": [
+            "2 rakaat",
+            "3 rakaat",
+            "4 rakaat"
+          ],
+          "answer": 1,
+          "hint": "B. 3 rakaat",
+          "explanation": "Jawaban yang tepat adalah 3 rakaat. Salat Magrib dikerjakan 3 rakaat."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Salat yang dikerjakan secara bersama-sama dengan dipimpin oleh seorang imam disebut salat ....",
+          "options": [
+            "munfarid",
+            "berjamaah",
+            "sendirian"
+          ],
+          "answer": 1,
+          "hint": "B. berjamaah",
+          "explanation": "Jawaban yang tepat adalah berjamaah. Salat bersama-sama yang dipimpin imam disebut salat berjamaah.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTAiIHkxPSIxODAiIHgyPSIzOTAiIHkyPSIxODAiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTMzNSAxODAgVjg1IEEyNS4wIDI1LjAgMCAwIDEgMzg1IDg1IFYxODAgWiIgZmlsbD0iI2ZmZjhlMSIgc3Ryb2tlPSIjZjlhODI1IiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMzQzIDE4MCBWODUgQTE3LjAgMTcuMCAwIDAgMSAzNzcgODUgVjE4MCBaIiBmaWxsPSIjZmZlMDgyIi8+PHJlY3QgeD0iNjAiIHk9IjE3OSIgd2lkdGg9IjExNSIgaGVpZ2h0PSIxMCIgcng9IjMiIGZpbGw9IiM0M2EwNDciIHN0cm9rZT0iIzFiNWUyMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iNjYiIHk9IjE4MiIgd2lkdGg9IjEwMyIgaGVpZ2h0PSI0IiByeD0iMiIgZmlsbD0iI2E1ZDZhNyIvPjxyZWN0IHg9IjE5MCIgeT0iMTc5IiB3aWR0aD0iMTE1IiBoZWlnaHQ9IjEwIiByeD0iMyIgZmlsbD0iIzQzYTA0NyIgc3Ryb2tlPSIjMWI1ZTIwIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxOTYiIHk9IjE4MiIgd2lkdGg9IjEwMyIgaGVpZ2h0PSI0IiByeD0iMiIgZmlsbD0iI2E1ZDZhNyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMCwxODApIHNjYWxlKDEuMCkiPjxwYXRoIGQ9Ik0wLC02MiBMMCwtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNjIgTDAsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zLC0zIEwxNCwtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTMsLTMgTDE0LC0zIiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZDQwMzciIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC0xMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC0xMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M4ZTZjOSIgc3Ryb2tlLXdpZHRoPSIyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMiIgY3k9Ii0xMzYiIHI9IjEzIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMTQsLTEzNiAxOSwtMTMyIDE0LC0xMzAiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI4IiBjeT0iLTEzNyIgcj0iMS44IiBmaWxsPSIjMjEyMTIxIi8+PHBhdGggZD0iTTYgLTEyOCBRMTAgLTEyNiAxMyAtMTI4IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTS0xMSAtMTM5IFEtMTEgLTE1NSAyIC0xNTUgUTE1IC0xNTUgMTUgLTEzOSBaIiBmaWxsPSIjMjYzMjM4Ii8+PHBhdGggZD0iTTIsLTEwNiBMNywtODQgTDIyLC05NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMiwtMTA2IEw3LC04NCBMMjIsLTk1IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOGU2YzkiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjIiIGN5PSItOTUiIHI9IjQuNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNDAsMTgwKSBzY2FsZSgxLjApIj48cGF0aCBkPSJNMCwtNjIgTDAsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC02IiBmaWxsPSJub25lIiBzdHJva2U9IiM0NTVhNjQiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMywtMyBMMTQsLTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zLC0zIEwxNCwtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWQ0MDM3IiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC02MiBMMCwtMTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC02MiBMMCwtMTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNiYmRlZmIiIHN0cm9rZS13aWR0aD0iMjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIiIGN5PSItMTM2IiByPSIxMyIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjE0LC0xMzYgMTksLTEzMiAxNCwtMTMwIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iOCIgY3k9Ii0xMzciIHI9IjEuOCIgZmlsbD0iIzIxMjEyMSIvPjxwYXRoIGQ9Ik02IC0xMjggUTEwIC0xMjYgMTMgLTEyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik0tMTEgLTEzOSBRLTExIC0xNTUgMiAtMTU1IFExNSAtMTU1IDE1IC0xMzkgWiIgZmlsbD0iIzI2MzIzOCIvPjxwYXRoIGQ9Ik0yLC0xMDYgTDcsLTg0IEwyMiwtOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTIsLTEwNiBMNywtODQgTDIyLC05NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmJkZWZiIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIyIiBjeT0iLTk1IiByPSI0LjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PHRleHQgeD0iMTE1IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiM0NDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5tYWttdW08L3RleHQ+PHRleHQgeD0iMjQ1IiB5PSIyMDgiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiM0NDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5pbWFtPC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Dua orang salat bersama-sama, satu berdiri di depan sebagai imam dan satu di belakangnya sebagai makmum"
+        },
+        {
+          "q": "Orang yang memimpin salat berjamaah berada di posisi ....",
+          "options": [
+            "paling depan",
+            "di samping kiri",
+            "di paling belakang"
+          ],
+          "answer": 0,
+          "hint": "A. paling depan",
+          "explanation": "Jawaban yang tepat adalah paling depan. Imam berdiri paling depan."
+        },
+        {
+          "q": "Orang yang mengikuti gerakan imam dalam salat berjamaah disebut ....",
+          "options": [
+            "muazin",
+            "makmum",
+            "imam"
+          ],
+          "answer": 1,
+          "hint": "B. makmum",
+          "explanation": "Jawaban yang tepat adalah makmum. Orang yang mengikuti imam disebut makmum."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Salat Zuhur dikerjakan pada waktu ....",
+          "options": [
+            "pagi hari",
+            "siang hari",
+            "malam hari"
+          ],
+          "answer": 1,
+          "hint": "B. siang hari",
+          "explanation": "Jawaban yang tepat adalah siang hari. Waktu Zuhur dimulai saat matahari condong ke barat, yaitu siang hari.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMjcwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjI3MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iMjg4IiBoZWlnaHQ9IjI1OCIgcng9IjE2IiBmaWxsPSIjZTNmMmZkIi8+PGNpcmNsZSBjeD0iMjQ2IiBjeT0iNTIiIHI9IjI0IiBmaWxsPSIjZmZjYTI4IiBzdHJva2U9IiNmOWE4MjUiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSIyNDYuMCIgeTE9IjIwLjAiIHgyPSIyNDYuMCIgeTI9IjkuMCIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjI2Mi4wIiB5MT0iMjQuMyIgeDI9IjI2Ny41IiB5Mj0iMTQuOCIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjI3My43IiB5MT0iMzYuMCIgeDI9IjI4My4yIiB5Mj0iMzAuNSIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjI3OC4wIiB5MT0iNTIuMCIgeDI9IjI4OS4wIiB5Mj0iNTIuMCIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjI3My43IiB5MT0iNjguMCIgeDI9IjI4My4yIiB5Mj0iNzMuNSIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjI2Mi4wIiB5MT0iNzkuNyIgeDI9IjI2Ny41IiB5Mj0iODkuMiIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjI0Ni4wIiB5MT0iODQuMCIgeDI9IjI0Ni4wIiB5Mj0iOTUuMCIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIzMC4wIiB5MT0iNzkuNyIgeDI9IjIyNC41IiB5Mj0iODkuMiIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIxOC4zIiB5MT0iNjguMCIgeDI9IjIwOC44IiB5Mj0iNzMuNSIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIxNC4wIiB5MT0iNTIuMCIgeDI9IjIwMy4wIiB5Mj0iNTIuMCIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIxOC4zIiB5MT0iMzYuMCIgeDI9IjIwOC44IiB5Mj0iMzAuNSIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIzMC4wIiB5MT0iMjQuMyIgeDI9IjIyNC41IiB5Mj0iMTQuOCIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTQwIiBjeT0iMTI1IiByPSI3NCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjYiLz48bGluZSB4MT0iMTQwLjAiIHkxPSI2My4wIiB4Mj0iMTQwLjAiIHkyPSI1Ny4wIiBzdHJva2U9IiM5MGE0YWUiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIxNzEuMCIgeTE9IjcxLjMiIHgyPSIxNzQuMCIgeTI9IjY2LjEiIHN0cm9rZT0iIzkwYTRhZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE5My43IiB5MT0iOTQuMCIgeDI9IjE5OC45IiB5Mj0iOTEuMCIgc3Ryb2tlPSIjOTBhNGFlIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAyLjAiIHkxPSIxMjUuMCIgeDI9IjIwOC4wIiB5Mj0iMTI1LjAiIHN0cm9rZT0iIzkwYTRhZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE5My43IiB5MT0iMTU2LjAiIHgyPSIxOTguOSIgeTI9IjE1OS4wIiBzdHJva2U9IiM5MGE0YWUiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIxNzEuMCIgeTE9IjE3OC43IiB4Mj0iMTc0LjAiIHkyPSIxODMuOSIgc3Ryb2tlPSIjOTBhNGFlIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTQwLjAiIHkxPSIxODcuMCIgeDI9IjE0MC4wIiB5Mj0iMTkzLjAiIHN0cm9rZT0iIzkwYTRhZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjEwOS4wIiB5MT0iMTc4LjciIHgyPSIxMDYuMCIgeTI9IjE4My45IiBzdHJva2U9IiM5MGE0YWUiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSI4Ni4zIiB5MT0iMTU2LjAiIHgyPSI4MS4xIiB5Mj0iMTU5LjAiIHN0cm9rZT0iIzkwYTRhZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9Ijc4LjAiIHkxPSIxMjUuMCIgeDI9IjcyLjAiIHkyPSIxMjUuMCIgc3Ryb2tlPSIjOTBhNGFlIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iODYuMyIgeTE9Ijk0LjAiIHgyPSI4MS4xIiB5Mj0iOTEuMCIgc3Ryb2tlPSIjOTBhNGFlIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTA5LjAiIHkxPSI3MS4zIiB4Mj0iMTA2LjAiIHkyPSI2Ni4xIiBzdHJva2U9IiM5MGE0YWUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE0MCIgeT0iODUiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xMjwvdGV4dD48dGV4dCB4PSIxOTMiIHk9IjEzMyIgZm9udC1zaXplPSIyMiIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjM8L3RleHQ+PHRleHQgeD0iMTQwIiB5PSIxODIiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj42PC90ZXh0Pjx0ZXh0IHg9Ijg3IiB5PSIxMzMiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj45PC90ZXh0PjxsaW5lIHgxPSIxNDAiIHkxPSIxMjUiIHgyPSIxNDQuNyIgeTI9Ijg5LjMiIHN0cm9rZT0iIzIxMjEyMSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMTQwIiB5MT0iMTI1IiB4Mj0iMTg4IiB5Mj0iMTI1IiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTQwIiBjeT0iMTI1IiByPSI2IiBmaWxsPSIjMjEyMTIxIi8+PHJlY3QgeD0iNTUiIHk9IjIxMyIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI0MCIgcng9IjIwIiBmaWxsPSIjMmU3ZDMyIi8+PHRleHQgeD0iMTQwIiB5PSIyNDAiIGZvbnQtc2l6ZT0iMjEiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5XYWt0dSBadWh1cjwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Jam dinding menunjukkan pukul 12.15 siang dengan matahari di langit dan tulisan Waktu Zuhur"
+        },
+        {
+          "q": "Salat yang jumlah rakaatnya 4 rakaat adalah ....",
+          "options": [
+            "Subuh",
+            "Magrib",
+            "Zuhur"
+          ],
+          "answer": 2,
+          "hint": "C. Zuhur",
+          "explanation": "Jawaban yang tepat adalah Zuhur. Zuhur 4 rakaat, Subuh 2 rakaat, dan Magrib 3 rakaat."
+        },
+        {
+          "q": "Perbedaan cara mengumandangkan adzan dan ikamah adalah ....",
+          "options": [
+            "adzan diucapkan agak lambat dan nyaring, sedangkan ikamah lebih cepat",
+            "adzan diucapkan pelan, sedangkan ikamah sangat keras",
+            "adzan hanya dibaca saat malam hari, sedangkan ikamah siang hari"
+          ],
+          "answer": 0,
+          "hint": "A. adzan diucapkan agak lambat dan nyaring, sedangkan ikamah lebih cepat",
+          "explanation": "Jawaban yang tepat adalah adzan diucapkan agak lambat dan nyaring, sedangkan ikamah lebih cepat. Adzan diucapkan agak lambat dan nyaring, sedangkan ikamah lebih cepat."
+        },
+        {
+          "q": "Lafal \"Hayya 'alash shalah\" artinya adalah ....",
+          "options": [
+            "marilah kita meraih kemenangan",
+            "marilah kita mendirikan salat",
+            "salat lebih baik daripada tidur"
+          ],
+          "answer": 1,
+          "hint": "B. marilah kita mendirikan salat",
+          "explanation": "Jawaban yang tepat adalah marilah kita mendirikan salat. \"Hayya 'alash shalah\" berarti marilah kita mendirikan salat."
+        },
+        {
+          "q": "Lafal \"Ash-shalatu khairum minan naum\" biasanya dikumandangkan pada waktu adzan ....",
+          "options": [
+            "Zuhur",
+            "Asar",
+            "Subuh"
+          ],
+          "answer": 2,
+          "hint": "C. Subuh",
+          "explanation": "Jawaban yang tepat adalah Subuh. Lafal tersebut hanya ditambahkan pada adzan Subuh."
+        },
+        {
+          "q": "Ketika mendengar muazin mengucapkan \"Hayya 'alal falah\", jawaban yang tepat adalah ....",
+          "options": [
+            "Allahu Akbar",
+            "La haula wa la quwwata illa billah",
+            "Shadaqallahul 'azhim"
+          ],
+          "answer": 1,
+          "hint": "B. La haula wa la quwwata illa billah",
+          "explanation": "Jawaban yang tepat adalah La haula wa la quwwata illa billah. Jawaban untuk \"Hayya 'alal falah\" adalah \"La haula wa la quwwata illa billah\"."
+        },
+        {
+          "q": "Saat ikamah dikumandangkan, kalimat \"Qad qamatish shalah\" diucapkan sebanyak ....",
+          "options": [
+            "satu kali",
+            "dua kali",
+            "tiga kali"
+          ],
+          "answer": 1,
+          "hint": "B. dua kali",
+          "explanation": "Jawaban yang tepat adalah dua kali. Dalam ikamah, \"Qad qamatish shalah\" diucapkan dua kali."
+        },
+        {
+          "q": "Hal yang termasuk rukun salat adalah ....",
+          "options": [
+            "membaca doa iftitah",
+            "membaca Surah Al-Fatihah",
+            "mengangkat kedua tangan saat takbir"
+          ],
+          "answer": 1,
+          "hint": "B. membaca Surah Al-Fatihah",
+          "explanation": "Jawaban yang tepat adalah membaca Surah Al-Fatihah. Membaca Surah Al-Fatihah adalah rukun salat, sedangkan doa iftitah dan mengangkat tangan adalah sunah."
+        },
+        {
+          "q": "Gerakan berdiri tegak setelah rukuk disebut ....",
+          "options": [
+            "iktidal",
+            "sujud",
+            "duduk di antara dua sujud"
+          ],
+          "answer": 0,
+          "hint": "A. iktidal",
+          "explanation": "Jawaban yang tepat adalah iktidal. Berdiri tegak setelah rukuk disebut iktidal."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Gerakan pada gambar tersebut adalah ....",
+          "options": [
+            "sujud",
+            "rukuk",
+            "duduk tasyahud"
+          ],
+          "answer": 1,
+          "hint": "B. rukuk",
+          "explanation": "Jawaban yang tepat adalah rukuk. Membungkuk dengan punggung rata dan tangan memegang lutut adalah rukuk.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMTk1IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE5NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTAiIHkxPSIxNjUiIHgyPSIyMzAiIHkyPSIxNjUiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMzAiIHk9IjE2NCIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIxMCIgcng9IjMiIGZpbGw9IiM0M2EwNDciIHN0cm9rZT0iIzFiNWUyMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMzYiIHk9IjE2NyIgd2lkdGg9IjE1OCIgaGVpZ2h0PSI0IiByeD0iMiIgZmlsbD0iI2E1ZDZhNyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYyLDE2NSkgc2NhbGUoMS4yKSI+PHBhdGggZD0iTTAsLTY0IEwxNCwtMzIgTDAsLTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTY0IEwxNCwtMzIgTDAsLTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zLC0zIEwxNCwtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTMsLTMgTDE0LC0zIiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZDQwMzciIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTY2IEw1OCwtNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTY2IEw1OCwtNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UzZjJmZCIgc3Ryb2tlLXdpZHRoPSIyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNzYiIGN5PSItNzAiIHI9IjEzIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iODgsLTcwIDkzLC02NiA4OCwtNjQiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI4MiIgY3k9Ii03MSIgcj0iMS44IiBmaWxsPSIjMjEyMTIxIi8+PHBhdGggZD0iTTgwIC02MiBRODQgLTYwIDg3IC02MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik02MyAtNzMgUTYzIC04OSA3NiAtODkgUTg5IC04OSA4OSAtNzMgWiIgZmlsbD0iIzI2MzIzOCIvPjxwYXRoIGQ9Ik01NCwtNzAgTDE0LC0zNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNTQsLTcwIEwxNCwtMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UzZjJmZCIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxNCIgY3k9Ii0zNCIgcj0iNC41IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjwvc3ZnPg==",
+          "imageAlt": "Seorang anak membungkuk dengan punggung rata dan kedua tangan memegang lutut"
+        },
+        {
+          "q": "Hukum mengerjakan salat fardu bagi umat Islam yang sudah balig dan berakal adalah ....",
+          "options": [
+            "sunah",
+            "wajib",
+            "mubah"
+          ],
+          "answer": 1,
+          "hint": "B. wajib",
+          "explanation": "Jawaban yang tepat adalah wajib. Salat fardu wajib bagi muslim yang sudah balig dan berakal."
+        },
+        {
+          "q": "Salat fardu yang dikerjakan pada sore hari dan berjumlah 4 rakaat adalah salat ....",
+          "options": [
+            "Zuhur",
+            "Asar",
+            "Isya"
+          ],
+          "answer": 1,
+          "hint": "B. Asar",
+          "explanation": "Jawaban yang tepat adalah Asar. Asar dikerjakan pada sore hari sebanyak 4 rakaat."
+        },
+        {
+          "q": "Salat fardu yang dikerjakan pada malam hari dan berjumlah 4 rakaat adalah salat ....",
+          "options": [
+            "Magrib",
+            "Subuh",
+            "Isya"
+          ],
+          "answer": 2,
+          "hint": "C. Isya",
+          "explanation": "Jawaban yang tepat adalah Isya. Isya dikerjakan pada malam hari sebanyak 4 rakaat."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Dalam salat berjamaah, barisan makmum yang berada di belakang imam disebut ....",
+          "options": [
+            "saf",
+            "mimbar",
+            "mihrab"
+          ],
+          "answer": 0,
+          "hint": "A. saf",
+          "explanation": "Jawaban yang tepat adalah saf. Barisan makmum dalam salat berjamaah disebut saf.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjAgMzAwIiB3aWR0aD0iNDIwIiBoZWlnaHQ9IjMwMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNDA4IiBoZWlnaHQ9IjI4OCIgcng9IjE0IiBmaWxsPSIjZmZmZGU3IiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNzAgODAgVjQwIEE0MC4wIDQwLjAgMCAwIDEgMjUwIDQwIFY4MCBaIiBmaWxsPSIjZmZmOGUxIiBzdHJva2U9IiNmOWE4MjUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0xNzggODAgVjQwIEEzMi4wIDMyLjAgMCAwIDEgMjQyIDQwIFY4MCBaIiBmaWxsPSIjZmZlMDgyIi8+PHJlY3QgeD0iMTkwIiB5PSI5MiIgd2lkdGg9IjQwIiBoZWlnaHQ9IjY0IiByeD0iNiIgZmlsbD0iIzQzYTA0NyIgc3Ryb2tlPSIjMWI1ZTIwIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMjEwIiBjeT0iMTMyIiByeD0iMTgiIHJ5PSI5IiBmaWxsPSIjZmZiNzRkIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjIxMCIgY3k9IjEyOCIgcj0iOCIgZmlsbD0iIzI2MzIzOCIvPjx0ZXh0IHg9IjI2MiIgeT0iMTMyIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNTU1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtd2VpZ2h0PSJib2xkIj5pbWFtPC90ZXh0PjxyZWN0IHg9IjQwIiB5PSIxODUiIHdpZHRoPSIzNDAiIGhlaWdodD0iNDAiIHJ4PSI4IiBmaWxsPSIjYzhlNmM5IiBzdHJva2U9IiM2NmJiNmEiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN4PSI3MCIgY3k9IjIwOSIgcng9IjE4IiByeT0iOSIgZmlsbD0iI2JiZGVmYiIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjIwNSIgcj0iOCIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIxMjYiIGN5PSIyMDkiIHJ4PSIxOCIgcnk9IjkiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTI2IiBjeT0iMjA1IiByPSI4IiBmaWxsPSIjMjYzMjM4Ii8+PGVsbGlwc2UgY3g9IjE4MiIgY3k9IjIwOSIgcng9IjE4IiByeT0iOSIgZmlsbD0iI2JiZGVmYiIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxODIiIGN5PSIyMDUiIHI9IjgiIGZpbGw9IiMyNjMyMzgiLz48ZWxsaXBzZSBjeD0iMjM4IiBjeT0iMjA5IiByeD0iMTgiIHJ5PSI5IiBmaWxsPSIjYmJkZWZiIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjIzOCIgY3k9IjIwNSIgcj0iOCIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIyOTQiIGN5PSIyMDkiIHJ4PSIxOCIgcnk9IjkiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMjk0IiBjeT0iMjA1IiByPSI4IiBmaWxsPSIjMjYzMjM4Ii8+PGVsbGlwc2UgY3g9IjM1MCIgY3k9IjIwOSIgcng9IjE4IiByeT0iOSIgZmlsbD0iI2JiZGVmYiIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSIyMDUiIHI9IjgiIGZpbGw9IiMyNjMyMzgiLz48cmVjdCB4PSI0MCIgeT0iMjM4IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjQwIiByeD0iOCIgZmlsbD0iI2M4ZTZjOSIgc3Ryb2tlPSIjNjZiYjZhIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iNzAiIGN5PSIyNjIiIHJ4PSIxOCIgcnk9IjkiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNzAiIGN5PSIyNTgiIHI9IjgiIGZpbGw9IiMyNjMyMzgiLz48ZWxsaXBzZSBjeD0iMTI2IiBjeT0iMjYyIiByeD0iMTgiIHJ5PSI5IiBmaWxsPSIjYmJkZWZiIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjEyNiIgY3k9IjI1OCIgcj0iOCIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIxODIiIGN5PSIyNjIiIHJ4PSIxOCIgcnk9IjkiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTgyIiBjeT0iMjU4IiByPSI4IiBmaWxsPSIjMjYzMjM4Ii8+PGVsbGlwc2UgY3g9IjIzOCIgY3k9IjI2MiIgcng9IjE4IiByeT0iOSIgZmlsbD0iI2JiZGVmYiIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIyMzgiIGN5PSIyNTgiIHI9IjgiIGZpbGw9IiMyNjMyMzgiLz48ZWxsaXBzZSBjeD0iMjk0IiBjeT0iMjYyIiByeD0iMTgiIHJ5PSI5IiBmaWxsPSIjYmJkZWZiIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjI5NCIgY3k9IjI1OCIgcj0iOCIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIzNTAiIGN5PSIyNjIiIHJ4PSIxOCIgcnk9IjkiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMjU4IiByPSI4IiBmaWxsPSIjMjYzMjM4Ii8+PC9zdmc+",
+          "imageAlt": "Tampak dari atas: imam berdiri di depan dan dua barisan makmum berdiri rapi lurus di belakangnya"
+        },
+        {
+          "q": "Makmum yang terlambat datang ketika imam sudah mengerjakan beberapa rakaat disebut makmum ....",
+          "options": [
+            "muwafik",
+            "masbuk",
+            "muazin"
+          ],
+          "answer": 1,
+          "hint": "B. masbuk",
+          "explanation": "Jawaban yang tepat adalah masbuk. Makmum yang terlambat disebut masbuk."
+        },
+        {
+          "q": "Jika seorang makmum datang dan mendapati imam sedang rukuk lalu ia ikut rukuk bersama imam, maka rakaat tersebut ....",
+          "options": [
+            "dihitung mendapat satu rakaat bersama imam",
+            "harus diulang dari awal setelah imam salam",
+            "dianggap batal salatnya"
+          ],
+          "answer": 0,
+          "hint": "A. dihitung mendapat satu rakaat bersama imam",
+          "explanation": "Jawaban yang tepat adalah dihitung mendapat satu rakaat bersama imam. Makmum yang sempat rukuk bersama imam mendapat satu rakaat."
+        },
+        {
+          "q": "Salah satu keutamaan salat berjamaah dibandingkan salat sendirian adalah ....",
+          "options": [
+            "waktu salatnya jauh lebih lama",
+            "pahalanya dilipatgandakan hingga 27 derajat",
+            "boleh tidak berwudu terlebih dahulu"
+          ],
+          "answer": 1,
+          "hint": "B. pahalanya dilipatgandakan hingga 27 derajat",
+          "explanation": "Jawaban yang tepat adalah pahalanya dilipatgandakan hingga 27 derajat. Pahala salat berjamaah dilipatgandakan hingga 27 derajat."
+        },
+        {
+          "q": "Sikap yang baik ketika kita mendengar suara adzan berkumandang adalah ....",
+          "options": [
+            "tetap bermain sampai selesai",
+            "segera menghentikan kegiatan dan bersiap salat",
+            "berbicara keras agar suara adzan tidak terdengar"
+          ],
+          "answer": 1,
+          "hint": "B. segera menghentikan kegiatan dan bersiap salat",
+          "explanation": "Jawaban yang tepat adalah segera menghentikan kegiatan dan bersiap salat. Ketika adzan berkumandang, kita segera berhenti dan bersiap salat."
+        },
+        {
+          "q": "Hukum mengumandangkan adzan ketika masuk waktu salat fardu adalah ....",
+          "options": [
+            "sunah muakkad",
+            "haram",
+            "makruh"
+          ],
+          "answer": 0,
+          "hint": "A. sunah muakkad",
+          "explanation": "Jawaban yang tepat adalah sunah muakkad. Mengumandangkan adzan hukumnya sunah muakkad (sangat dianjurkan)."
+        },
+        {
+          "q": "Sebelum mengumandangkan adzan, seorang muazin sebaiknya ....",
+          "options": [
+            "makan terlebih dahulu",
+            "suci dari hadas dan menghadap kiblat",
+            "duduk santai sambil menonton televisi"
+          ],
+          "answer": 1,
+          "hint": "B. suci dari hadas dan menghadap kiblat",
+          "explanation": "Jawaban yang tepat adalah suci dari hadas dan menghadap kiblat. Muazin sebaiknya suci dari hadas dan menghadap kiblat."
+        },
+        {
+          "q": "Dika sedang asyik mewarnai gambar di rumah. Tiba-tiba terdengar suara adzan Magrib dari masjid dekat rumah. Dika tahu bahwa salat Magrib dikerjakan pada waktu senja hingga malam. Sikap yang paling tepat dilakukan Dika adalah ....",
+          "options": [
+            "menunda salat sampai esok pagi karena gambarnya belum selesai",
+            "menutup alat gambar, merapikannya, lalu berwudu dan bersiap salat",
+            "melanjutkan mewarnai karena waktu Magrib masih panjang"
+          ],
+          "answer": 1,
+          "hint": "B. menutup alat gambar, merapikannya, lalu berwudu dan bersiap salat",
+          "explanation": "Jawaban yang tepat adalah menutup alat gambar, merapikannya, lalu berwudu dan bersiap salat. Setelah adzan, Dika sebaiknya menyegerakan salat dengan merapikan alat gambar lalu berwudu."
+        },
+        {
+          "q": "Perhatikan pernyataan berikut! (1) Adzan dikumandangkan sebagai tanda masuk waktu salat. (2) Ikamah dikumandangkan sebagai tanda salat berjamaah akan dimulai. (3) Ikamah diucapkan lebih cepat daripada adzan. (4) Adzan hanya boleh dikumandangkan oleh imam salat. Pernyataan yang benar ditunjukkan oleh nomor ....",
+          "options": [
+            "(1), (2), dan (3)",
+            "(1) dan (4)",
+            "(2) dan (4)"
+          ],
+          "answer": 0,
+          "hint": "A. (1), (2), dan (3)",
+          "explanation": "Jawaban yang tepat adalah (1), (2), dan (3). Pernyataan (1), (2), dan (3) benar. Pernyataan (4) salah karena adzan dikumandangkan oleh muazin."
+        },
+        {
+          "q": "Di sebuah musala, para jamaah sudah berdiri rapi menunggu salat dimulai. Muazin baru saja selesai mengumandangkan ikamah. Apa yang seharusnya dilakukan imam dan makmum setelah itu?",
+          "options": [
+            "duduk kembali sambil mengobrol",
+            "segera memulai salat dengan takbiratulihram",
+            "mengulangi adzan sekali lagi"
+          ],
+          "answer": 1,
+          "hint": "B. segera memulai salat dengan takbiratulihram",
+          "explanation": "Jawaban yang tepat adalah segera memulai salat dengan takbiratulihram. Setelah ikamah selesai, salat segera dimulai dengan takbiratulihram."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Berdasarkan ilustrasi tersebut, Rudi termasuk makmum ....",
+          "options": [
+            "masbuk, dan ia harus menambah rakaat yang tertinggal setelah imam salam",
+            "muwafik, sehingga ia tidak perlu menambah rakaat apa pun",
+            "imam, karena ia datang paling akhir"
+          ],
+          "answer": 0,
+          "hint": "A. masbuk, dan ia harus menambah rakaat yang tertinggal setelah imam salam",
+          "explanation": "Jawaban yang tepat adalah masbuk, dan ia harus menambah rakaat yang tertinggal setelah imam salam. Rudi datang terlambat sehingga ia makmum masbuk dan menambah rakaat yang tertinggal setelah imam salam.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NTAgMjI1IiB3aWR0aD0iNjUwIiBoZWlnaHQ9IjIyNSIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTAiIHkxPSIxOTAiIHgyPSI2NDAiIHkyPSIxOTAiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTU4OCAxOTAgVjk1IEEyNC4wIDI0LjAgMCAwIDEgNjM2IDk1IFYxOTAgWiIgZmlsbD0iI2ZmZjhlMSIgc3Ryb2tlPSIjZjlhODI1IiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNNTk2IDE5MCBWOTUgQTE2LjAgMTYuMCAwIDAgMSA2MjggOTUgVjE5MCBaIiBmaWxsPSIjZmZlMDgyIi8+PHJlY3QgeD0iNSIgeT0iNCIgd2lkdGg9IjExNiIgaGVpZ2h0PSIzMCIgcng9IjE0IiBmaWxsPSIjZmZmM2UwIiBzdHJva2U9IiNmYjhjMDAiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iNDQsMzQgNTYsMzQgNTIsNDYiIGZpbGw9IiNmZmYzZTAiIHN0cm9rZT0iI2ZiOGMwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iNDIiIHk9IjMzIiB3aWR0aD0iMTYiIGhlaWdodD0iMyIgZmlsbD0iI2ZmZjNlMCIvPjx0ZXh0IHg9IjYzIiB5PSIyNCIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2U2NTEwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkFsbGFodSBBa2JhcjwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MCwxOTApIHNjYWxlKDEuMCkiPjxwYXRoIGQ9Ik0wLC02MiBMMCwtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNjIgTDAsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zLC0zIEwxNCwtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTMsLTMgTDE0LC0zIiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZDQwMzciIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC0xMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC0xMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZTBiMiIgc3Ryb2tlLXdpZHRoPSIyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMiIgY3k9Ii0xMzYiIHI9IjEzIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMTQsLTEzNiAxOSwtMTMyIDE0LC0xMzAiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI4IiBjeT0iLTEzNyIgcj0iMS44IiBmaWxsPSIjMjEyMTIxIi8+PHBhdGggZD0iTTYgLTEyOCBRMTAgLTEyNiAxMyAtMTI4IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTS0xMSAtMTM5IFEtMTEgLTE1NSAyIC0xNTUgUTE1IC0xNTUgMTUgLTEzOSBaIiBmaWxsPSIjMjYzMjM4Ii8+PHBhdGggZD0iTTIsLTEwNiBMMTYsLTk4IEw4LC0xMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTIsLTEwNiBMMTYsLTk4IEw4LC0xMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZTBiMiIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI4IiBjeT0iLTEzMiIgcj0iNC41IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjx0ZXh0IHg9IjYyIiB5PSIyMTQiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiM0NDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5SdWRpPC90ZXh0PjxyZWN0IHg9IjE1MCIgeT0iMTg5IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEwIiByeD0iMyIgZmlsbD0iIzQzYTA0NyIgc3Ryb2tlPSIjMWI1ZTIwIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIxNTYiIHk9IjE5MiIgd2lkdGg9IjEyOCIgaGVpZ2h0PSI0IiByeD0iMiIgZmlsbD0iI2E1ZDZhNyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2NSwxOTApIHNjYWxlKDEuMCkiPjxwYXRoIGQ9Ik0tOCwtNiBMMiwtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTgsLTYgTDIsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVkNDAzNyIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNyBMNDAsLTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTcgTDQwLC03IiBmaWxsPSJub25lIiBzdHJva2U9IiM0NTVhNjQiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MCwtNyBMMzYsLTUyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MCwtNyBMMzYsLTUyIiBmaWxsPSJub25lIiBzdHJva2U9IiM0NTVhNjQiIHN0cm9rZS13aWR0aD0iMTgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zNiwtNTIgTDkyLC0zMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzYsLTUyIEw5MiwtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JiZGVmYiIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTA4IiBjeT0iLTE2IiByPSIxMyIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjEyMCwtMTYgMTI1LC0xMiAxMjAsLTEwIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTE0IiBjeT0iLTE3IiByPSIxLjgiIGZpbGw9IiMyMTIxMjEiLz48cGF0aCBkPSJNMTEyIC04IFExMTYgLTYgMTE5IC04IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTTk1IC0xOSBROTUgLTM1IDEwOCAtMzUgUTEyMSAtMzUgMTIxIC0xOSBaIiBmaWxsPSIjMjYzMjM4Ii8+PHBhdGggZD0iTTkyLC0zMCBMOTgsLTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTkyLC0zMCBMOTgsLTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JiZGVmYiIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI5OCIgY3k9Ii02IiByPSI0LjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PHJlY3QgeD0iMjgwIiB5PSIxODkiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIHJ4PSIzIiBmaWxsPSIjNDNhMDQ3IiBzdHJva2U9IiMxYjVlMjAiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjI4NiIgeT0iMTkyIiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjQiIHJ4PSIyIiBmaWxsPSIjYTVkNmE3Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjk1LDE5MCkgc2NhbGUoMS4wKSI+PHBhdGggZD0iTS04LC02IEwyLC02IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tOCwtNiBMMiwtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWQ0MDM3IiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC03IEw0MCwtNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNyBMNDAsLTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQwLC03IEwzNiwtNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQwLC03IEwzNiwtNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM2LC01MiBMOTIsLTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zNiwtNTIgTDkyLC0zMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmJkZWZiIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxMDgiIGN5PSItMTYiIHI9IjEzIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMTIwLC0xNiAxMjUsLTEyIDEyMCwtMTAiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIxMTQiIGN5PSItMTciIHI9IjEuOCIgZmlsbD0iIzIxMjEyMSIvPjxwYXRoIGQ9Ik0xMTIgLTggUTExNiAtNiAxMTkgLTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNOTUgLTE5IFE5NSAtMzUgMTA4IC0zNSBRMTIxIC0zNSAxMjEgLTE5IFoiIGZpbGw9IiMyNjMyMzgiLz48cGF0aCBkPSJNOTIsLTMwIEw5OCwtOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNOTIsLTMwIEw5OCwtOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmJkZWZiIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ijk4IiBjeT0iLTYiIHI9IjQuNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48cmVjdCB4PSI0MTAiIHk9IjE4OSIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMCIgcng9IjMiIGZpbGw9IiM0M2EwNDciIHN0cm9rZT0iIzFiNWUyMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iNDE2IiB5PSIxOTIiIHdpZHRoPSIxMjgiIGhlaWdodD0iNCIgcng9IjIiIGZpbGw9IiNhNWQ2YTciLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjUsMTkwKSBzY2FsZSgxLjApIj48cGF0aCBkPSJNLTgsLTYgTDIsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS04LC02IEwyLC02IiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZDQwMzciIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTcgTDQwLC03IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC03IEw0MCwtNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDU1YTY0IiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDAsLTcgTDM2LC01MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDAsLTcgTDM2LC01MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDU1YTY0IiBzdHJva2Utd2lkdGg9IjE4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzYsLTUyIEw5MiwtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM2LC01MiBMOTIsLTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjOGU2YzkiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjEwOCIgY3k9Ii0xNiIgcj0iMTMiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlnb24gcG9pbnRzPSIxMjAsLTE2IDEyNSwtMTIgMTIwLC0xMCIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjExNCIgY3k9Ii0xNyIgcj0iMS44IiBmaWxsPSIjMjEyMTIxIi8+PHBhdGggZD0iTTExMiAtOCBRMTE2IC02IDExOSAtOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik05NSAtMTkgUTk1IC0zNSAxMDggLTM1IFExMjEgLTM1IDEyMSAtMTkgWiIgZmlsbD0iIzI2MzIzOCIvPjxwYXRoIGQ9Ik05MiwtMzAgTDk4LC04IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik05MiwtMzAgTDk4LC04IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOGU2YzkiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iOTgiIGN5PSItNiIgcj0iNC41IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjx0ZXh0IHg9IjQ5MCIgeT0iMjE0IiBmb250LXNpemU9IjE1IiBmaWxsPSIjNDQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+aW1hbTwvdGV4dD48dGV4dCB4PSIzMzAiIHk9IjI2IiBmb250LXNpemU9IjE1IiBmaWxsPSIjNjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+UmFrYWF0IGtlZHVhIHNhbGF0IFp1aHVyPC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Rudi baru tiba dan mengucapkan takbiratulihram, sementara imam dan jamaah sudah sujud pada rakaat kedua salat Zuhur"
+        },
+        {
+          "q": "Fajar ingin melaksanakan salat Isya secara berjamaah di masjid. Ia ingat bahwa salat Isya memiliki jumlah rakaat yang sama dengan salat Zuhur dan Asar. Berapa jumlah rakaat yang akan dikerjakan Fajar jika ia mengikuti salat berjamaah dari rakaat pertama hingga salam?",
+          "options": [
+            "2 rakaat",
+            "3 rakaat",
+            "4 rakaat"
+          ],
+          "answer": 2,
+          "hint": "C. 4 rakaat",
+          "explanation": "Jawaban yang tepat adalah 4 rakaat. Zuhur, Asar, dan Isya masing-masing 4 rakaat."
+        },
+        {
+          "q": "Perhatikan pernyataan berikut! (1) Salat fardu hukumnya wajib bagi setiap muslim yang memenuhi syarat. (2) Salat berjamaah memupuk rasa persaudaraan dan kebersamaan. (3) Makmum adalah orang yang memimpin salat di depan. (4) Rukun salat harus dilakukan secara berurutan dan tidak boleh ditinggalkan. Pernyataan yang tepat ditunjukkan oleh nomor ....",
+          "options": [
+            "(1), (2), dan (4)",
+            "(1) dan (3)",
+            "(2) dan (3)"
+          ],
+          "answer": 0,
+          "hint": "A. (1), (2), dan (4)",
+          "explanation": "Jawaban yang tepat adalah (1), (2), dan (4). Pernyataan (1), (2), dan (4) benar. Pernyataan (3) salah karena yang memimpin salat adalah imam."
+        },
+        {
+          "q": "Sifa sudah hafal bacaan salat dan tahu cara berwudu. Saat salat berjamaah di rumah bersama keluarga, ayahnya memintanya menjadi makmum di barisan belakang. Bagaimana posisi Sifa yang benar?",
+          "options": [
+            "berdiri sejajar di sebelah kanan imam tanpa jarak",
+            "berdiri di saf belakang imam dengan niat mengikuti imam",
+            "berdiri di depan imam agar terlihat jelas"
+          ],
+          "answer": 1,
+          "hint": "B. berdiri di saf belakang imam dengan niat mengikuti imam",
+          "explanation": "Jawaban yang tepat adalah berdiri di saf belakang imam dengan niat mengikuti imam. Makmum berdiri di belakang imam dan berniat mengikuti imam."
+        },
+        {
+          "q": "Bagas mengerjakan salat Asar, tetapi lupa tidak membaca Surah Al-Fatihah pada seluruh rakaat karena terburu-buru. Bagaimana hukum salat Bagas tersebut?",
+          "options": [
+            "sah karena sudah membaca doa yang lain",
+            "tidak sah karena membaca Al-Fatihah termasuk rukun salat",
+            "tetap sah asal jumlah rakaatnya empat"
+          ],
+          "answer": 1,
+          "hint": "B. tidak sah karena membaca Al-Fatihah termasuk rukun salat",
+          "explanation": "Jawaban yang tepat adalah tidak sah karena membaca Al-Fatihah termasuk rukun salat. Membaca Al-Fatihah adalah rukun salat, sehingga salat tanpa Al-Fatihah tidak sah."
+        },
+        {
+          "q": "Saat salat berjamaah berlangsung, adik yang duduk di sebelah Nisa terlihat bercanda dan tertawa sehingga mengganggu kekhusyukan. Sikap bijak yang sebaiknya dilakukan Nisa setelah salat selesai adalah ....",
+          "options": [
+            "memarahinya dengan keras di depan semua orang",
+            "menasihatinya dengan lembut agar saat salat harus khusyuk dan tertib",
+            "membiarkannya terus bercanda setiap kali salat"
+          ],
+          "answer": 1,
+          "hint": "B. menasihatinya dengan lembut agar saat salat harus khusyuk dan tertib",
+          "explanation": "Jawaban yang tepat adalah menasihatinya dengan lembut agar saat salat harus khusyuk dan tertib. Menasihati dengan lembut adalah sikap yang bijak dan baik."
+        },
+        {
+          "q": "Perhatikan pasangan waktu dan jumlah rakaat salat fardu berikut: Subuh 2 rakaat, Zuhur 4 rakaat, Asar 4 rakaat, Magrib 3 rakaat, Isya 4 rakaat. Jika seorang anak mengerjakan salat Subuh dan Magrib pada hari ini, berapa total rakaat salat fardu yang sudah ia kerjakan?",
+          "options": [
+            "5 rakaat",
+            "6 rakaat",
+            "7 rakaat"
+          ],
+          "answer": 0,
+          "hint": "A. 5 rakaat",
+          "explanation": "Jawaban yang tepat adalah 5 rakaat. Subuh 2 rakaat + Magrib 3 rakaat = 5 rakaat."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Mengapa salat berjamaah lebih diutamakan daripada salat sendirian?",
+          "options": [
+            "karena salat berjamaah tidak perlu menghadap kiblat",
+            "karena pahala salat berjamaah jauh lebih besar dan mempererat ukhuwah",
+            "karena salat berjamaah tidak memerlukan niat"
+          ],
+          "answer": 1,
+          "hint": "B. karena pahala salat berjamaah jauh lebih besar dan mempererat ukhuwah",
+          "explanation": "Jawaban yang tepat adalah karena pahala salat berjamaah jauh lebih besar dan mempererat ukhuwah. Salat berjamaah berpahala lebih besar dan mempererat persaudaraan (ukhuwah).",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NjAgMjUyIiB3aWR0aD0iNjYwIiBoZWlnaHQ9IjI1MiIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwNSIgcng9IjEyIiBmaWxsPSIjZmZmZGU3IiBzdHJva2U9IiNiZGJkYmQiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSIzMDAiIGhlaWdodD0iMjA1IiByeD0iMTIiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSIxOTAiIHk9IjM1IiB3aWR0aD0iODAiIGhlaWdodD0iNjIiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzc4OTA5YyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjIzMCIgeTE9IjM1IiB4Mj0iMjMwIiB5Mj0iOTciIHN0cm9rZT0iIzc4OTA5YyIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjE5MCIgeTE9IjY2IiB4Mj0iMjcwIiB5Mj0iNjYiIHN0cm9rZT0iIzc4OTA5YyIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjIwIiB5MT0iMTg1IiB4Mj0iMjk2IiB5Mj0iMTg1IiBzdHJva2U9IiM5ZTllOWUiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjcwIiB5PSIxODQiIHdpZHRoPSI5MCIgaGVpZ2h0PSIxMCIgcng9IjMiIGZpbGw9IiM0M2EwNDciIHN0cm9rZT0iIzFiNWUyMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iNzYiIHk9IjE4NyIgd2lkdGg9Ijc4IiBoZWlnaHQ9IjQiIHJ4PSIyIiBmaWxsPSIjYTVkNmE3Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA1LDE4NSkgc2NhbGUoMC45KSI+PHBhdGggZD0iTTAsLTYyIEwwLC02IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC02MiBMMCwtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDU1YTY0IiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTMsLTMgTDE0LC0zIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMywtMyBMMTQsLTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVkNDAzNyIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNjIgTDAsLTExMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNjIgTDAsLTExMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzhlNmM5IiBzdHJva2Utd2lkdGg9IjI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIyIiBjeT0iLTEzNiIgcj0iMTMiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlnb24gcG9pbnRzPSIxNCwtMTM2IDE5LC0xMzIgMTQsLTEzMCIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjgiIGN5PSItMTM3IiByPSIxLjgiIGZpbGw9IiMyMTIxMjEiLz48cGF0aCBkPSJNNiAtMTI4IFExMCAtMTI2IDEzIC0xMjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNLTExIC0xMzkgUS0xMSAtMTU1IDIgLTE1NSBRMTUgLTE1NSAxNSAtMTM5IFoiIGZpbGw9IiMyNjMyMzgiLz48cGF0aCBkPSJNMiwtMTA2IEw3LC04NCBMMjIsLTk1IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yLC0xMDYgTDcsLTg0IEwyMiwtOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M4ZTZjOSIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIyMiIgY3k9Ii05NSIgcj0iNC41IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxyZWN0IHg9IjM1MiIgeT0iOCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMDUiIHJ4PSIxMiIgZmlsbD0iI2YxZjhlOSIgc3Ryb2tlPSIjYmRiZGJkIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNjA4IDE4NSBWMTAwIEExNi4wIDE2LjAgMCAwIDEgNjQwIDEwMCBWMTg1IFoiIGZpbGw9IiNmZmY4ZTEiIHN0cm9rZT0iI2Y5YTgyNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTYxNiAxODUgVjEwMCBBOC4wIDguMCAwIDAgMSA2MzIgMTAwIFYxODUgWiIgZmlsbD0iI2ZmZTA4MiIvPjxyZWN0IHg9IjM2MiIgeT0iMTg1IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjEwIiByeD0iMyIgZmlsbD0iIzQzYTA0NyIgc3Ryb2tlPSIjMWI1ZTIwIiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzOTUsMTg1KSBzY2FsZSgwLjkpIj48cGF0aCBkPSJNMCwtNjIgTDAsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC02IiBmaWxsPSJub25lIiBzdHJva2U9IiM0NTVhNjQiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMywtMyBMMTQsLTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zLC0zIEwxNCwtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWQ0MDM3IiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC02MiBMMCwtMTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC02MiBMMCwtMTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNiYmRlZmIiIHN0cm9rZS13aWR0aD0iMjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIiIGN5PSItMTM2IiByPSIxMyIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjE0LC0xMzYgMTksLTEzMiAxNCwtMTMwIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iOCIgY3k9Ii0xMzciIHI9IjEuOCIgZmlsbD0iIzIxMjEyMSIvPjxwYXRoIGQ9Ik02IC0xMjggUTEwIC0xMjYgMTMgLTEyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik0tMTEgLTEzOSBRLTExIC0xNTUgMiAtMTU1IFExNSAtMTU1IDE1IC0xMzkgWiIgZmlsbD0iIzI2MzIzOCIvPjxwYXRoIGQ9Ik0yLC0xMDYgTDcsLTg0IEwyMiwtOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTIsLTEwNiBMNywtODQgTDIyLC05NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmJkZWZiIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIyIiBjeT0iLTk1IiByPSI0LjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDU1LDE4NSkgc2NhbGUoMC45KSI+PHBhdGggZD0iTTAsLTYyIEwwLC02IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC02MiBMMCwtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDU1YTY0IiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTMsLTMgTDE0LC0zIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMywtMyBMMTQsLTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzVkNDAzNyIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNjIgTDAsLTExMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNjIgTDAsLTExMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzhlNmM5IiBzdHJva2Utd2lkdGg9IjI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIyIiBjeT0iLTEzNiIgcj0iMTMiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlnb24gcG9pbnRzPSIxNCwtMTM2IDE5LC0xMzIgMTQsLTEzMCIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjgiIGN5PSItMTM3IiByPSIxLjgiIGZpbGw9IiMyMTIxMjEiLz48cGF0aCBkPSJNNiAtMTI4IFExMCAtMTI2IDEzIC0xMjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNLTExIC0xMzkgUS0xMSAtMTU1IDIgLTE1NSBRMTUgLTE1NSAxNSAtMTM5IFoiIGZpbGw9IiMyNjMyMzgiLz48cGF0aCBkPSJNMiwtMTA2IEw3LC04NCBMMjIsLTk1IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yLC0xMDYgTDcsLTg0IEwyMiwtOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M4ZTZjOSIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIyMiIgY3k9Ii05NSIgcj0iNC41IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxNSwxODUpIHNjYWxlKDAuOSkiPjxwYXRoIGQ9Ik0wLC02MiBMMCwtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjE3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMCwtNjIgTDAsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zLC0zIEwxNCwtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTMsLTMgTDE0LC0zIiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZDQwMzciIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC0xMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIyOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC0xMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZTBiMiIgc3Ryb2tlLXdpZHRoPSIyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMiIgY3k9Ii0xMzYiIHI9IjEzIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMTQsLTEzNiAxOSwtMTMyIDE0LC0xMzAiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI4IiBjeT0iLTEzNyIgcj0iMS44IiBmaWxsPSIjMjEyMTIxIi8+PHBhdGggZD0iTTYgLTEyOCBRMTAgLTEyNiAxMyAtMTI4IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTS0xMSAtMTM5IFEtMTEgLTE1NSAyIC0xNTUgUTE1IC0xNTUgMTUgLTEzOSBaIiBmaWxsPSIjMjYzMjM4Ii8+PHBhdGggZD0iTTIsLTEwNiBMNywtODQgTDIyLC05NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMiwtMTA2IEw3LC04NCBMMjIsLTk1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmUwYjIiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjIiIGN5PSItOTUiIHI9IjQuNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NzUsMTg1KSBzY2FsZSgwLjkpIj48cGF0aCBkPSJNMCwtNjIgTDAsLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAsLTYyIEwwLC02IiBmaWxsPSJub25lIiBzdHJva2U9IiM0NTVhNjQiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMywtMyBMMTQsLTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0zLC0zIEwxNCwtMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWQ0MDM3IiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC02MiBMMCwtMTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0wLC02MiBMMCwtMTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNlMWJlZTciIHN0cm9rZS13aWR0aD0iMjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIiIGN5PSItMTM2IiByPSIxMyIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjE0LC0xMzYgMTksLTEzMiAxNCwtMTMwIiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iOCIgY3k9Ii0xMzciIHI9IjEuOCIgZmlsbD0iIzIxMjEyMSIvPjxwYXRoIGQ9Ik02IC0xMjggUTEwIC0xMjYgMTMgLTEyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik0tMTEgLTEzOSBRLTExIC0xNTUgMiAtMTU1IFExNSAtMTU1IDE1IC0xMzkgWiIgZmlsbD0iIzI2MzIzOCIvPjxwYXRoIGQ9Ik0yLC0xMDYgTDcsLTg0IEwyMiwtOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTIsLTEwNiBMNywtODQgTDIyLC05NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTFiZWU3IiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIyIiBjeT0iLTk1IiByPSI0LjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PHRleHQgeD0iMTU4IiB5PSIyMzgiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiM0NDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5TYWxhdCBzZW5kaXJpYW48L3RleHQ+PHRleHQgeD0iNTAyIiB5PSIyMzgiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiM0NDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5TYWxhdCBiZXJqYW1hYWg8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Dua gambar: seorang anak salat sendirian di kamar dan sekelompok anak salat berjamaah di masjid"
+        },
+        {
+          "q": "Pada waktu adzan dikumandangkan, kalimat \"Asyhadu anna Muhammadar rasulullah\" memiliki makna kesaksian bahwa ....",
+          "options": [
+            "Nabi Muhammad saw. adalah utusan Allah",
+            "salat sudah selesai dikerjakan",
+            "waktu tidur telah tiba"
+          ],
+          "answer": 0,
+          "hint": "A. Nabi Muhammad saw. adalah utusan Allah",
+          "explanation": "Jawaban yang tepat adalah Nabi Muhammad saw. adalah utusan Allah. Kalimat tersebut adalah kesaksian bahwa Nabi Muhammad saw. adalah utusan Allah."
+        },
+        {
+          "q": "Seorang siswa ingin melatih diri agar terbiasa disiplin waktu salat. Kebiasaan harian manakah yang paling mendukung tujuan tersebut?",
+          "options": [
+            "menunggu panggilan berulang kali baru berwudu",
+            "memperhatikan jadwal waktu salat dan menyegerakan salat ketika adzan berkumandang",
+            "mengerjakan salat hanya saat hari libur saja"
+          ],
+          "answer": 1,
+          "hint": "B. memperhatikan jadwal waktu salat dan menyegerakan salat ketika adzan berkumandang",
+          "explanation": "Jawaban yang tepat adalah memperhatikan jadwal waktu salat dan menyegerakan salat ketika adzan berkumandang. Disiplin salat dilatih dengan memperhatikan jadwal dan menyegerakan salat saat adzan."
+        },
+        {
+          "q": "Manakah di antara situasi berikut yang menunjukkan pemahaman yang benar tentang imam, makmum, dan makmum masbuk?",
+          "options": [
+            "Imam memimpin salat, makmum mengikuti imam, dan makmum masbuk adalah makmum yang datang terlambat sehingga perlu melengkapi rakaat yang tertinggal",
+            "Makmum memimpin salat, imam mengikuti makmum, dan makmum masbuk adalah orang yang mengumandangkan adzan",
+            "Makmum masbuk adalah imam yang memimpin salat sendirian tanpa jamaah"
+          ],
+          "answer": 0,
+          "hint": "A. Imam memimpin salat, makmum mengikuti imam, dan makmum masbuk adalah makmum yang datang terlambat sehingga perlu melengkapi rakaat yang tertinggal",
+          "explanation": "Jawaban yang tepat adalah Imam memimpin salat, makmum mengikuti imam, dan makmum masbuk adalah makmum yang datang terlambat sehingga perlu melengkapi rakaat yang tertinggal. Imam memimpin, makmum mengikuti, dan makmum masbuk adalah makmum yang terlambat dan melengkapi rakaat yang tertinggal."
+        }
+      ],
+      "fill": []
     },
     {
       "id": "inggris",
