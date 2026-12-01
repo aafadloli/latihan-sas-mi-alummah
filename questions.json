@@ -1658,7 +1658,603 @@
       "name": "Matematika",
       "short": "MTK",
       "duration": 60,
-      "status": "unavailable"
+      "questions": [
+        {
+          "q": "Pada bilangan 54, angka 5 menempati nilai tempat ....",
+          "options": [
+            "satuan",
+            "puluhan",
+            "ratusan"
+          ],
+          "answer": 1,
+          "hint": "B. puluhan",
+          "explanation": "Jawaban yang tepat adalah puluhan. Angka 5 pada 54 berada di tempat puluhan, nilainya 50."
+        },
+        {
+          "q": "Bilangan yang terdiri dari 3 puluhan dan 7 satuan adalah ....",
+          "options": [
+            "37",
+            "73",
+            "307"
+          ],
+          "answer": 0,
+          "hint": "A. 37",
+          "explanation": "Jawaban yang tepat adalah 37. 3 puluhan = 30, ditambah 7 satuan = 37."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Banyaknya batang lidi pada gambar tersebut adalah ....",
+          "options": [
+            "20",
+            "24",
+            "42"
+          ],
+          "answer": 1,
+          "hint": "B. 24",
+          "explanation": "Jawaban yang tepat adalah 24. 2 ikat berisi 10 batang = 20, ditambah 4 batang lepas = 24.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMTY1IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjE2NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMzAiIHkxPSIzMCIgeDI9IjMwIiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjM2IiB5MT0iMzAiIHgyPSIzNiIgeTI9IjEyMCIgc3Ryb2tlPSIjYTE3ODNiIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSI0MiIgeTE9IjMwIiB4Mj0iNDIiIHkyPSIxMjAiIHN0cm9rZT0iI2ExNzgzYiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iNDgiIHkxPSIzMCIgeDI9IjQ4IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjU0IiB5MT0iMzAiIHgyPSI1NCIgeTI9IjEyMCIgc3Ryb2tlPSIjYTE3ODNiIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSI2MCIgeTE9IjMwIiB4Mj0iNjAiIHkyPSIxMjAiIHN0cm9rZT0iI2ExNzgzYiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iNjYiIHkxPSIzMCIgeDI9IjY2IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjcyIiB5MT0iMzAiIHgyPSI3MiIgeTI9IjEyMCIgc3Ryb2tlPSIjYTE3ODNiIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSI3OCIgeTE9IjMwIiB4Mj0iNzgiIHkyPSIxMjAiIHN0cm9rZT0iI2ExNzgzYiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iODQiIHkxPSIzMCIgeDI9Ijg0IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iMjUiIHk9IjY5IiB3aWR0aD0iNjYiIGhlaWdodD0iMTIiIHJ4PSIzIiBmaWxsPSIjZTUzOTM1Ii8+PGxpbmUgeDE9IjEzMCIgeTE9IjMwIiB4Mj0iMTMwIiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjEzNiIgeTE9IjMwIiB4Mj0iMTM2IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE0MiIgeTE9IjMwIiB4Mj0iMTQyIiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE0OCIgeTE9IjMwIiB4Mj0iMTQ4IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE1NCIgeTE9IjMwIiB4Mj0iMTU0IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE2MCIgeTE9IjMwIiB4Mj0iMTYwIiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE2NiIgeTE9IjMwIiB4Mj0iMTY2IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE3MiIgeTE9IjMwIiB4Mj0iMTcyIiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE3OCIgeTE9IjMwIiB4Mj0iMTc4IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE4NCIgeTE9IjMwIiB4Mj0iMTg0IiB5Mj0iMTIwIiBzdHJva2U9IiNhMTc4M2IiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iMTI1IiB5PSI2OSIgd2lkdGg9IjY2IiBoZWlnaHQ9IjEyIiByeD0iMyIgZmlsbD0iI2U1MzkzNSIvPjxsaW5lIHgxPSIyNTAiIHkxPSI0MCIgeDI9IjI1MCIgeTI9IjEyMCIgc3Ryb2tlPSIjYTE3ODNiIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIyNjYiIHkxPSI0MCIgeDI9IjI2NiIgeTI9IjEyMCIgc3Ryb2tlPSIjYTE3ODNiIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIyODIiIHkxPSI0MCIgeDI9IjI4MiIgeTI9IjEyMCIgc3Ryb2tlPSIjYTE3ODNiIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIyOTgiIHkxPSI0MCIgeDI9IjI5OCIgeTI9IjEyMCIgc3Ryb2tlPSIjYTE3ODNiIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjYwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiM1NTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiPjEwIGJhdGFuZzwvdGV4dD48dGV4dCB4PSIxNjAiIHk9IjE0OCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzU1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+MTAgYmF0YW5nPC90ZXh0Pjx0ZXh0IHg9IjI4MiIgeT0iMTQ4IiBmb250LXNpemU9IjE1IiBmaWxsPSIjNTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0ibm9ybWFsIj40IGJhdGFuZzwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "2 ikat lidi masing-masing berisi 10 batang dan 4 batang lidi lepas"
+        },
+        {
+          "q": "Tanda perbandingan yang tepat untuk mengisi titik-titik pada 28 ... 35 adalah ....",
+          "options": [
+            "<",
+            "=",
+            ">"
+          ],
+          "answer": 0,
+          "hint": "A. <",
+          "explanation": "Jawaban yang tepat adalah <. 28 lebih kecil daripada 35, sehingga 28 < 35."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Tanda yang tepat untuk membandingkan banyak apel di kiri dan di kanan adalah ....",
+          "options": [
+            ">",
+            "=",
+            "<"
+          ],
+          "answer": 1,
+          "hint": "B. =",
+          "explanation": "Jawaban yang tepat adalah =. Apel di kiri ada 15 dan di kanan ada 15, jadi banyaknya sama (=).",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMTc2IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjE3NiIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjE0IiBoZWlnaHQ9IjE2MCIgcng9IjEwIiBmaWxsPSIjZmZmOGUxIiBzdHJva2U9IiNmZmIzMDAiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjI5OCIgeT0iOCIgd2lkdGg9IjIxNCIgaGVpZ2h0PSIxNjAiIHJ4PSIxMCIgZmlsbD0iI2ZmZjhlMSIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzOCIgY3k9IjUwIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjM3IiB5PSIzMSIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI3IiBmaWxsPSIjNWQ0MDM3Ii8+PGVsbGlwc2UgY3g9IjQ0IiBjeT0iMzQiIHJ4PSI2IiByeT0iMyIgZmlsbD0iIzQzYTA0NyIvPjxlbGxpcHNlIGN4PSIzMyIgY3k9IjQ1IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9Ijc2IiBjeT0iNTAiIHI9IjE0IiBmaWxsPSIjZTUzOTM1IiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iNzUiIHk9IjMxIiB3aWR0aD0iMi41IiBoZWlnaHQ9IjciIGZpbGw9IiM1ZDQwMzciLz48ZWxsaXBzZSBjeD0iODIiIGN5PSIzNCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjcxIiBjeT0iNDUiIHJ4PSIzIiByeT0iNC41IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTE0IiBjeT0iNTAiIHI9IjE0IiBmaWxsPSIjZTUzOTM1IiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMTEzIiB5PSIzMSIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI3IiBmaWxsPSIjNWQ0MDM3Ii8+PGVsbGlwc2UgY3g9IjEyMCIgY3k9IjM0IiByeD0iNiIgcnk9IjMiIGZpbGw9IiM0M2EwNDciLz48ZWxsaXBzZSBjeD0iMTA5IiBjeT0iNDUiIHJ4PSIzIiByeT0iNC41IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTUyIiBjeT0iNTAiIHI9IjE0IiBmaWxsPSIjZTUzOTM1IiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMTUxIiB5PSIzMSIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI3IiBmaWxsPSIjNWQ0MDM3Ii8+PGVsbGlwc2UgY3g9IjE1OCIgY3k9IjM0IiByeD0iNiIgcnk9IjMiIGZpbGw9IiM0M2EwNDciLz48ZWxsaXBzZSBjeD0iMTQ3IiBjeT0iNDUiIHJ4PSIzIiByeT0iNC41IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNTAiIHI9IjE0IiBmaWxsPSIjZTUzOTM1IiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMTg5IiB5PSIzMSIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI3IiBmaWxsPSIjNWQ0MDM3Ii8+PGVsbGlwc2UgY3g9IjE5NiIgY3k9IjM0IiByeD0iNiIgcnk9IjMiIGZpbGw9IiM0M2EwNDciLz48ZWxsaXBzZSBjeD0iMTg1IiBjeT0iNDUiIHJ4PSIzIiByeT0iNC41IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMzgiIGN5PSI5MiIgcj0iMTQiIGZpbGw9IiNlNTM5MzUiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIzNyIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0NCIgY3k9Ijc2IiByeD0iNiIgcnk9IjMiIGZpbGw9IiM0M2EwNDciLz48ZWxsaXBzZSBjeD0iMzMiIGN5PSI4NyIgcng9IjMiIHJ5PSI0LjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMzUiLz48Y2lyY2xlIGN4PSI3NiIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9Ijc1IiB5PSI3MyIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI3IiBmaWxsPSIjNWQ0MDM3Ii8+PGVsbGlwc2UgY3g9IjgyIiBjeT0iNzYiIHJ4PSI2IiByeT0iMyIgZmlsbD0iIzQzYTA0NyIvPjxlbGxpcHNlIGN4PSI3MSIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjExNCIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjExMyIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIxMjAiIGN5PSI3NiIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjEwOSIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjE1MiIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjE1MSIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIxNTgiIGN5PSI3NiIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjE0NyIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjE4OSIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIxOTYiIGN5PSI3NiIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjE4NSIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjM4IiBjeT0iMTM0IiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjM3IiB5PSIxMTUiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0NCIgY3k9IjExOCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjMzIiBjeT0iMTI5IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9Ijc2IiBjeT0iMTM0IiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9Ijc1IiB5PSIxMTUiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI4MiIgY3k9IjExOCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjcxIiBjeT0iMTI5IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjExNCIgY3k9IjEzNCIgcj0iMTQiIGZpbGw9IiNlNTM5MzUiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIxMTMiIHk9IjExNSIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI3IiBmaWxsPSIjNWQ0MDM3Ii8+PGVsbGlwc2UgY3g9IjEyMCIgY3k9IjExOCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjEwOSIgY3k9IjEyOSIgcng9IjMiIHJ5PSI0LjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMzUiLz48Y2lyY2xlIGN4PSIxNTIiIGN5PSIxMzQiIHI9IjE0IiBmaWxsPSIjZTUzOTM1IiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMTUxIiB5PSIxMTUiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIxNTgiIGN5PSIxMTgiIHJ4PSI2IiByeT0iMyIgZmlsbD0iIzQzYTA0NyIvPjxlbGxpcHNlIGN4PSIxNDciIGN5PSIxMjkiIHJ4PSIzIiByeT0iNC41IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTkwIiBjeT0iMTM0IiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjE4OSIgeT0iMTE1IiB3aWR0aD0iMi41IiBoZWlnaHQ9IjciIGZpbGw9IiM1ZDQwMzciLz48ZWxsaXBzZSBjeD0iMTk2IiBjeT0iMTE4IiByeD0iNiIgcnk9IjMiIGZpbGw9IiM0M2EwNDciLz48ZWxsaXBzZSBjeD0iMTg1IiBjeT0iMTI5IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjMyOCIgY3k9IjUwIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjMyNyIgeT0iMzEiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIzMzQiIGN5PSIzNCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjMyMyIgY3k9IjQ1IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjM2NiIgY3k9IjUwIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjM2NSIgeT0iMzEiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIzNzIiIGN5PSIzNCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjM2MSIgY3k9IjQ1IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjQwNCIgY3k9IjUwIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQwMyIgeT0iMzEiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0MTAiIGN5PSIzNCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjM5OSIgY3k9IjQ1IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjQ0MiIgY3k9IjUwIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQ0MSIgeT0iMzEiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0NDgiIGN5PSIzNCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjQzNyIgY3k9IjQ1IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjQ4MCIgY3k9IjUwIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQ3OSIgeT0iMzEiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0ODYiIGN5PSIzNCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjQ3NSIgY3k9IjQ1IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjMyOCIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjMyNyIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIzMzQiIGN5PSI3NiIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjMyMyIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjM2NiIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjM2NSIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIzNzIiIGN5PSI3NiIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjM2MSIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjQwNCIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQwMyIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0MTAiIGN5PSI3NiIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjM5OSIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjQ0MiIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQ0MSIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0NDgiIGN5PSI3NiIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjQzNyIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjQ4MCIgY3k9IjkyIiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQ3OSIgeT0iNzMiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0ODYiIGN5PSI3NiIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjQ3NSIgY3k9Ijg3IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjMyOCIgY3k9IjEzNCIgcj0iMTQiIGZpbGw9IiNlNTM5MzUiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIzMjciIHk9IjExNSIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI3IiBmaWxsPSIjNWQ0MDM3Ii8+PGVsbGlwc2UgY3g9IjMzNCIgY3k9IjExOCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjMyMyIgY3k9IjEyOSIgcng9IjMiIHJ5PSI0LjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMzUiLz48Y2lyY2xlIGN4PSIzNjYiIGN5PSIxMzQiIHI9IjE0IiBmaWxsPSIjZTUzOTM1IiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMzY1IiB5PSIxMTUiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSIzNzIiIGN5PSIxMTgiIHJ4PSI2IiByeT0iMyIgZmlsbD0iIzQzYTA0NyIvPjxlbGxpcHNlIGN4PSIzNjEiIGN5PSIxMjkiIHJ4PSIzIiByeT0iNC41IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iNDA0IiBjeT0iMTM0IiByPSIxNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjQwMyIgeT0iMTE1IiB3aWR0aD0iMi41IiBoZWlnaHQ9IjciIGZpbGw9IiM1ZDQwMzciLz48ZWxsaXBzZSBjeD0iNDEwIiBjeT0iMTE4IiByeD0iNiIgcnk9IjMiIGZpbGw9IiM0M2EwNDciLz48ZWxsaXBzZSBjeD0iMzk5IiBjeT0iMTI5IiByeD0iMyIgcnk9IjQuNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4zNSIvPjxjaXJjbGUgY3g9IjQ0MiIgY3k9IjEzNCIgcj0iMTQiIGZpbGw9IiNlNTM5MzUiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSI0NDEiIHk9IjExNSIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI3IiBmaWxsPSIjNWQ0MDM3Ii8+PGVsbGlwc2UgY3g9IjQ0OCIgY3k9IjExOCIgcng9IjYiIHJ5PSIzIiBmaWxsPSIjNDNhMDQ3Ii8+PGVsbGlwc2UgY3g9IjQzNyIgY3k9IjEyOSIgcng9IjMiIHJ5PSI0LjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMzUiLz48Y2lyY2xlIGN4PSI0ODAiIGN5PSIxMzQiIHI9IjE0IiBmaWxsPSIjZTUzOTM1IiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iNDc5IiB5PSIxMTUiIHdpZHRoPSIyLjUiIGhlaWdodD0iNyIgZmlsbD0iIzVkNDAzNyIvPjxlbGxpcHNlIGN4PSI0ODYiIGN5PSIxMTgiIHJ4PSI2IiByeT0iMyIgZmlsbD0iIzQzYTA0NyIvPjxlbGxpcHNlIGN4PSI0NzUiIGN5PSIxMjkiIHJ4PSIzIiByeT0iNC41IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMjYwIiBjeT0iODgiIHI9IjI0IiBmaWxsPSIjZTNmMmZkIiBzdHJva2U9IiMxOTc2ZDIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjI2MCIgeT0iOTciIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiMxOTc2ZDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4/PC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "15 buah apel di sebelah kiri dan 15 buah apel di sebelah kanan"
+        },
+        {
+          "q": "Bilangan 49 lebih besar daripada bilangan ....",
+          "options": [
+            "52",
+            "50",
+            "41"
+          ],
+          "answer": 2,
+          "hint": "C. 41",
+          "explanation": "Jawaban yang tepat adalah 41. Di antara pilihan, hanya 41 yang lebih kecil daripada 49."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Bilangan yang tepat untuk melengkapi pasangan bilangan dari 10 adalah ....",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "B. 4",
+          "explanation": "Jawaban yang tepat adalah 4. 10 - 6 = 4.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTkwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE5MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTUwIiB5MT0iNjIiIHgyPSI4NSIgeTI9IjExOCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMTUwIiB5MT0iNjIiIHgyPSIyMTUiIHkyPSIxMTgiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iNDIiIHI9IjMwIiBmaWxsPSIjZmZmNTlkIiBzdHJva2U9IiNmOWE4MjUiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjE1MCIgeT0iNTIiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xMDwvdGV4dD48Y2lyY2xlIGN4PSI4NSIgY3k9IjE0NSIgcj0iMzAiIGZpbGw9IiNjOGU2YzkiIHN0cm9rZT0iIzJlN2QzMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iODUiIHk9IjE1NSIgZm9udC1zaXplPSIyOCIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjY8L3RleHQ+PGNpcmNsZSBjeD0iMjE1IiBjeT0iMTQ1IiByPSIzMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMTk3NmQyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjx0ZXh0IHg9IjIxNSIgeT0iMTU2IiBmb250LXNpemU9IjMwIiBmaWxsPSIjMTk3NmQyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+PzwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Diagram pohon pasangan bilangan 10 dengan cabang 6 dan satu cabang kosong"
+        },
+        {
+          "q": "Pasangan bilangan yang jika digabungkan hasilnya 20 adalah 12 dan ....",
+          "options": [
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "B. 8",
+          "explanation": "Jawaban yang tepat adalah 8. 20 - 12 = 8."
+        },
+        {
+          "q": "Urutan bilangan 36, 19, 27 dari yang terkecil adalah ....",
+          "options": [
+            "19, 27, 36",
+            "36, 27, 19",
+            "27, 19, 36"
+          ],
+          "answer": 0,
+          "hint": "A. 19, 27, 36",
+          "explanation": "Jawaban yang tepat adalah 19, 27, 36. Dari yang terkecil: 19, 27, 36."
+        },
+        {
+          "q": "Bilangan yang berada tepat sebelum 40 adalah ....",
+          "options": [
+            "38",
+            "39",
+            "41"
+          ],
+          "answer": 1,
+          "hint": "B. 39",
+          "explanation": "Jawaban yang tepat adalah 39. Bilangan tepat sebelum 40 adalah 40 - 1 = 39."
+        },
+        {
+          "q": "Budi memiliki 14 kelereng. Ayah membelikannya lagi 8 kelereng. Jumlah kelereng Budi sekarang adalah ....",
+          "options": [
+            "21",
+            "22",
+            "23"
+          ],
+          "answer": 1,
+          "hint": "B. 22",
+          "explanation": "Jawaban yang tepat adalah 22. 14 + 8 = 22."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Banyaknya kue donat seluruhnya adalah ....",
+          "options": [
+            "16",
+            "17",
+            "18"
+          ],
+          "answer": 1,
+          "hint": "B. 17",
+          "explanation": "Jawaban yang tepat adalah 17. 12 + 5 = 17.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MzAgMTc1IiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjE3NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48Y2lyY2xlIGN4PSIyOCIgY3k9IjM1IiByPSIxNiIgZmlsbD0iI2Y0OGZiMSIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIyOCIgY3k9IjM1IiByPSI1LjI4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNhMDUyMmQiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMjAiIGN5PSIyOSIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMzYiIGN5PSIzMCIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMzQiIGN5PSI0MyIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMjEiIGN5PSI0MiIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iNjYiIGN5PSIzNSIgcj0iMTYiIGZpbGw9IiNmNDhmYjEiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNjYiIGN5PSIzNSIgcj0iNS4yOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjU4IiBjeT0iMjkiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9Ijc0IiBjeT0iMzAiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjcyIiBjeT0iNDMiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjU5IiBjeT0iNDIiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjEwNCIgY3k9IjM1IiByPSIxNiIgZmlsbD0iI2Y0OGZiMSIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxMDQiIGN5PSIzNSIgcj0iNS4yOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9Ijk2IiBjeT0iMjkiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjExMiIgY3k9IjMwIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIxMTAiIGN5PSI0MyIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iOTciIGN5PSI0MiIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMTQyIiBjeT0iMzUiIHI9IjE2IiBmaWxsPSIjZjQ4ZmIxIiBzdHJva2U9IiNhMDUyMmQiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjE0MiIgY3k9IjM1IiByPSI1LjI4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNhMDUyMmQiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMTM0IiBjeT0iMjkiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjE1MCIgY3k9IjMwIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIxNDgiIGN5PSI0MyIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMTM1IiBjeT0iNDIiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjE4MCIgY3k9IjM1IiByPSIxNiIgZmlsbD0iI2Y0OGZiMSIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxODAiIGN5PSIzNSIgcj0iNS4yOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjE3MiIgY3k9IjI5IiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIxODgiIGN5PSIzMCIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMTg2IiBjeT0iNDMiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjE3MyIgY3k9IjQyIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIyMTgiIGN5PSIzNSIgcj0iMTYiIGZpbGw9IiNmNDhmYjEiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMjE4IiBjeT0iMzUiIHI9IjUuMjgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIyMTAiIGN5PSIyOSIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMjI2IiBjeT0iMzAiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjIyNCIgY3k9IjQzIiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIyMTEiIGN5PSI0MiIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMjgiIGN5PSI3NSIgcj0iMTYiIGZpbGw9IiNmNDhmYjEiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMjgiIGN5PSI3NSIgcj0iNS4yOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjIwIiBjeT0iNjkiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjM2IiBjeT0iNzAiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjM0IiBjeT0iODMiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjIxIiBjeT0iODIiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjY2IiBjeT0iNzUiIHI9IjE2IiBmaWxsPSIjZjQ4ZmIxIiBzdHJva2U9IiNhMDUyMmQiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjY2IiBjeT0iNzUiIHI9IjUuMjgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI1OCIgY3k9IjY5IiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSI3NCIgY3k9IjcwIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSI3MiIgY3k9IjgzIiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSI1OSIgY3k9IjgyIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIxMDQiIGN5PSI3NSIgcj0iMTYiIGZpbGw9IiNmNDhmYjEiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTA0IiBjeT0iNzUiIHI9IjUuMjgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI5NiIgY3k9IjY5IiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSI3MCIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMTEwIiBjeT0iODMiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9Ijk3IiBjeT0iODIiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjE0MiIgY3k9Ijc1IiByPSIxNiIgZmlsbD0iI2Y0OGZiMSIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxNDIiIGN5PSI3NSIgcj0iNS4yOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjEzNCIgY3k9IjY5IiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSI3MCIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMTQ4IiBjeT0iODMiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjEzNSIgY3k9IjgyIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIxODAiIGN5PSI3NSIgcj0iMTYiIGZpbGw9IiNmNDhmYjEiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTgwIiBjeT0iNzUiIHI9IjUuMjgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIxNzIiIGN5PSI2OSIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMTg4IiBjeT0iNzAiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjE4NiIgY3k9IjgzIiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIxNzMiIGN5PSI4MiIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMjE4IiBjeT0iNzUiIHI9IjE2IiBmaWxsPSIjZjQ4ZmIxIiBzdHJva2U9IiNhMDUyMmQiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjIxOCIgY3k9Ijc1IiByPSI1LjI4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNhMDUyMmQiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMjEwIiBjeT0iNjkiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjIyNiIgY3k9IjcwIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIyMjQiIGN5PSI4MyIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMjExIiBjeT0iODIiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjx0ZXh0IHg9IjI2OCIgeT0iNjIiIGZvbnQtc2l6ZT0iNDQiIGZpbGw9IiNkMzJmMmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4rPC90ZXh0PjxjaXJjbGUgY3g9IjMxMCIgY3k9IjM1IiByPSIxNiIgZmlsbD0iI2Y0OGZiMSIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzMTAiIGN5PSIzNSIgcj0iNS4yOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjMwMiIgY3k9IjI5IiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIzMTgiIGN5PSIzMCIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMzE2IiBjeT0iNDMiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjMwMyIgY3k9IjQyIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIzNDgiIGN5PSIzNSIgcj0iMTYiIGZpbGw9IiNmNDhmYjEiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzQ4IiBjeT0iMzUiIHI9IjUuMjgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIzNDAiIGN5PSIyOSIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMzU2IiBjeT0iMzAiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjM1NCIgY3k9IjQzIiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIzNDEiIGN5PSI0MiIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMzg2IiBjeT0iMzUiIHI9IjE2IiBmaWxsPSIjZjQ4ZmIxIiBzdHJva2U9IiNhMDUyMmQiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjM4NiIgY3k9IjM1IiByPSI1LjI4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNhMDUyMmQiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMzc4IiBjeT0iMjkiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjM5NCIgY3k9IjMwIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIzOTIiIGN5PSI0MyIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMzc5IiBjeT0iNDIiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjMxMCIgY3k9Ijc1IiByPSIxNiIgZmlsbD0iI2Y0OGZiMSIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzMTAiIGN5PSI3NSIgcj0iNS4yOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYTA1MjJkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjMwMiIgY3k9IjY5IiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIzMTgiIGN5PSI3MCIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PGNpcmNsZSBjeD0iMzE2IiBjeT0iODMiIHI9IjEuNiIgZmlsbD0iI2ZmZjU5ZCIvPjxjaXJjbGUgY3g9IjMwMyIgY3k9IjgyIiByPSIxLjYiIGZpbGw9IiM4MGRlZWEiLz48Y2lyY2xlIGN4PSIzNDgiIGN5PSI3NSIgcj0iMTYiIGZpbGw9IiNmNDhmYjEiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzQ4IiBjeT0iNzUiIHI9IjUuMjgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2EwNTIyZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIzNDAiIGN5PSI2OSIgcj0iMS42IiBmaWxsPSIjZmZmNTlkIi8+PGNpcmNsZSBjeD0iMzU2IiBjeT0iNzAiIHI9IjEuNiIgZmlsbD0iIzgwZGVlYSIvPjxjaXJjbGUgY3g9IjM1NCIgY3k9IjgzIiByPSIxLjYiIGZpbGw9IiNmZmY1OWQiLz48Y2lyY2xlIGN4PSIzNDEiIGN5PSI4MiIgcj0iMS42IiBmaWxsPSIjODBkZWVhIi8+PHRleHQgeD0iMTE1IiB5PSIxNjAiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiM1NTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4xMjwvdGV4dD48dGV4dCB4PSIzNTAiIHk9IjE2MCIgZm9udC1zaXplPSIyMiIgZmlsbD0iIzU1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjU8L3RleHQ+PC9zdmc+",
+          "imageAlt": "12 kue donat di sebelah kiri, tanda tambah, dan 5 kue donat di sebelah kanan"
+        },
+        {
+          "q": "Di keranjang ada 25 mangga. Sebanyak 9 mangga sudah matang dan dimakan. Sisa mangga yang belum dimakan ada ....",
+          "options": [
+            "15",
+            "16",
+            "17"
+          ],
+          "answer": 1,
+          "hint": "B. 16",
+          "explanation": "Jawaban yang tepat adalah 16. 25 - 9 = 16."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Sisa telur yang tidak disilang ada ....",
+          "options": [
+            "11",
+            "12",
+            "13"
+          ],
+          "answer": 1,
+          "hint": "B. 12",
+          "explanation": "Jawaban yang tepat adalah 12. 18 - 6 = 12.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMTc1IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjE3NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48ZWxsaXBzZSBjeD0iNDAiIGN5PSIzNiIgcng9IjEyIiByeT0iMTUiIGZpbGw9IiNmZmYzZTAiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjI3IiB5MT0iMjMiIHgyPSI1MyIgeTI9IjQ5IiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjUzIiB5MT0iMjMiIHgyPSIyNyIgeTI9IjQ5IiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjkwIiBjeT0iMzYiIHJ4PSIxMiIgcnk9IjE1IiBmaWxsPSIjZmZmM2UwIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSI3NyIgeTE9IjIzIiB4Mj0iMTAzIiB5Mj0iNDkiIHN0cm9rZT0iI2QzMmYyZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMTAzIiB5MT0iMjMiIHgyPSI3NyIgeTI9IjQ5IiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjE0MCIgY3k9IjM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTI3IiB5MT0iMjMiIHgyPSIxNTMiIHkyPSI0OSIgc3Ryb2tlPSIjZDMyZjJmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIxNTMiIHkxPSIyMyIgeDI9IjEyNyIgeTI9IjQ5IiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjE5MCIgY3k9IjM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTc3IiB5MT0iMjMiIHgyPSIyMDMiIHkyPSI0OSIgc3Ryb2tlPSIjZDMyZjJmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIyMDMiIHkxPSIyMyIgeDI9IjE3NyIgeTI9IjQ5IiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjI0MCIgY3k9IjM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjI3IiB5MT0iMjMiIHgyPSIyNTMiIHkyPSI0OSIgc3Ryb2tlPSIjZDMyZjJmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIyNTMiIHkxPSIyMyIgeDI9IjIyNyIgeTI9IjQ5IiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjI5MCIgY3k9IjM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjc3IiB5MT0iMjMiIHgyPSIzMDMiIHkyPSI0OSIgc3Ryb2tlPSIjZDMyZjJmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIzMDMiIHkxPSIyMyIgeDI9IjI3NyIgeTI9IjQ5IiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjQwIiBjeT0iODYiIHJ4PSIxMiIgcnk9IjE1IiBmaWxsPSIjZmZmM2UwIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN4PSI5MCIgY3k9Ijg2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMTQwIiBjeT0iODYiIHJ4PSIxMiIgcnk9IjE1IiBmaWxsPSIjZmZmM2UwIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN4PSIxOTAiIGN5PSI4NiIgcng9IjEyIiByeT0iMTUiIGZpbGw9IiNmZmYzZTAiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3g9IjI0MCIgY3k9Ijg2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMjkwIiBjeT0iODYiIHJ4PSIxMiIgcnk9IjE1IiBmaWxsPSIjZmZmM2UwIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN4PSI0MCIgY3k9IjEzNiIgcng9IjEyIiByeT0iMTUiIGZpbGw9IiNmZmYzZTAiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3g9IjkwIiBjeT0iMTM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMTQwIiBjeT0iMTM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMTkwIiBjeT0iMTM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMjQwIiBjeT0iMTM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMjkwIiBjeT0iMTM2IiByeD0iMTIiIHJ5PSIxNSIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+          "imageAlt": "18 butir telur, 6 butir di antaranya diberi tanda silang"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Nama bangun datar pada gambar tersebut adalah ....",
+          "options": [
+            "segitiga",
+            "persegi",
+            "segilima"
+          ],
+          "answer": 1,
+          "hint": "B. persegi",
+          "explanation": "Jawaban yang tepat adalah persegi. Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku adalah persegi.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMTAgMTgwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjE4MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI0MCIgeT0iMjUiIHdpZHRoPSIxMzAiIGhlaWdodD0iMTMwIiBmaWxsPSIjZmZjYzgwIiBzdHJva2U9IiNlNjUxMDAiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik00MCA0NSBINjAgVjI1IiBmaWxsPSJub25lIiBzdHJva2U9IiNlNjUxMDAiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNTAgMjUgVjQ1IEgxNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U2NTEwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTQwIDEzNSBINjAgVjE1NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTY1MTAwIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTcwIDEzNSBIMTUwIFYxNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U2NTEwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjEwNSIgeTE9IjE5IiB4Mj0iMTA1IiB5Mj0iMzEiIHN0cm9rZT0iI2JmMzYwYyIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjEwNSIgeTE9IjE0OSIgeDI9IjEwNSIgeTI9IjE2MSIgc3Ryb2tlPSIjYmYzNjBjIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMzQiIHkxPSI5MCIgeDI9IjQ2IiB5Mj0iOTAiIHN0cm9rZT0iI2JmMzYwYyIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjE2NCIgeTE9IjkwIiB4Mj0iMTc2IiB5Mj0iOTAiIHN0cm9rZT0iI2JmMzYwYyIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9zdmc+",
+          "imageAlt": "Bangun datar persegi dengan empat sisi sama panjang"
+        },
+        {
+          "q": "Bangun datar yang memiliki 3 sisi dan 3 sudut disebut ....",
+          "options": [
+            "segitiga",
+            "persegi",
+            "segilima"
+          ],
+          "answer": 0,
+          "hint": "A. segitiga",
+          "explanation": "Jawaban yang tepat adalah segitiga. Bangun datar dengan 3 sisi dan 3 sudut adalah segitiga."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Benda tersebut menyerupai bangun ruang ....",
+          "options": [
+            "kerucut",
+            "tabung",
+            "bola"
+          ],
+          "answer": 1,
+          "hint": "B. tabung",
+          "explanation": "Jawaban yang tepat adalah tabung. Kaleng susu berbentuk silinder menyerupai tabung.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjAgMTgwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE4MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48ZWxsaXBzZSBjeD0iMTEwIiBjeT0iMTUwIiByeD0iNTUiIHJ5PSIxNCIgZmlsbD0iIzkwYTRhZSIvPjxyZWN0IHg9IjU1IiB5PSI0NSIgd2lkdGg9IjExMCIgaGVpZ2h0PSIxMDUiIGZpbGw9IiNiMGJlYzUiLz48cmVjdCB4PSI1NSIgeT0iNjgiIHdpZHRoPSIxMTAiIGhlaWdodD0iNjAiIGZpbGw9IiNlZjUzNTAiLz48ZWxsaXBzZSBjeD0iMTEwIiBjeT0iMTI4IiByeD0iNTUiIHJ5PSIxNCIgZmlsbD0iI2VmNTM1MCIvPjxlbGxpcHNlIGN4PSIxMTAiIGN5PSI2OCIgcng9IjU1IiByeT0iMTQiIGZpbGw9IiNlNTM5MzUiLz48ZWxsaXBzZSBjeD0iMTEwIiBjeT0iMTUwIiByeD0iNTUiIHJ5PSIxNCIgZmlsbD0iI2IwYmVjNSIvPjxyZWN0IHg9IjU1IiB5PSI0NSIgd2lkdGg9IjExMCIgaGVpZ2h0PSIxMDUiIGZpbGw9Im5vbmUiLz48ZWxsaXBzZSBjeD0iMTEwIiBjeT0iNDUiIHJ4PSI1NSIgcnk9IjE0IiBmaWxsPSIjZWNlZmYxIiBzdHJva2U9IiM3ODkwOWMiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSI1NSIgeTE9IjQ1IiB4Mj0iNTUiIHkyPSIxNTAiIHN0cm9rZT0iIzc4OTA5YyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE2NSIgeTE9IjQ1IiB4Mj0iMTY1IiB5Mj0iMTUwIiBzdHJva2U9IiM3ODkwOWMiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9Ijc1IiB5PSI4OCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjI2IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIvPjx0ZXh0IHg9IjExMCIgeT0iMTA3IiBmb250LXNpemU9IjE4IiBmaWxsPSIjYzYyODI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+U1VTVTwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Kaleng susu berbentuk silinder"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Jika bangun persegi tersebut diuraikan menurut garis putus-putus, akan terbentuk ....",
+          "options": [
+            "dua buah segitiga",
+            "dua buah segilima",
+            "satu persegi dan satu segitiga"
+          ],
+          "answer": 0,
+          "hint": "A. dua buah segitiga",
+          "explanation": "Jawaban yang tepat adalah dua buah segitiga. Garis diagonal membagi persegi menjadi dua buah segitiga.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjAgMTgwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjE4MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI0MCIgeT0iMjAiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTQwIiBmaWxsPSIjYjNlNWZjIiBzdHJva2U9IiMwMjc3YmQiIHN0cm9rZS13aWR0aD0iNCIvPjxsaW5lIHgxPSI0MCIgeTE9IjIwIiB4Mj0iMTgwIiB5Mj0iMTYwIiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWRhc2hhcnJheT0iMTAgOCIvPjwvc3ZnPg==",
+          "imageAlt": "Persegi yang dibagi garis putus-putus diagonal"
+        },
+        {
+          "q": "Nilai dari angka 6 pada bilangan 68 adalah ....",
+          "options": [
+            "6",
+            "16",
+            "60"
+          ],
+          "answer": 2,
+          "hint": "C. 60",
+          "explanation": "Jawaban yang tepat adalah 60. Angka 6 pada 68 berada di tempat puluhan, nilainya 60."
+        },
+        {
+          "q": "Pada bilangan 82, angka yang menempati nilai tempat satuan adalah ....",
+          "options": [
+            "8",
+            "2",
+            "82"
+          ],
+          "answer": 1,
+          "hint": "B. 2",
+          "explanation": "Jawaban yang tepat adalah 2. Angka 2 berada di tempat satuan."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Tanda yang tepat untuk membandingkan banyak kancing di kiri dan di kanan adalah ....",
+          "options": [
+            ">",
+            "<",
+            "="
+          ],
+          "answer": 0,
+          "hint": "A. >",
+          "explanation": "Jawaban yang tepat adalah >. Kiri: 30 kancing. Kanan: 20 + 7 = 27 kancing. Karena 30 lebih besar daripada 27, tandanya >.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjAgMTY2IiB3aWR0aD0iNTYwIiBoZWlnaHQ9IjE2NiIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjQ0IiBoZWlnaHQ9IjE1MCIgcng9IjEwIiBmaWxsPSIjZjNmOWZmIiBzdHJva2U9IiMxOTc2ZDIiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjMwOCIgeT0iOCIgd2lkdGg9IjI0NCIgaGVpZ2h0PSIxNTAiIHJ4PSIxMCIgZmlsbD0iI2YzZjlmZiIgc3Ryb2tlPSIjMTk3NmQyIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzMCIgY3k9IjM1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMjcuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjMyLjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIyNy41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzIuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iMzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI0OS41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTQuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ5LjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI1NC41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNzQiIGN5PSIzNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjcxLjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI3Ni41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNzEuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijc2LjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI5NiIgY3k9IjM1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iOTMuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijk4LjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI5My41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iOTguNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjExOCIgY3k9IjM1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMTE1LjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxMjAuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjExNS41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTIwLjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNDAiIGN5PSIzNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTQyLjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxMzcuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE0Mi41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTYyIiBjeT0iMzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIxNTkuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE2NC41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTU5LjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNjQuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE4NCIgY3k9IjM1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMTgxLjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxODYuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE4MS41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTg2LjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIyMDYiIGN5PSIzNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjIwMy41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjA4LjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIyMDMuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIwOC41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjI4IiBjeT0iMzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIyMjUuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIzMC41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjI1LjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIyMzAuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjMwIiBjeT0iNzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIyNy41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzIuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjI3LjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMi41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTIiIGN5PSI3NSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjQ5LjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI1NC41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDkuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjU0LjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI3NCIgY3k9Ijc1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNzEuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijc2LjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI3MS41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNzYuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijk2IiBjeT0iNzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI5My41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iOTguNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjkzLjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI5OC41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTE4IiBjeT0iNzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIxMTUuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEyMC41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTE1LjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxMjAuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE0MCIgY3k9Ijc1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMTM3LjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNDIuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTQyLjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNjIiIGN5PSI3NSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjE1OS41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTY0LjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNTkuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE2NC41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTg0IiBjeT0iNzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIxODEuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE4Ni41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTgxLjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxODYuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIwNiIgY3k9Ijc1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMjAzLjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIyMDguNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIwMy41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjA4LjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIyMjgiIGN5PSI3NSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjIyNS41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjMwLjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIyMjUuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIzMC41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzAiIGN5PSIxMTUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIyNy41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjMyLjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjcuNSIgY3k9IjExNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMi41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iMTE1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNDkuNSIgY3k9IjExMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI1NC41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ5LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTQuNSIgY3k9IjExNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI3NCIgY3k9IjExNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjcxLjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNzYuNSIgY3k9IjExMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI3MS41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijc2LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iOTYiIGN5PSIxMTUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI5My41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9Ijk4LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iOTMuNSIgY3k9IjExNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI5OC41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjExOCIgY3k9IjExNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjExNS41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEyMC41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjExNS41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEyMC41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE0MCIgY3k9IjExNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE0Mi41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjEzNy41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE0Mi41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE2MiIgY3k9IjExNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjE1OS41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE2NC41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE1OS41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE2NC41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE4NCIgY3k9IjExNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjE4MS41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE4Ni41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE4MS41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE4Ni41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIwNiIgY3k9IjExNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjIwMy41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIwOC41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIwMy41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIwOC41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIyOCIgY3k9IjExNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjIyNS41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIzMC41IiBjeT0iMTEyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIyNS41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjIzMC41IiBjeT0iMTE3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjMzMCIgY3k9IjM1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMzI3LjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMzIuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjMyNy41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzMyLjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzNTIiIGN5PSIzNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjM0OS41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzU0LjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzNDkuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM1NC41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzc0IiBjeT0iMzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIzNzEuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM3Ni41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzcxLjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzNzYuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM5NiIgY3k9IjM1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMzkzLjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzOTguNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM5My41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzk4LjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0MTgiIGN5PSIzNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjQxNS41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDIwLjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0MTUuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQyMC41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDQwIiBjeT0iMzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI0MzcuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ0Mi41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDM3LjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0NDIuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ2MiIgY3k9IjM1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNDU5LjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0NjQuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ1OS41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDY0LjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0ODQiIGN5PSIzNSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjQ4MS41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDg2LjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0ODEuNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ4Ni41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTA2IiBjeT0iMzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI1MDMuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUwOC41IiBjeT0iMzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTAzLjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI1MDguNSIgY3k9IjM3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUyOCIgY3k9IjM1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNTI1LjUiIGN5PSIzMi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI1MzAuNSIgY3k9IjMyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUyNS41IiBjeT0iMzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTMwLjUiIGN5PSIzNy41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMzAiIGN5PSI3NSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjMyNy41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzMyLjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzMjcuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjMzMi41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzUyIiBjeT0iNzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIzNDkuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM1NC41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzQ5LjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzNTQuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM3NCIgY3k9Ijc1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMzcxLjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzNzYuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM3MS41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzc2LjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzOTYiIGN5PSI3NSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjM5My41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzk4LjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIzOTMuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjM5OC41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDE4IiBjeT0iNzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI0MTUuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQyMC41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDE1LjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0MjAuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ0MCIgY3k9Ijc1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNDM3LjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0NDIuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQzNy41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDQyLjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0NjIiIGN5PSI3NSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjQ1OS41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDY0LjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0NTkuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ2NC41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDg0IiBjeT0iNzUiIHI9IjkiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI0ODEuNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjQ4Ni41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDgxLjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI0ODYuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUwNiIgY3k9Ijc1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNTAzLjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI1MDguNSIgY3k9IjcyLjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUwMy41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTA4LjUiIGN5PSI3Ny41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI1MjgiIGN5PSI3NSIgcj0iOSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjUyNS41IiBjeT0iNzIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNTMwLjUiIGN5PSI3Mi41IiByPSIxLjUiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSI1MjUuNSIgY3k9Ijc3LjUiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjUzMC41IiBjeT0iNzcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzMwIiBjeT0iMTE1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMzI3LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzMyLjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzI3LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzMyLjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzUyIiBjeT0iMTE1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMzQ5LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzU0LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzQ5LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzU0LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzc0IiBjeT0iMTE1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMzcxLjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzc2LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzcxLjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzc2LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzk2IiBjeT0iMTE1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMzkzLjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzk4LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzkzLjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMzk4LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDE4IiBjeT0iMTE1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNDE1LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDIwLjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDE1LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDIwLjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDQwIiBjeT0iMTE1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNDM3LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDQyLjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDM3LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDQyLjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDYyIiBjeT0iMTE1IiByPSI5IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNDU5LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDY0LjUiIGN5PSIxMTIuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDU5LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDY0LjUiIGN5PSIxMTcuNSIgcj0iMS41IiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMjgwIiBjeT0iODMiIHI9IjIyIiBmaWxsPSIjZmZmZGU3IiBzdHJva2U9IiNmOWE4MjUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjI4MCIgeT0iOTIiIGZvbnQtc2l6ZT0iMjYiIGZpbGw9IiNmNTdmMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4/PC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "3 baris kancing berisi 10 di kiri dan 2 baris berisi 10 ditambah 7 kancing lepas di kanan"
+        },
+        {
+          "q": "Kalimat perbandingan berikut yang benar adalah ....",
+          "options": [
+            "43 < 34",
+            "55 = 50",
+            "61 > 59"
+          ],
+          "answer": 2,
+          "hint": "C. 61 > 59",
+          "explanation": "Jawaban yang tepat adalah 61 > 59. 61 lebih besar daripada 59, sehingga 61 > 59 benar."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Nilai bagian lain yang melengkapi pasangan bilangan 35 adalah ....",
+          "options": [
+            "14",
+            "15",
+            "16"
+          ],
+          "answer": 1,
+          "hint": "B. 15",
+          "explanation": "Jawaban yang tepat adalah 15. 35 - 20 = 15.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTkwIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE5MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMTUwIiB5MT0iNjIiIHgyPSI4NSIgeTI9IjExOCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMTUwIiB5MT0iNjIiIHgyPSIyMTUiIHkyPSIxMTgiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iNDIiIHI9IjMwIiBmaWxsPSIjZmZmNTlkIiBzdHJva2U9IiNmOWE4MjUiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjE1MCIgeT0iNTIiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4zNTwvdGV4dD48Y2lyY2xlIGN4PSI4NSIgY3k9IjE0NSIgcj0iMzAiIGZpbGw9IiNjOGU2YzkiIHN0cm9rZT0iIzJlN2QzMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iODUiIHk9IjE1NSIgZm9udC1zaXplPSIyOCIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPjIwPC90ZXh0PjxjaXJjbGUgY3g9IjIxNSIgY3k9IjE0NSIgcj0iMzAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzE5NzZkMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48dGV4dCB4PSIyMTUiIHk9IjE1NiIgZm9udC1zaXplPSIzMCIgZmlsbD0iIzE5NzZkMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPj88L3RleHQ+PC9zdmc+",
+          "imageAlt": "Diagram pasangan bilangan 35 dengan satu bagian bernilai 20 dan satu bagian kosong"
+        },
+        {
+          "q": "Bilangan 46 dapat dipasangkan menjadi 30 dan ....",
+          "options": [
+            "16",
+            "26",
+            "76"
+          ],
+          "answer": 0,
+          "hint": "A. 16",
+          "explanation": "Jawaban yang tepat adalah 16. 46 - 30 = 16."
+        },
+        {
+          "q": "Perhatikan bilangan berikut: 54, 45, 62, 38. Urutan bilangan dari yang paling kecil adalah ....",
+          "options": [
+            "38, 45, 54, 62",
+            "62, 54, 45, 38",
+            "38, 54, 45, 62"
+          ],
+          "answer": 0,
+          "hint": "A. 38, 45, 54, 62",
+          "explanation": "Jawaban yang tepat adalah 38, 45, 54, 62. Dari yang terkecil: 38, 45, 54, 62."
+        },
+        {
+          "q": "Kelompok bilangan berikut yang tersusun dari yang terkecil ke terbesar adalah ....",
+          "options": [
+            "21, 29, 25, 33",
+            "17, 24, 31, 40",
+            "48, 42, 37, 30"
+          ],
+          "answer": 1,
+          "hint": "B. 17, 24, 31, 40",
+          "explanation": "Jawaban yang tepat adalah 17, 24, 31, 40. 17 < 24 < 31 < 40, jadi urutannya benar dari terkecil ke terbesar."
+        },
+        {
+          "q": "Di perpustakaan ada 26 buku cerita dan 15 buku pelajaran. Jumlah seluruh buku di perpustakaan adalah ....",
+          "options": [
+            "31",
+            "41",
+            "42"
+          ],
+          "answer": 1,
+          "hint": "B. 41",
+          "explanation": "Jawaban yang tepat adalah 41. 26 + 15 = 41."
+        },
+        {
+          "q": "Siti menabung 18 koin pada hari Senin dan 24 koin pada hari Selasa. Total koin yang ditabung Siti adalah ....",
+          "options": [
+            "32",
+            "42",
+            "44"
+          ],
+          "answer": 1,
+          "hint": "B. 42",
+          "explanation": "Jawaban yang tepat adalah 42. 18 + 24 = 42."
+        },
+        {
+          "q": "Ibu membuat 34 potong kue lapis. Sebanyak 16 potong dibagikan kepada tetangga. Sisa kue lapis ibu adalah ....",
+          "options": [
+            "17",
+            "18",
+            "22"
+          ],
+          "answer": 1,
+          "hint": "B. 18",
+          "explanation": "Jawaban yang tepat adalah 18. 34 - 16 = 18."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Selisih banyak permen mula-mula dan yang dikeluarkan adalah ....",
+          "options": [
+            "15",
+            "16",
+            "17"
+          ],
+          "answer": 1,
+          "hint": "B. 16",
+          "explanation": "Jawaban yang tepat adalah 16. 27 - 11 = 16.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMjQwIiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjI0MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMzAiIHk9IjE4IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIyIiByeD0iNiIgZmlsbD0iIzhkNmU2MyIgc3Ryb2tlPSIjNGUzNDJlIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyMCIgeT0iNDAiIHdpZHRoPSIyMjAiIGhlaWdodD0iMTYwIiByeD0iMjYiIGZpbGw9IiNlMWY1ZmUiIGZpbGwtb3BhY2l0eT0iMC42IiBzdHJva2U9IiMwMjc3YmQiIHN0cm9rZS13aWR0aD0iMyIvPjxwb2x5Z29uIHBvaW50cz0iMzQuMCwxMTAgNDAuMCwxMTUgMzQuMCwxMjAiIGZpbGw9IiNlZjUzNTAiLz48cG9seWdvbiBwb2ludHM9IjU4LjAsMTEwIDUyLjAsMTE1IDU4LjAsMTIwIiBmaWxsPSIjZWY1MzUwIi8+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjExNSIgcj0iNyIgZmlsbD0iI2VmNTM1MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iNTUuNSwxMTAgNjEuNSwxMTUgNTUuNSwxMjAiIGZpbGw9IiNmZmE3MjYiLz48cG9seWdvbiBwb2ludHM9Ijc5LjUsMTEwIDczLjUsMTE1IDc5LjUsMTIwIiBmaWxsPSIjZmZhNzI2Ii8+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjExNSIgcj0iNyIgZmlsbD0iI2ZmYTcyNiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iNzcuMCwxMTAgODMuMCwxMTUgNzcuMCwxMjAiIGZpbGw9IiM2NmJiNmEiLz48cG9seWdvbiBwb2ludHM9IjEwMS4wLDExMCA5NS4wLDExNSAxMDEuMCwxMjAiIGZpbGw9IiM2NmJiNmEiLz48Y2lyY2xlIGN4PSI4OS4wIiBjeT0iMTE1IiByPSI3IiBmaWxsPSIjNjZiYjZhIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSI5OC41LDExMCAxMDQuNSwxMTUgOTguNSwxMjAiIGZpbGw9IiNhYjQ3YmMiLz48cG9seWdvbiBwb2ludHM9IjEyMi41LDExMCAxMTYuNSwxMTUgMTIyLjUsMTIwIiBmaWxsPSIjYWI0N2JjIi8+PGNpcmNsZSBjeD0iMTEwLjUiIGN5PSIxMTUiIHI9IjciIGZpbGw9IiNhYjQ3YmMiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjEyMC4wLDExMCAxMjYuMCwxMTUgMTIwLjAsMTIwIiBmaWxsPSIjNDJhNWY1Ii8+PHBvbHlnb24gcG9pbnRzPSIxNDQuMCwxMTAgMTM4LjAsMTE1IDE0NC4wLDEyMCIgZmlsbD0iIzQyYTVmNSIvPjxjaXJjbGUgY3g9IjEzMi4wIiBjeT0iMTE1IiByPSI3IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSIxNDEuNSwxMTAgMTQ3LjUsMTE1IDE0MS41LDEyMCIgZmlsbD0iI2ZmZWU1OCIvPjxwb2x5Z29uIHBvaW50cz0iMTY1LjUsMTEwIDE1OS41LDExNSAxNjUuNSwxMjAiIGZpbGw9IiNmZmVlNTgiLz48Y2lyY2xlIGN4PSIxNTMuNSIgY3k9IjExNSIgcj0iNyIgZmlsbD0iI2ZmZWU1OCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iMTYzLjAsMTEwIDE2OS4wLDExNSAxNjMuMCwxMjAiIGZpbGw9IiNlZjUzNTAiLz48cG9seWdvbiBwb2ludHM9IjE4Ny4wLDExMCAxODEuMCwxMTUgMTg3LjAsMTIwIiBmaWxsPSIjZWY1MzUwIi8+PGNpcmNsZSBjeD0iMTc1LjAiIGN5PSIxMTUiIHI9IjciIGZpbGw9IiNlZjUzNTAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjE4NC41LDExMCAxOTAuNSwxMTUgMTg0LjUsMTIwIiBmaWxsPSIjZmZhNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSIyMDguNSwxMTAgMjAyLjUsMTE1IDIwOC41LDEyMCIgZmlsbD0iI2ZmYTcyNiIvPjxjaXJjbGUgY3g9IjE5Ni41IiBjeT0iMTE1IiByPSI3IiBmaWxsPSIjZmZhNzI2IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSIyMDYuMCwxMTAgMjEyLjAsMTE1IDIwNi4wLDEyMCIgZmlsbD0iIzY2YmI2YSIvPjxwb2x5Z29uIHBvaW50cz0iMjMwLjAsMTEwIDIyNC4wLDExNSAyMzAuMCwxMjAiIGZpbGw9IiM2NmJiNmEiLz48Y2lyY2xlIGN4PSIyMTguMCIgY3k9IjExNSIgcj0iNyIgZmlsbD0iIzY2YmI2YSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iMzQuMCwxMzggNDAuMCwxNDMgMzQuMCwxNDgiIGZpbGw9IiNhYjQ3YmMiLz48cG9seWdvbiBwb2ludHM9IjU4LjAsMTM4IDUyLjAsMTQzIDU4LjAsMTQ4IiBmaWxsPSIjYWI0N2JjIi8+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjE0MyIgcj0iNyIgZmlsbD0iI2FiNDdiYyIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iNTUuNSwxMzggNjEuNSwxNDMgNTUuNSwxNDgiIGZpbGw9IiM0MmE1ZjUiLz48cG9seWdvbiBwb2ludHM9Ijc5LjUsMTM4IDczLjUsMTQzIDc5LjUsMTQ4IiBmaWxsPSIjNDJhNWY1Ii8+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjE0MyIgcj0iNyIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iNzcuMCwxMzggODMuMCwxNDMgNzcuMCwxNDgiIGZpbGw9IiNmZmVlNTgiLz48cG9seWdvbiBwb2ludHM9IjEwMS4wLDEzOCA5NS4wLDE0MyAxMDEuMCwxNDgiIGZpbGw9IiNmZmVlNTgiLz48Y2lyY2xlIGN4PSI4OS4wIiBjeT0iMTQzIiByPSI3IiBmaWxsPSIjZmZlZTU4IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSI5OC41LDEzOCAxMDQuNSwxNDMgOTguNSwxNDgiIGZpbGw9IiNlZjUzNTAiLz48cG9seWdvbiBwb2ludHM9IjEyMi41LDEzOCAxMTYuNSwxNDMgMTIyLjUsMTQ4IiBmaWxsPSIjZWY1MzUwIi8+PGNpcmNsZSBjeD0iMTEwLjUiIGN5PSIxNDMiIHI9IjciIGZpbGw9IiNlZjUzNTAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjEyMC4wLDEzOCAxMjYuMCwxNDMgMTIwLjAsMTQ4IiBmaWxsPSIjZmZhNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSIxNDQuMCwxMzggMTM4LjAsMTQzIDE0NC4wLDE0OCIgZmlsbD0iI2ZmYTcyNiIvPjxjaXJjbGUgY3g9IjEzMi4wIiBjeT0iMTQzIiByPSI3IiBmaWxsPSIjZmZhNzI2IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSIxNDEuNSwxMzggMTQ3LjUsMTQzIDE0MS41LDE0OCIgZmlsbD0iIzY2YmI2YSIvPjxwb2x5Z29uIHBvaW50cz0iMTY1LjUsMTM4IDE1OS41LDE0MyAxNjUuNSwxNDgiIGZpbGw9IiM2NmJiNmEiLz48Y2lyY2xlIGN4PSIxNTMuNSIgY3k9IjE0MyIgcj0iNyIgZmlsbD0iIzY2YmI2YSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iMTYzLjAsMTM4IDE2OS4wLDE0MyAxNjMuMCwxNDgiIGZpbGw9IiNhYjQ3YmMiLz48cG9seWdvbiBwb2ludHM9IjE4Ny4wLDEzOCAxODEuMCwxNDMgMTg3LjAsMTQ4IiBmaWxsPSIjYWI0N2JjIi8+PGNpcmNsZSBjeD0iMTc1LjAiIGN5PSIxNDMiIHI9IjciIGZpbGw9IiNhYjQ3YmMiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjE4NC41LDEzOCAxOTAuNSwxNDMgMTg0LjUsMTQ4IiBmaWxsPSIjNDJhNWY1Ii8+PHBvbHlnb24gcG9pbnRzPSIyMDguNSwxMzggMjAyLjUsMTQzIDIwOC41LDE0OCIgZmlsbD0iIzQyYTVmNSIvPjxjaXJjbGUgY3g9IjE5Ni41IiBjeT0iMTQzIiByPSI3IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSIyMDYuMCwxMzggMjEyLjAsMTQzIDIwNi4wLDE0OCIgZmlsbD0iI2ZmZWU1OCIvPjxwb2x5Z29uIHBvaW50cz0iMjMwLjAsMTM4IDIyNC4wLDE0MyAyMzAuMCwxNDgiIGZpbGw9IiNmZmVlNTgiLz48Y2lyY2xlIGN4PSIyMTguMCIgY3k9IjE0MyIgcj0iNyIgZmlsbD0iI2ZmZWU1OCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iMzQuMCwxNjYgNDAuMCwxNzEgMzQuMCwxNzYiIGZpbGw9IiNlZjUzNTAiLz48cG9seWdvbiBwb2ludHM9IjU4LjAsMTY2IDUyLjAsMTcxIDU4LjAsMTc2IiBmaWxsPSIjZWY1MzUwIi8+PGNpcmNsZSBjeD0iNDYuMCIgY3k9IjE3MSIgcj0iNyIgZmlsbD0iI2VmNTM1MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iNTUuNSwxNjYgNjEuNSwxNzEgNTUuNSwxNzYiIGZpbGw9IiNmZmE3MjYiLz48cG9seWdvbiBwb2ludHM9Ijc5LjUsMTY2IDczLjUsMTcxIDc5LjUsMTc2IiBmaWxsPSIjZmZhNzI2Ii8+PGNpcmNsZSBjeD0iNjcuNSIgY3k9IjE3MSIgcj0iNyIgZmlsbD0iI2ZmYTcyNiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iNzcuMCwxNjYgODMuMCwxNzEgNzcuMCwxNzYiIGZpbGw9IiM2NmJiNmEiLz48cG9seWdvbiBwb2ludHM9IjEwMS4wLDE2NiA5NS4wLDE3MSAxMDEuMCwxNzYiIGZpbGw9IiM2NmJiNmEiLz48Y2lyY2xlIGN4PSI4OS4wIiBjeT0iMTcxIiByPSI3IiBmaWxsPSIjNjZiYjZhIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSI5OC41LDE2NiAxMDQuNSwxNzEgOTguNSwxNzYiIGZpbGw9IiNhYjQ3YmMiLz48cG9seWdvbiBwb2ludHM9IjEyMi41LDE2NiAxMTYuNSwxNzEgMTIyLjUsMTc2IiBmaWxsPSIjYWI0N2JjIi8+PGNpcmNsZSBjeD0iMTEwLjUiIGN5PSIxNzEiIHI9IjciIGZpbGw9IiNhYjQ3YmMiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjEyMC4wLDE2NiAxMjYuMCwxNzEgMTIwLjAsMTc2IiBmaWxsPSIjNDJhNWY1Ii8+PHBvbHlnb24gcG9pbnRzPSIxNDQuMCwxNjYgMTM4LjAsMTcxIDE0NC4wLDE3NiIgZmlsbD0iIzQyYTVmNSIvPjxjaXJjbGUgY3g9IjEzMi4wIiBjeT0iMTcxIiByPSI3IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSIxNDEuNSwxNjYgMTQ3LjUsMTcxIDE0MS41LDE3NiIgZmlsbD0iI2ZmZWU1OCIvPjxwb2x5Z29uIHBvaW50cz0iMTY1LjUsMTY2IDE1OS41LDE3MSAxNjUuNSwxNzYiIGZpbGw9IiNmZmVlNTgiLz48Y2lyY2xlIGN4PSIxNTMuNSIgY3k9IjE3MSIgcj0iNyIgZmlsbD0iI2ZmZWU1OCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iMTYzLjAsMTY2IDE2OS4wLDE3MSAxNjMuMCwxNzYiIGZpbGw9IiNlZjUzNTAiLz48cG9seWdvbiBwb2ludHM9IjE4Ny4wLDE2NiAxODEuMCwxNzEgMTg3LjAsMTc2IiBmaWxsPSIjZWY1MzUwIi8+PGNpcmNsZSBjeD0iMTc1LjAiIGN5PSIxNzEiIHI9IjciIGZpbGw9IiNlZjUzNTAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjE4NC41LDE2NiAxOTAuNSwxNzEgMTg0LjUsMTc2IiBmaWxsPSIjZmZhNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSIyMDguNSwxNjYgMjAyLjUsMTcxIDIwOC41LDE3NiIgZmlsbD0iI2ZmYTcyNiIvPjxjaXJjbGUgY3g9IjE5Ni41IiBjeT0iMTcxIiByPSI3IiBmaWxsPSIjZmZhNzI2IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSIyMDYuMCwxNjYgMjEyLjAsMTcxIDIwNi4wLDE3NiIgZmlsbD0iIzY2YmI2YSIvPjxwb2x5Z29uIHBvaW50cz0iMjMwLjAsMTY2IDIyNC4wLDE3MSAyMzAuMCwxNzYiIGZpbGw9IiM2NmJiNmEiLz48Y2lyY2xlIGN4PSIyMTguMCIgY3k9IjE3MSIgcj0iNyIgZmlsbD0iIzY2YmI2YSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjx0ZXh0IHg9IjEzMCIgeT0iMjI1IiBmb250LXNpemU9IjE1IiBmaWxsPSIjNTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0ibm9ybWFsIj5tdWxhLW11bGE8L3RleHQ+PHBhdGggZD0iTTI1NSAxMTAgSDMwMCIgc3Ryb2tlPSIjZDMyZjJmIiBzdHJva2Utd2lkdGg9IjUiLz48cG9seWdvbiBwb2ludHM9IjMwMCw5OCAzMjIsMTEwIDMwMCwxMjIiIGZpbGw9IiNkMzJmMmYiLz48ZWxsaXBzZSBjeD0iNDEwIiBjeT0iMTM1IiByeD0iODUiIHJ5PSI1NSIgZmlsbD0iI2ZmZjhlMSIgc3Ryb2tlPSIjZmZiMzAwIiBzdHJva2Utd2lkdGg9IjMiLz48cG9seWdvbiBwb2ludHM9IjM0MCwxMDUgMzQ2LDExMCAzNDAsMTE1IiBmaWxsPSIjZWY1MzUwIi8+PHBvbHlnb24gcG9pbnRzPSIzNjQsMTA1IDM1OCwxMTAgMzY0LDExNSIgZmlsbD0iI2VmNTM1MCIvPjxjaXJjbGUgY3g9IjM1MiIgY3k9IjExMCIgcj0iNyIgZmlsbD0iI2VmNTM1MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iMzY2LDEwNSAzNzIsMTEwIDM2NiwxMTUiIGZpbGw9IiNmZmE3MjYiLz48cG9seWdvbiBwb2ludHM9IjM5MCwxMDUgMzg0LDExMCAzOTAsMTE1IiBmaWxsPSIjZmZhNzI2Ii8+PGNpcmNsZSBjeD0iMzc4IiBjeT0iMTEwIiByPSI3IiBmaWxsPSIjZmZhNzI2IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSIzOTIsMTA1IDM5OCwxMTAgMzkyLDExNSIgZmlsbD0iIzY2YmI2YSIvPjxwb2x5Z29uIHBvaW50cz0iNDE2LDEwNSA0MTAsMTEwIDQxNiwxMTUiIGZpbGw9IiM2NmJiNmEiLz48Y2lyY2xlIGN4PSI0MDQiIGN5PSIxMTAiIHI9IjciIGZpbGw9IiM2NmJiNmEiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjQxOCwxMDUgNDI0LDExMCA0MTgsMTE1IiBmaWxsPSIjYWI0N2JjIi8+PHBvbHlnb24gcG9pbnRzPSI0NDIsMTA1IDQzNiwxMTAgNDQyLDExNSIgZmlsbD0iI2FiNDdiYyIvPjxjaXJjbGUgY3g9IjQzMCIgY3k9IjExMCIgcj0iNyIgZmlsbD0iI2FiNDdiYyIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iNDQ0LDEwNSA0NTAsMTEwIDQ0NCwxMTUiIGZpbGw9IiM0MmE1ZjUiLz48cG9seWdvbiBwb2ludHM9IjQ2OCwxMDUgNDYyLDExMCA0NjgsMTE1IiBmaWxsPSIjNDJhNWY1Ii8+PGNpcmNsZSBjeD0iNDU2IiBjeT0iMTEwIiByPSI3IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSIzMzYsMTM3IDM0MiwxNDIgMzM2LDE0NyIgZmlsbD0iI2ZmZWU1OCIvPjxwb2x5Z29uIHBvaW50cz0iMzYwLDEzNyAzNTQsMTQyIDM2MCwxNDciIGZpbGw9IiNmZmVlNTgiLz48Y2lyY2xlIGN4PSIzNDgiIGN5PSIxNDIiIHI9IjciIGZpbGw9IiNmZmVlNTgiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjM2MiwxMzcgMzY4LDE0MiAzNjIsMTQ3IiBmaWxsPSIjZWY1MzUwIi8+PHBvbHlnb24gcG9pbnRzPSIzODYsMTM3IDM4MCwxNDIgMzg2LDE0NyIgZmlsbD0iI2VmNTM1MCIvPjxjaXJjbGUgY3g9IjM3NCIgY3k9IjE0MiIgcj0iNyIgZmlsbD0iI2VmNTM1MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iMzg4LDEzNyAzOTQsMTQyIDM4OCwxNDciIGZpbGw9IiNmZmE3MjYiLz48cG9seWdvbiBwb2ludHM9IjQxMiwxMzcgNDA2LDE0MiA0MTIsMTQ3IiBmaWxsPSIjZmZhNzI2Ii8+PGNpcmNsZSBjeD0iNDAwIiBjeT0iMTQyIiByPSI3IiBmaWxsPSIjZmZhNzI2IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSI0MTQsMTM3IDQyMCwxNDIgNDE0LDE0NyIgZmlsbD0iIzY2YmI2YSIvPjxwb2x5Z29uIHBvaW50cz0iNDM4LDEzNyA0MzIsMTQyIDQzOCwxNDciIGZpbGw9IiM2NmJiNmEiLz48Y2lyY2xlIGN4PSI0MjYiIGN5PSIxNDIiIHI9IjciIGZpbGw9IiM2NmJiNmEiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9IjQ0MCwxMzcgNDQ2LDE0MiA0NDAsMTQ3IiBmaWxsPSIjYWI0N2JjIi8+PHBvbHlnb24gcG9pbnRzPSI0NjQsMTM3IDQ1OCwxNDIgNDY0LDE0NyIgZmlsbD0iI2FiNDdiYyIvPjxjaXJjbGUgY3g9IjQ1MiIgY3k9IjE0MiIgcj0iNyIgZmlsbD0iI2FiNDdiYyIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iNDY2LDEzNyA0NzIsMTQyIDQ2NiwxNDciIGZpbGw9IiM0MmE1ZjUiLz48cG9seWdvbiBwb2ludHM9IjQ5MCwxMzcgNDg0LDE0MiA0OTAsMTQ3IiBmaWxsPSIjNDJhNWY1Ii8+PGNpcmNsZSBjeD0iNDc4IiBjeT0iMTQyIiByPSI3IiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHRleHQgeD0iNDEwIiB5PSIyMjUiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiM1NTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiPmRpa2VsdWFya2FuPC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Stoples berisi 27 permen dan 11 permen dikeluarkan ke piring"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Bangun datar pada gambar tersebut memiliki banyak sisi sebanyak ....",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2,
+          "hint": "C. 5",
+          "explanation": "Jawaban yang tepat adalah 5. Bangun segilima memiliki 5 sisi.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMTkwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE5MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlnb24gcG9pbnRzPSIxMDAuMCwyNS4wIDE4MC4wLDg1LjAgMTgwLjAsMTY1LjAgMjAuMCwxNjUuMCAyMC4wLDg1LjAiIGZpbGw9IiNmZmNjODAiIHN0cm9rZT0iI2U2NTEwMCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMjUiIHI9IjUiIGZpbGw9IiNiZjM2MGMiLz48Y2lyY2xlIGN4PSIxODAiIGN5PSI4NSIgcj0iNSIgZmlsbD0iI2JmMzYwYyIvPjxjaXJjbGUgY3g9IjE4MCIgY3k9IjE2NSIgcj0iNSIgZmlsbD0iI2JmMzYwYyIvPjxjaXJjbGUgY3g9IjIwIiBjeT0iMTY1IiByPSI1IiBmaWxsPSIjYmYzNjBjIi8+PGNpcmNsZSBjeD0iMjAiIGN5PSI4NSIgcj0iNSIgZmlsbD0iI2JmMzYwYyIvPjwvc3ZnPg==",
+          "imageAlt": "Bangun datar segilima berbentuk rumah dengan 5 sisi"
+        },
+        {
+          "q": "Ciri-ciri bangun persegi yang tepat adalah ....",
+          "options": [
+            "memiliki 3 sisi yang sama panjang",
+            "memiliki 4 sisi yang sama panjang",
+            "memiliki 5 sisi dan 5 sudut"
+          ],
+          "answer": 1,
+          "hint": "B. memiliki 4 sisi yang sama panjang",
+          "explanation": "Jawaban yang tepat adalah memiliki 4 sisi yang sama panjang. Persegi memiliki 4 sisi yang sama panjang."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Benda pada gambar tersebut termasuk bangun ruang ....",
+          "options": [
+            "kubus",
+            "kerucut",
+            "tabung"
+          ],
+          "answer": 0,
+          "hint": "A. kubus",
+          "explanation": "Jawaban yang tepat adalah kubus. Dadu berbentuk kubus.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMTkwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE5MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlnb24gcG9pbnRzPSIzMC4wLDcwLjAgMTMwLjAsNzAuMCAxNzAuMCwzMC4wIDcwLjAsMzAuMCIgZmlsbD0iI2ZhZmFmYSIgc3Ryb2tlPSIjNDI0MjQyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjMwLjAsNzAuMCAxMzAuMCw3MC4wIDEzMC4wLDE3MC4wIDMwLjAsMTcwLjAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzQyNDI0MiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxMzAuMCw3MC4wIDE3MC4wLDMwLjAgMTcwLjAsMTMwLjAgMTMwLjAsMTcwLjAiIGZpbGw9IiNlMGUwZTAiIHN0cm9rZT0iIzQyNDI0MiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNTUiIGN5PSI5NSIgcj0iNiIgZmlsbD0iIzIxMjEyMSIvPjxjaXJjbGUgY3g9IjEwNSIgY3k9Ijk1IiByPSI2IiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iODAiIGN5PSIxMjAiIHI9IjYiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSI1NSIgY3k9IjE0NSIgcj0iNiIgZmlsbD0iIzIxMjEyMSIvPjxjaXJjbGUgY3g9IjEwNSIgY3k9IjE0NSIgcj0iNiIgZmlsbD0iIzIxMjEyMSIvPjxjaXJjbGUgY3g9Ijg4IiBjeT0iNTYiIHI9IjUiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSI0NCIgcj0iNSIgZmlsbD0iIzIxMjEyMSIvPjxjaXJjbGUgY3g9IjE1MCIgY3k9IjgwIiByPSI1IiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iMTAwIiByPSI1IiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iMTIwIiByPSI1IiBmaWxsPSIjMjEyMTIxIi8+PC9zdmc+",
+          "imageAlt": "Dadu berbentuk kubus"
+        },
+        {
+          "q": "Benda di sekitar kita yang berbentuk kerucut adalah ....",
+          "options": [
+            "bola basket",
+            "topi ulang tahun",
+            "kotak tisu"
+          ],
+          "answer": 1,
+          "hint": "B. topi ulang tahun",
+          "explanation": "Jawaban yang tepat adalah topi ulang tahun. Topi ulang tahun berbentuk kerucut."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Bangun segilima tersebut dapat diuraikan menjadi ....",
+          "options": [
+            "3 segitiga",
+            "4 segitiga",
+            "5 segitiga"
+          ],
+          "answer": 2,
+          "hint": "C. 5 segitiga",
+          "explanation": "Jawaban yang tepat adalah 5 segitiga. Segilima yang dibagi dari titik pusat menjadi 5 segitiga.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjAgMjEwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjIxMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlnb24gcG9pbnRzPSIxMTAuMCwxMDUuMCAxMTAuMCwyMC4wIDE5MC44LDc4LjciIGZpbGw9IiNlZjlhOWEiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxMTAuMCwxMDUuMCAxOTAuOCw3OC43IDE2MC4wLDE3My44IiBmaWxsPSIjZmZjYzgwIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMTEwLjAsMTA1LjAgMTYwLjAsMTczLjggNjAuMCwxNzMuOCIgZmlsbD0iI2ZmZjU5ZCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjExMC4wLDEwNS4wIDYwLjAsMTczLjggMjkuMiw3OC43IiBmaWxsPSIjYTVkNmE3IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMTEwLjAsMTA1LjAgMjkuMiw3OC43IDExMC4wLDIwLjAiIGZpbGw9IiM5MGNhZjkiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+          "imageAlt": "Segilima beraturan yang dibagi menjadi 5 segitiga dari titik pusat"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Posisi bola berada di .... meja.",
+          "options": [
+            "atas",
+            "bawah",
+            "samping"
+          ],
+          "answer": 1,
+          "hint": "B. bawah",
+          "explanation": "Jawaban yang tepat adalah bawah. Bola berada di bawah meja.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMTg1IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE4NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMjUiIHk9IjUwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2ExODg3ZiIgc3Ryb2tlPSIjNGUzNDJlIiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSI0MCIgeT0iNzAiIHdpZHRoPSIxNCIgaGVpZ2h0PSI5NSIgZmlsbD0iIzhkNmU2MyIgc3Ryb2tlPSIjNGUzNDJlIiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIyMDYiIHk9IjcwIiB3aWR0aD0iMTQiIGhlaWdodD0iOTUiIGZpbGw9IiM4ZDZlNjMiIHN0cm9rZT0iIzRlMzQyZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjUiIHkxPSIxNjUiIHgyPSIyNTUiIHkyPSIxNjUiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTMwIiBjeT0iMTQzIiByPSIyMiIgZmlsbD0iI2VmNTM1MCIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMTEwIDEzNSBRMTMwIDEyNSAxNTAgMTM1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0xMTAgMTUyIFExMzAgMTYyIDE1MCAxNTIiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIi8+PC9zdmc+",
+          "imageAlt": "Sebuah bola berada di bawah meja"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Jika kita menghadap ke arah gambar, letak pot bunga berada di sebelah kanan kursi dan di sebelah kiri lemari. Posisi pot bunga paling tepat disebut berada di ....",
+          "options": [
+            "belakang kursi dan lemari",
+            "antara kursi dan lemari",
+            "samping kanan lemari"
+          ],
+          "answer": 1,
+          "hint": "B. antara kursi dan lemari",
+          "explanation": "Jawaban yang tepat adalah antara kursi dan lemari. Pot di kanan kursi dan di kiri lemari berarti berada di antara kursi dan lemari.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMTkwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjE5MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PGxpbmUgeDE9IjUiIHkxPSIxNzAiIHgyPSIzOTUiIHkyPSIxNzAiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMzAiIHk9IjYwIiB3aWR0aD0iMTIiIGhlaWdodD0iMTEwIiBmaWxsPSIjOGQ2ZTYzIiBzdHJva2U9IiM0ZTM0MmUiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjMwIiB5PSI3MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEyIiBmaWxsPSIjYTE4ODdmIiBzdHJva2U9IiM0ZTM0MmUiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjMwIiB5PSI5NSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEyIiBmaWxsPSIjYTE4ODdmIiBzdHJva2U9IiM0ZTM0MmUiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjMwIiB5PSIxMTUiIHdpZHRoPSI2NSIgaGVpZ2h0PSIxMiIgcng9IjMiIGZpbGw9IiNiY2FhYTQiIHN0cm9rZT0iIzRlMzQyZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMzQiIHk9IjEyNyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjQzIiBmaWxsPSIjOGQ2ZTYzIiBzdHJva2U9IiM0ZTM0MmUiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjgyIiB5PSIxMjciIHdpZHRoPSIxMCIgaGVpZ2h0PSI0MyIgZmlsbD0iIzhkNmU2MyIgc3Ryb2tlPSIjNGUzNDJlIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjE2NSwxMzAgMjE1LDEzMCAyMDgsMTcwIDE3MiwxNzAiIGZpbGw9IiNkMjY5MWUiIHN0cm9rZT0iIzhiNDUxMyIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMTYwIiB5PSIxMjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSIxMCIgcng9IjMiIGZpbGw9IiNlMDgwNDAiIHN0cm9rZT0iIzhiNDUxMyIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTE5MCAxMjIgUTE3NSA5MCAxNjUgODAgTTE5MCAxMjIgUTE5MCA4MCAxOTAgNjUgTTE5MCAxMjIgUTIwNSA5MCAyMTggODAiIHN0cm9rZT0iIzJlN2QzMiIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIi8+PGVsbGlwc2UgY3g9IjE2NCIgY3k9IjgwIiByeD0iMTAiIHJ5PSI2IiBmaWxsPSIjNjZiYjZhIi8+PGVsbGlwc2UgY3g9IjE5MCIgY3k9IjY0IiByeD0iOCIgcnk9IjEwIiBmaWxsPSIjNjZiYjZhIi8+PGVsbGlwc2UgY3g9IjIxOSIgY3k9IjgwIiByeD0iMTAiIHJ5PSI2IiBmaWxsPSIjNjZiYjZhIi8+PGNpcmNsZSBjeD0iMTkwIiBjeT0iNTIiIHI9IjciIGZpbGw9IiNmZmQ1NGYiLz48cmVjdCB4PSIyODAiIHk9IjMwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjE0MCIgZmlsbD0iI2ExODg3ZiIgc3Ryb2tlPSIjNGUzNDJlIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMzMwIiB5MT0iMzAiIHgyPSIzMzAiIHkyPSIxNzAiIHN0cm9rZT0iIzRlMzQyZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMzIyIiBjeT0iMTAwIiByPSI0IiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iMzM4IiBjeT0iMTAwIiByPSI0IiBmaWxsPSIjNGUzNDJlIi8+PC9zdmc+",
+          "imageAlt": "Pot bunga berada di antara kursi kayu dan lemari"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Perhatikan pernyataan berikut: (1) Kucing berada di dalam kardus. (2) Sepatu berada di atas meja. (3) Tas berada di atas meja. Pernyataan yang benar ditunjukkan oleh nomor ....",
+          "options": [
+            "(1) dan (2)",
+            "(1) dan (3)",
+            "(2) dan (3)"
+          ],
+          "answer": 1,
+          "hint": "B. (1) dan (3)",
+          "explanation": "Jawaban yang tepat adalah (1) dan (3). Kucing di dalam kardus (benar), sepatu di bawah meja (salah), tas di atas meja (benar).",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MzAgMTkwIiB3aWR0aD0iNDMwIiBoZWlnaHQ9IjE5MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PGxpbmUgeDE9IjUiIHkxPSIxNzAiIHgyPSI0MjUiIHkyPSIxNzAiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGVsbGlwc2UgY3g9Ijc1IiBjeT0iMTA1IiByeD0iMjYiIHJ5PSIyOCIgZmlsbD0iI2ZmYjc0ZCIvPjxwb2x5Z29uIHBvaW50cz0iNTIuMCw5MC4wIDU2LjAsNjguMCA2OC4wLDgyLjAiIGZpbGw9IiNmZmI3NGQiIHN0cm9rZT0iI2U2NTEwMCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSI5OC4wLDkwLjAgOTQuMCw2OC4wIDgyLjAsODIuMCIgZmlsbD0iI2ZmYjc0ZCIgc3Ryb2tlPSIjZTY1MTAwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI2NiIgY3k9IjEwMCIgcj0iMyIgZmlsbD0iIzIxMjEyMSIvPjxjaXJjbGUgY3g9Ijg0IiBjeT0iMTAwIiByPSIzIiBmaWxsPSIjMjEyMTIxIi8+PHBvbHlnb24gcG9pbnRzPSI3MiwxMDggNzgsMTA4IDc1LDExMiIgZmlsbD0iI2U1NzM3MyIvPjxsaW5lIHgxPSI1NSIgeTE9IjEwOCIgeDI9IjQwIiB5Mj0iMTA1IiBzdHJva2U9IiM1NTUiLz48bGluZSB4MT0iOTUiIHkxPSIxMDgiIHgyPSIxMTAiIHkyPSIxMDUiIHN0cm9rZT0iIzU1NSIvPjxwb2x5Z29uIHBvaW50cz0iMjAuMCwxMjAuMCAxMzAuMCwxMjAuMCAxMjIuMCwxNzAuMCAyOC4wLDE3MC4wIiBmaWxsPSIjZDdhODZlIiBzdHJva2U9IiM4ZDZlM2IiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMjAuMCwxMjAuMCA1LjAsMTA1LjAgMzAuMCwxMDguMCA0NS4wLDEyMC4wIiBmaWxsPSIjZTBiOTdmIiBzdHJva2U9IiM4ZDZlM2IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMTMwLjAsMTIwLjAgMTQ1LjAsMTA1LjAgMTIwLjAsMTA4LjAgMTA1LjAsMTIwLjAiIGZpbGw9IiNlMGI5N2YiIHN0cm9rZT0iIzhkNmUzYiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjAwIiB5PSIxMDAiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTYiIHJ4PSI0IiBmaWxsPSIjYTE4ODdmIiBzdHJva2U9IiM0ZTM0MmUiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjIxNSIgeT0iMTE2IiB3aWR0aD0iMTIiIGhlaWdodD0iNTQiIGZpbGw9IiM4ZDZlNjMiIHN0cm9rZT0iIzRlMzQyZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMzgzIiB5PSIxMTYiIHdpZHRoPSIxMiIgaGVpZ2h0PSI1NCIgZmlsbD0iIzhkNmU2MyIgc3Ryb2tlPSIjNGUzNDJlIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyNzAiIHk9IjYwIiB3aWR0aD0iNzAiIGhlaWdodD0iNDAiIHJ4PSI2IiBmaWxsPSIjN2U1N2MyIiBzdHJva2U9IiM0NTI3YTAiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0yODcgNjAgUTMwNSAzMCAzMjMgNjAiIHN0cm9rZT0iIzQ1MjdhMCIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIi8+PHJlY3QgeD0iMjk4IiB5PSI3MiIgd2lkdGg9IjE0IiBoZWlnaHQ9IjEwIiByeD0iMiIgZmlsbD0iI2ZmZDU0ZiIvPjxwYXRoIGQ9Ik0yNzUgMTcwIFYxNTAgUTI3NSAxNDAgMjg1IDE0MiBMMzAwIDE1MiBRMzIwIDE1NCAzMjAgMTcwIFoiIGZpbGw9IiMyNmE2OWEiIHN0cm9rZT0iIzAwNjk1YyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTMzMCAxNzAgVjE1MCBRMzMwIDE0MCAzNDAgMTQyIEwzNTUgMTUyIFEzNzUgMTU0IDM3NSAxNzAgWiIgZmlsbD0iIzI2YTY5YSIgc3Ryb2tlPSIjMDA2OTVjIiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+          "imageAlt": "Kucing di dalam kardus, tas di atas meja, dan sepatu di bawah meja"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Bangun datar yang tepat untuk melanjutkan pola tersebut adalah ....",
+          "options": [
+            "persegi",
+            "segitiga",
+            "segilima"
+          ],
+          "answer": 2,
+          "hint": "C. segilima",
+          "explanation": "Jawaban yang tepat adalah segilima. Polanya persegi, segitiga, segilima yang berulang. Setelah persegi dan segitiga, berikutnya segilima.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MjAgMTEwIiB3aWR0aD0iNjIwIiBoZWlnaHQ9IjExMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlnb24gcG9pbnRzPSIyMC4wLDI1LjAgODAuMCwyNS4wIDgwLjAsODUuMCAyMC4wLDg1LjAiIGZpbGw9IiNhNWQ2YTciIHN0cm9rZT0iIzJlN2QzMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNDUuMCwyMy4wIDE3OS4wLDgzLjAgMTExLjAsODMuMCIgZmlsbD0iI2ZmY2M4MCIgc3Ryb2tlPSIjZTY1MTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjI0MC4wLDIxLjAgMjc0LjIsNDUuOSAyNjEuMiw4Ni4xIDIxOC44LDg2LjEgMjA1LjgsNDUuOSIgZmlsbD0iI2NlOTNkOCIgc3Ryb2tlPSIjNmExYjlhIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjMwNS4wLDI1LjAgMzY1LjAsMjUuMCAzNjUuMCw4NS4wIDMwNS4wLDg1LjAiIGZpbGw9IiNhNWQ2YTciIHN0cm9rZT0iIzJlN2QzMiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSI0MzAuMCwyMy4wIDQ2NC4wLDgzLjAgMzk2LjAsODMuMCIgZmlsbD0iI2ZmY2M4MCIgc3Ryb2tlPSIjZTY1MTAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0OTAiIHk9IjIwIiB3aWR0aD0iNzAiIGhlaWdodD0iNzAiIHJ4PSI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxOTc2ZDIiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48dGV4dCB4PSI1MjUuMCIgeT0iNjQuMCIgZm9udC1zaXplPSIyNiIgZmlsbD0iIzE5NzZkMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPj88L3RleHQ+PC9zdmc+",
+          "imageAlt": "Pola bangun datar: persegi, segitiga, segilima, persegi, segitiga, dan satu kotak kosong"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Dua bangun ruang berikutnya yang melengkapi pola tersebut adalah ....",
+          "options": [
+            "kubus, tabung",
+            "tabung, kubus",
+            "kubus, kubus"
+          ],
+          "answer": 0,
+          "hint": "A. kubus, tabung",
+          "explanation": "Jawaban yang tepat adalah kubus, tabung. Polanya kubus, kubus, tabung yang berulang. Setelah kubus, berikutnya kubus lalu tabung.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NzggMTAwIiB3aWR0aD0iNTc4IiBoZWlnaHQ9IjEwMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlnb24gcG9pbnRzPSIxNS4wLDM3LjYgNTEuMCwzNy42IDYzLjYsMjUuMCAyNy42LDI1LjAiIGZpbGw9IiNmZmUwODIiIHN0cm9rZT0iIzZkNGM0MSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNS4wLDM3LjYgNTEuMCwzNy42IDUxLjAsNzMuNiAxNS4wLDczLjYiIGZpbGw9IiNmZmI3NGQiIHN0cm9rZT0iIzZkNGM0MSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSI1MS4wLDM3LjYgNjMuNiwyNS4wIDYzLjYsNjEuMCA1MS4wLDczLjYiIGZpbGw9IiNmNTdjMDAiIHN0cm9rZT0iIzZkNGM0MSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSI3Ny4wLDM3LjYgMTEzLjAsMzcuNiAxMjUuNiwyNS4wIDg5LjYsMjUuMCIgZmlsbD0iI2ZmZTA4MiIgc3Ryb2tlPSIjNmQ0YzQxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9Ijc3LjAsMzcuNiAxMTMuMCwzNy42IDExMy4wLDczLjYgNzcuMCw3My42IiBmaWxsPSIjZmZiNzRkIiBzdHJva2U9IiM2ZDRjNDEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMTEzLjAsMzcuNiAxMjUuNiwyNS4wIDEyNS42LDYxLjAgMTEzLjAsNzMuNiIgZmlsbD0iI2Y1N2MwMCIgc3Ryb2tlPSIjNmQ0YzQxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIxNDEiIHk9IjI5LjIiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MS42IiBmaWxsPSIjNjRiNWY2Ii8+PGVsbGlwc2UgY3g9IjE2MS4wIiBjeT0iNzAuOCIgcng9IjIwLjAiIHJ5PSI3LjE5OTk5OTk5OTk5OTk5OSIgZmlsbD0iIzY0YjVmNiIgc3Ryb2tlPSIjMGQ0N2ExIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTQxIiB5MT0iMjkuMiIgeDI9IjE0MSIgeTI9IjcwLjgiIHN0cm9rZT0iIzBkNDdhMSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE4MSIgeTE9IjI5LjIiIHgyPSIxODEiIHkyPSI3MC44IiBzdHJva2U9IiMwZDQ3YTEiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN4PSIxNjEuMCIgY3k9IjI5LjIiIHJ4PSIyMC4wIiByeT0iNy4xOTk5OTk5OTk5OTk5OTkiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzBkNDdhMSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlnb24gcG9pbnRzPSIyMDEuMCwzNy42IDIzNy4wLDM3LjYgMjQ5LjYsMjUuMCAyMTMuNiwyNS4wIiBmaWxsPSIjZmZlMDgyIiBzdHJva2U9IiM2ZDRjNDEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMjAxLjAsMzcuNiAyMzcuMCwzNy42IDIzNy4wLDczLjYgMjAxLjAsNzMuNiIgZmlsbD0iI2ZmYjc0ZCIgc3Ryb2tlPSIjNmQ0YzQxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjIzNy4wLDM3LjYgMjQ5LjYsMjUuMCAyNDkuNiw2MS4wIDIzNy4wLDczLjYiIGZpbGw9IiNmNTdjMDAiIHN0cm9rZT0iIzZkNGM0MSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIyNjMuMCwzNy42IDI5OS4wLDM3LjYgMzExLjYsMjUuMCAyNzUuNiwyNS4wIiBmaWxsPSIjZmZlMDgyIiBzdHJva2U9IiM2ZDRjNDEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMjYzLjAsMzcuNiAyOTkuMCwzNy42IDI5OS4wLDczLjYgMjYzLjAsNzMuNiIgZmlsbD0iI2ZmYjc0ZCIgc3Ryb2tlPSIjNmQ0YzQxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjI5OS4wLDM3LjYgMzExLjYsMjUuMCAzMTEuNiw2MS4wIDI5OS4wLDczLjYiIGZpbGw9IiNmNTdjMDAiIHN0cm9rZT0iIzZkNGM0MSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMzI3IiB5PSIyOS4yIiB3aWR0aD0iNDAiIGhlaWdodD0iNDEuNiIgZmlsbD0iIzY0YjVmNiIvPjxlbGxpcHNlIGN4PSIzNDcuMCIgY3k9IjcwLjgiIHJ4PSIyMC4wIiByeT0iNy4xOTk5OTk5OTk5OTk5OTkiIGZpbGw9IiM2NGI1ZjYiIHN0cm9rZT0iIzBkNDdhMSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjMyNyIgeTE9IjI5LjIiIHgyPSIzMjciIHkyPSI3MC44IiBzdHJva2U9IiMwZDQ3YTEiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIzNjciIHkxPSIyOS4yIiB4Mj0iMzY3IiB5Mj0iNzAuOCIgc3Ryb2tlPSIjMGQ0N2ExIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMzQ3LjAiIGN5PSIyOS4yIiByeD0iMjAuMCIgcnk9IjcuMTk5OTk5OTk5OTk5OTk5IiBmaWxsPSIjYmJkZWZiIiBzdHJva2U9IiMwZDQ3YTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMzg3LjAsMzcuNiA0MjMuMCwzNy42IDQzNS42LDI1LjAgMzk5LjYsMjUuMCIgZmlsbD0iI2ZmZTA4MiIgc3Ryb2tlPSIjNmQ0YzQxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjM4Ny4wLDM3LjYgNDIzLjAsMzcuNiA0MjMuMCw3My42IDM4Ny4wLDczLjYiIGZpbGw9IiNmZmI3NGQiIHN0cm9rZT0iIzZkNGM0MSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSI0MjMuMCwzNy42IDQzNS42LDI1LjAgNDM1LjYsNjEuMCA0MjMuMCw3My42IiBmaWxsPSIjZjU3YzAwIiBzdHJva2U9IiM2ZDRjNDEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjQ0OSIgeT0iMjAiIHdpZHRoPSI1MCIgaGVpZ2h0PSI2MiIgcng9IjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzE5NzZkMiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjx0ZXh0IHg9IjQ3NC4wIiB5PSI2MC4wIiBmb250LXNpemU9IjI2IiBmaWxsPSIjMTk3NmQyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+PzwvdGV4dD48cmVjdCB4PSI1MTEiIHk9IjIwIiB3aWR0aD0iNTAiIGhlaWdodD0iNjIiIHJ4PSI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxOTc2ZDIiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48dGV4dCB4PSI1MzYuMCIgeT0iNjAuMCIgZm9udC1zaXplPSIyNiIgZmlsbD0iIzE5NzZkMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPj88L3RleHQ+PC9zdmc+",
+          "imageAlt": "Pola bangun ruang: kubus, kubus, tabung, kubus, kubus, tabung, kubus, dan dua kotak kosong"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Arah panah yang tepat untuk mengisi bagian kosong adalah menghadap ke ....",
+          "options": [
+            "kanan",
+            "bawah",
+            "kiri"
+          ],
+          "answer": 0,
+          "hint": "A. kanan",
+          "explanation": "Jawaban yang tepat adalah kanan. Polanya atas, kanan, bawah, kiri yang berulang. Setelah atas, berikutnya kanan.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjAgMTAwIiB3aWR0aD0iNTYwIiBoZWlnaHQ9IjEwMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMTUiIHk9IjE1IiB3aWR0aD0iNzAiIGhlaWdodD0iNzAiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOWU5ZTllIiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MCw1MCkgcm90YXRlKDApIj48cG9seWdvbiBwb2ludHM9IjAsLTI2IDE4LC00IDcsLTQgNywyNCAtNywyNCAtNywtNCAtMTgsLTQiIGZpbGw9IiNlNTM5MzUiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjxyZWN0IHg9IjEwNSIgeT0iMTUiIHdpZHRoPSI3MCIgaGVpZ2h0PSI3MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5ZTllOWUiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCw1MCkgcm90YXRlKDkwKSI+PHBvbHlnb24gcG9pbnRzPSIwLC0yNiAxOCwtNCA3LC00IDcsMjQgLTcsMjQgLTcsLTQgLTE4LC00IiBmaWxsPSIjZTUzOTM1IiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48cmVjdCB4PSIxOTUiIHk9IjE1IiB3aWR0aD0iNzAiIGhlaWdodD0iNzAiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOWU5ZTllIiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMzAsNTApIHJvdGF0ZSgxODApIj48cG9seWdvbiBwb2ludHM9IjAsLTI2IDE4LC00IDcsLTQgNywyNCAtNywyNCAtNywtNCAtMTgsLTQiIGZpbGw9IiNlNTM5MzUiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjxyZWN0IHg9IjI4NSIgeT0iMTUiIHdpZHRoPSI3MCIgaGVpZ2h0PSI3MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5ZTllOWUiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCw1MCkgcm90YXRlKDI3MCkiPjxwb2x5Z29uIHBvaW50cz0iMCwtMjYgMTgsLTQgNywtNCA3LDI0IC03LDI0IC03LC00IC0xOCwtNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PHJlY3QgeD0iMzc1IiB5PSIxNSIgd2lkdGg9IjcwIiBoZWlnaHQ9IjcwIiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDEwLDUwKSByb3RhdGUoMCkiPjxwb2x5Z29uIHBvaW50cz0iMCwtMjYgMTgsLTQgNywtNCA3LDI0IC03LDI0IC03LC00IC0xOCwtNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PHJlY3QgeD0iNDY1IiB5PSIxNSIgd2lkdGg9IjcwIiBoZWlnaHQ9IjcwIiByeD0iOCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMTk3NmQyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+PHRleHQgeD0iNTAwLjAiIHk9IjU5LjAiIGZvbnQtc2l6ZT0iMjYiIGZpbGw9IiMxOTc2ZDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj4/PC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Pola arah panah: atas, kanan, bawah, kiri, atas, dan satu kotak kosong"
+        },
+        {
+          "q": "Diberikan empat kartu angka: 7, 3, 9, 5. Jika disusun menjadi bilangan dua angka terkecil dengan angka berbeda, bilangan yang terbentuk adalah ....",
+          "options": [
+            "35",
+            "37",
+            "53"
+          ],
+          "answer": 0,
+          "hint": "A. 35",
+          "explanation": "Jawaban yang tepat adalah 35. Puluhan diisi angka terkecil (3), satuan diisi angka terkecil berikutnya (5), jadi 35."
+        },
+        {
+          "q": "Perhatikan bilangan 64 dan 46. Pernyataan yang tepat mengenai kedua bilangan tersebut adalah ....",
+          "options": [
+            "nilai angka 6 pada 64 lebih kecil daripada nilai angka 6 pada 46",
+            "nilai angka 4 pada 64 sama dengan nilai angka 4 pada 46",
+            "bilangan 64 lebih besar daripada bilangan 46"
+          ],
+          "answer": 2,
+          "hint": "C. bilangan 64 lebih besar daripada bilangan 46",
+          "explanation": "Jawaban yang tepat adalah bilangan 64 lebih besar daripada bilangan 46. 64 lebih besar daripada 46. Nilai angka 6 pada 64 adalah 60, pada 46 adalah 6."
+        },
+        {
+          "q": "Raka memiliki bilangan 52. Ia ingin memecahnya menjadi dua bagian bilangan yang nilainya sama besar. Pasangan bilangan yang dimaksud Raka adalah ....",
+          "options": [
+            "25 dan 27",
+            "26 dan 26",
+            "30 dan 22"
+          ],
+          "answer": 1,
+          "hint": "B. 26 dan 26",
+          "explanation": "Jawaban yang tepat adalah 26 dan 26. 52 dibagi dua sama besar = 26 dan 26."
+        },
+        {
+          "q": "Diketahui urutan bilangan dari yang terkecil: 28, ..., 42, ..., 56. Bilangan yang paling tepat untuk mengisi dua titik-titik secara berurutan adalah ....",
+          "options": [
+            "35 dan 49",
+            "34 dan 48",
+            "36 dan 50"
+          ],
+          "answer": 0,
+          "hint": "A. 35 dan 49",
+          "explanation": "Jawaban yang tepat adalah 35 dan 49. Selisih tiap bilangan 7: 28, 35, 42, 49, 56."
+        },
+        {
+          "q": "Di kebun sekolah ada 24 pohon cabai dan 19 pohon terong. Kemudian sebanyak 12 tanaman layu dan dicabut. Sisa seluruh tanaman yang masih tumbuh di kebun sekolah adalah ....",
+          "options": [
+            "29",
+            "31",
+            "43"
+          ],
+          "answer": 1,
+          "hint": "B. 31",
+          "explanation": "Jawaban yang tepat adalah 31. 24 + 19 = 43, lalu 43 - 12 = 31."
+        },
+        {
+          "q": "Tono memiliki 38 stiker. Jumlah stiker Tono 9 buah lebih banyak daripada stiker Rani. Banyak stiker Rani adalah ....",
+          "options": [
+            "29",
+            "37",
+            "47"
+          ],
+          "answer": 0,
+          "hint": "A. 29",
+          "explanation": "Jawaban yang tepat adalah 29. 38 - 9 = 29."
+        },
+        {
+          "q": "Perhatikan sifat-sifat berikut: (1) Memiliki 4 sisi sama panjang. (2) Memiliki 4 sudut. (3) Dapat dibagi menjadi 2 segitiga sama besar. Bangun datar yang memiliki seluruh sifat tersebut adalah ....",
+          "options": [
+            "segitiga",
+            "persegi",
+            "segilima"
+          ],
+          "answer": 1,
+          "hint": "B. persegi",
+          "explanation": "Jawaban yang tepat adalah persegi. Hanya persegi yang memiliki semua sifat tersebut."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Perbedaan utama antara kedua bangun ruang tersebut adalah ....",
+          "options": [
+            "balok memiliki sisi datar dan sudut, sedangkan bola tidak memiliki sisi datar maupun sudut",
+            "bola memiliki sisi datar, sedangkan balok hanya memiliki sisi lengkung",
+            "balok berbentuk lingkaran, sedangkan bola berbentuk persegi panjang"
+          ],
+          "answer": 0,
+          "hint": "A. balok memiliki sisi datar dan sudut, sedangkan bola tidak memiliki sisi datar maupun sudut",
+          "explanation": "Jawaban yang tepat adalah balok memiliki sisi datar dan sudut, sedangkan bola tidak memiliki sisi datar maupun sudut. Balok punya sisi datar dan sudut, sedangkan bola tidak.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMTk1IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjE5NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjxyYWRpYWxHcmFkaWVudCBpZD0iZyIgY3g9IjM1JSIgY3k9IjMwJSIgcj0iNzUlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmZjZGQyIi8+PHN0b3Agb2Zmc2V0PSI0NSUiIHN0b3AtY29sb3I9IiNlNTM5MzUiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM3ZjAwMDAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlnb24gcG9pbnRzPSIyMC4wLDgwLjAgMTcwLjAsODAuMCAyMTAuMCw0NS4wIDYwLjAsNDUuMCIgZmlsbD0iIzkwY2FmOSIgc3Ryb2tlPSIjMGQ0N2ExIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjIwLjAsODAuMCAxNzAuMCw4MC4wIDE3MC4wLDE1MC4wIDIwLjAsMTUwLjAiIGZpbGw9IiM0MmE1ZjUiIHN0cm9rZT0iIzBkNDdhMSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNzAuMCw4MC4wIDIxMC4wLDQ1LjAgMjEwLjAsMTE1LjAgMTcwLjAsMTUwLjAiIGZpbGw9IiMxZTg4ZTUiIHN0cm9rZT0iIzBkNDdhMSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMzMwIiBjeT0iMTAyIiByPSI1MCIgZmlsbD0idXJsKCNnKSIvPjx0ZXh0IHg9IjExMCIgeT0iMTgwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjNTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0ibm9ybWFsIj5iYWxvazwvdGV4dD48dGV4dCB4PSIzMzAiIHk9IjE4MCIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzU1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+Ym9sYTwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Sebuah balok dan sebuah bola"
+        },
+        {
+          "q": "Perhatikan gambar berikut! Jika sebuah persegi panjang diuraikan menjadi dua buah segitiga yang sama besar dengan menarik garis dari satu sudut ke sudut di hadapannya, maka garis tersebut disebut ....",
+          "options": [
+            "sisi tegak",
+            "garis diagonal",
+            "titik sudut"
+          ],
+          "answer": 1,
+          "hint": "B. garis diagonal",
+          "explanation": "Jawaban yang tepat adalah garis diagonal. Garis dari satu sudut ke sudut di hadapannya disebut garis diagonal.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMTYwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE2MCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxkZWZzPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+PHBvbHlnb24gcG9pbnRzPSIzMC4wLDMwLjAgMjMwLjAsMzAuMCAyMzAuMCwxMzAuMCIgZmlsbD0iI2ZmZTA4MiIgc3Ryb2tlPSIjNmQ0YzQxIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjMwLjAsMzAuMCAzMC4wLDEzMC4wIDIzMC4wLDEzMC4wIiBmaWxsPSIjYjNlNWZjIiBzdHJva2U9IiMwMjc3YmQiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxsaW5lIHgxPSIzMCIgeTE9IjMwIiB4Mj0iMjMwIiB5Mj0iMTMwIiBzdHJva2U9IiNkMzJmMmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWRhc2hhcnJheT0iMTAgOCIvPjwvc3ZnPg==",
+          "imageAlt": "Persegi panjang dengan garis putus-putus diagonal yang membentuk dua segitiga"
+        }
+      ],
+      "fill": []
     },
     {
       "id": "fikih",
