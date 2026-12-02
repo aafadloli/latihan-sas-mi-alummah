@@ -2829,13 +2829,607 @@
       ],
       "fill": []
     },
+{
+  "subjects": [
     {
       "id": "inggris",
       "name": "Bahasa Inggris",
       "short": "INGGRIS",
       "duration": 60,
-      "status": "unavailable"
-    },
+      "questions": [
+        {
+          "q": "Bahasa Inggris dari buah apel pada gambar adalah ....",
+          "options": [
+            "banana",
+            "apple",
+            "orange"
+          ],
+          "answer": 1,
+          "hint": "B. apple",
+          "explanation": "Jawaban yang tepat adalah apple. Apple berarti apel. Banana adalah pisang dan orange adalah jeruk.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxjaXJjbGUgY3g9IjE3Mi4wIiBjeT0iMTYwIiByPSI2MC4wIiBmaWxsPSIjRTUzOTM1Ii8+PGNpcmNsZSBjeD0iMjI4LjAiIGN5PSIxNjAiIHI9IjYwLjAiIGZpbGw9IiNFNTM5MzUiLz48cGF0aCBkPSJNMjAwIDExMi4wIHE0IC0zMi4wIDEyIC00NC4wIiBzdHJva2U9IiM1RDQwMzciIHN0cm9rZS13aWR0aD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjIyOC4wIiBjeT0iMTAwLjAiIHJ4PSIyNC4wIiByeT0iMTIuMCIgZmlsbD0iIzQzQTA0NyIgdHJhbnNmb3JtPSJyb3RhdGUoLTI1IDIyOC4wIDEwMC4wKSIvPjxlbGxpcHNlIGN4PSIxNjguMCIgY3k9IjE0OC4wIiByeD0iOC4wIiByeT0iMTYuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4zNSIvPjwvc3ZnPg==",
+          "imageAlt": "Ilustrasi buah apel merah"
+        },
+        {
+          "q": "Bahasa Inggris dari buah pisang pada gambar adalah ....",
+          "options": [
+            "banana",
+            "grape",
+            "mango"
+          ],
+          "answer": 0,
+          "hint": "A. banana",
+          "explanation": "Jawaban yang tepat adalah banana. Grape berarti anggur dan mango berarti mangga.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwIDApIHNjYWxlKDEpIj48cGF0aCBkPSJNOTAgOTAgUTEyMCAyMzAgMjcwIDIxMCBRMjkwIDIwNSAyODUgMTkwIFExNzAgMjAwIDEyNSA4NSBRMTE1IDcwIDEwMCA3NSBRODggODAgOTAgOTAgWiIgZmlsbD0iI0ZERDgzNSIgc3Ryb2tlPSIjRjlBODI1IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNOTUgNzggTDEwMiA2MiIgc3Ryb2tlPSIjNkQ0QzQxIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yODMgMTkyIEwyOTIgMTg4IiBzdHJva2U9IiM2RDRDNDEiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjwvc3ZnPg==",
+          "imageAlt": "Ilustrasi buah pisang kuning"
+        },
+        {
+          "q": "Bahasa Inggris dari buah jeruk pada gambar adalah ....",
+          "options": [
+            "melon",
+            "pear",
+            "orange"
+          ],
+          "answer": 2,
+          "hint": "C. orange",
+          "explanation": "Jawaban yang tepat adalah orange. Melon adalah melon dan pear adalah pir.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxjaXJjbGUgY3g9IjIwMCIgY3k9IjE2MCIgcj0iODAiIGZpbGw9IiNGQjhDMDAiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNjAiIHI9IjgwIiBmaWxsPSJub25lIiBzdHJva2U9IiNFRjZDMDAiIHN0cm9rZS13aWR0aD0iNCIvPjxlbGxpcHNlIGN4PSIyMjAuMCIgY3k9IjgwIiByeD0iMjQuMCIgcnk9IjExLjIwMDAwMDAwMDAwMDAwMSIgZmlsbD0iIzQzQTA0NyIgdHJhbnNmb3JtPSJyb3RhdGUoLTIwIDIyMC4wIDgwKSIvPjxjaXJjbGUgY3g9IjIwMCIgY3k9Ijg0IiByPSI1IiBmaWxsPSIjMkU3RDMyIi8+PGVsbGlwc2UgY3g9IjE2OC4wIiBjeT0iMTM2LjAiIHJ4PSI4LjAiIHJ5PSIxNi4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjM1Ii8+PC9zdmc+",
+          "imageAlt": "Ilustrasi buah jeruk"
+        },
+        {
+          "q": "Do you like mangoes? — Yes, I ....",
+          "options": [
+            "like",
+            "likes",
+            "don't"
+          ],
+          "answer": 0,
+          "hint": "A. like",
+          "explanation": "Jawaban yang tepat adalah like. Setelah subjek I, kata kerja memakai bentuk dasar (like). Jawaban Yes tidak dipasangkan dengan don't."
+        },
+        {
+          "q": "Do you like durians? — No, I ....",
+          "options": [
+            "am",
+            "don't",
+            "does"
+          ],
+          "answer": 1,
+          "hint": "B. don't",
+          "explanation": "Jawaban yang tepat adalah don't. Jawaban singkat untuk menolak pertanyaan Do you like ...? adalah No, I don't."
+        },
+        {
+          "q": "Siti ... bananas. (Siti menyukai pisang)",
+          "options": [
+            "like",
+            "likes",
+            "don't like"
+          ],
+          "answer": 1,
+          "hint": "B. likes",
+          "explanation": "Jawaban yang tepat adalah likes. Subjek tunggal orang ketiga (Siti) memakai kata kerja berakhiran -s, yaitu likes."
+        },
+        {
+          "q": "Roni ... pineapples. (Roni tidak menyukai nanas)",
+          "options": [
+            "like",
+            "likes",
+            "doesn't like"
+          ],
+          "answer": 2,
+          "hint": "C. doesn't like",
+          "explanation": "Jawaban yang tepat adalah doesn't like. Untuk menyatakan tidak suka dengan subjek orang ketiga tunggal (Roni), gunakan doesn't like."
+        },
+        {
+          "q": "Bahasa Inggris dari tas pada gambar adalah ....",
+          "options": [
+            "bag",
+            "book",
+            "pen"
+          ],
+          "answer": 0,
+          "hint": "A. bag",
+          "explanation": "Jawaban yang tepat adalah bag. Bag berarti tas. Book adalah buku dan pen adalah pulpen.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxwYXRoIGQ9Ik0xNzAgNjAgcTMwIC00MCA2MCAwIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMTAiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSIxMjAiIHk9IjYwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE4MCIgcng9IjMwIiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iMTQwIiB5PSIxNDUiIHdpZHRoPSIxMjAiIGhlaWdodD0iNzAiIHJ4PSIxNCIgZmlsbD0iIzE1NjVDMCIvPjxyZWN0IHg9IjE1MCIgeT0iMTYwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC42Ii8+PHBhdGggZD0iTTEzMCAxMTAgSDI3MCIgc3Ryb2tlPSIjMTU2NUMwIiBzdHJva2Utd2lkdGg9IjYiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIxMTAiIHI9IjkiIGZpbGw9IiNGREQ4MzUiLz48L3N2Zz4=",
+          "imageAlt": "Ilustrasi tas sekolah biru"
+        },
+        {
+          "q": "Bahasa Inggris dari buku pada gambar adalah ....",
+          "options": [
+            "ruler",
+            "book",
+            "chair"
+          ],
+          "answer": 1,
+          "hint": "B. book",
+          "explanation": "Jawaban yang tepat adalah book. Ruler adalah penggaris dan chair adalah kursi.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjEzMCIgeT0iNjAiIHdpZHRoPSIxNTAiIGhlaWdodD0iMTkwIiByeD0iNCIgZmlsbD0iIzQzQTA0NyIvPjxyZWN0IHg9IjEzMCIgeT0iNjAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxOTAiIHJ4PSI0IiBmaWxsPSIjMkU3RDMyIi8+PHJlY3QgeD0iMTgyLjUiIHk9Ijk4LjAiIHdpZHRoPSI2Ny41IiBoZWlnaHQ9IjM4LjAiIHJ4PSIzIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjciLz48L3N2Zz4=",
+          "imageAlt": "Ilustrasi buku tertutup berwarna hijau"
+        },
+        {
+          "q": "Bahasa Inggris dari meja pada gambar adalah ....",
+          "options": [
+            "table",
+            "eraser",
+            "window"
+          ],
+          "answer": 0,
+          "hint": "A. table",
+          "explanation": "Jawaban yang tepat adalah table. Eraser adalah penghapus dan window adalah jendela.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjUwIiB5PSIxMjAiIHdpZHRoPSIzMDAiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iNjUiIHk9IjE0MiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjEwMyIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjMxOSIgeT0iMTQyIiB3aWR0aD0iMTYiIGhlaWdodD0iMTAzIiBmaWxsPSIjNkQ0QzQxIi8+PC9zdmc+",
+          "imageAlt": "Ilustrasi meja belajar"
+        },
+        {
+          "q": "Bahasa Inggris dari kursi pada gambar adalah ....",
+          "options": [
+            "door",
+            "chair",
+            "pencil"
+          ],
+          "answer": 1,
+          "hint": "B. chair",
+          "explanation": "Jawaban yang tepat adalah chair. Door adalah pintu dan pencil adalah pensil.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjE1MCIgeT0iNzAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxMiIgcng9IjQiIGZpbGw9IiNFNTM5MzUiLz48cmVjdCB4PSIxNTAiIHk9IjcwIiB3aWR0aD0iMTIiIGhlaWdodD0iNzUiIGZpbGw9IiNDNjI4MjgiLz48cmVjdCB4PSIxNTAiIHk9IjE0NSIgd2lkdGg9IjkwIiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9IjE1NCIgeT0iMTU5IiB3aWR0aD0iMTAiIGhlaWdodD0iODYiIGZpbGw9IiM2RDRDNDEiLz48cmVjdCB4PSIyMjQiIHk9IjE1OSIgd2lkdGg9IjEwIiBoZWlnaHQ9Ijg2IiBmaWxsPSIjNkQ0QzQxIi8+PC9zdmc+",
+          "imageAlt": "Ilustrasi kursi merah"
+        },
+        {
+          "q": "Angka 5 dalam bahasa Inggris adalah ....",
+          "options": [
+            "four",
+            "five",
+            "six"
+          ],
+          "answer": 1,
+          "hint": "B. five",
+          "explanation": "Jawaban yang tepat adalah five. Four adalah 4 dan six adalah 6."
+        },
+        {
+          "q": "Angka 12 dalam bahasa Inggris adalah ....",
+          "options": [
+            "twelve",
+            "twenty",
+            "two"
+          ],
+          "answer": 0,
+          "hint": "A. twelve",
+          "explanation": "Jawaban yang tepat adalah twelve. Twenty adalah 20 dan two adalah 2."
+        },
+        {
+          "q": "Three plus two is ....",
+          "options": [
+            "four",
+            "five",
+            "six"
+          ],
+          "answer": 1,
+          "hint": "B. five",
+          "explanation": "Jawaban yang tepat adalah five. Three plus two berarti 3 + 2 = 5."
+        },
+        {
+          "q": "Eight minus three is ....",
+          "options": [
+            "five",
+            "six",
+            "seven"
+          ],
+          "answer": 0,
+          "hint": "A. five",
+          "explanation": "Jawaban yang tepat adalah five. Eight minus three berarti 8 − 3 = 5."
+        },
+        {
+          "q": "Kata plus artinya ....",
+          "options": [
+            "kurang",
+            "bagi",
+            "tambah"
+          ],
+          "answer": 2,
+          "hint": "C. tambah",
+          "explanation": "Jawaban yang tepat adalah tambah. Plus berarti tambah (+), sedangkan minus berarti kurang (−)."
+        },
+        {
+          "q": "Bahasa Inggris dari posisi di atas (menempel pada permukaan) adalah ....",
+          "options": [
+            "under",
+            "on",
+            "beside"
+          ],
+          "answer": 1,
+          "hint": "B. on",
+          "explanation": "Jawaban yang tepat adalah on. On berarti di atas dan menempel pada permukaan. Under adalah di bawah dan beside adalah di samping."
+        },
+        {
+          "q": "Bahasa Inggris dari posisi di samping adalah ....",
+          "options": [
+            "beside",
+            "in",
+            "on"
+          ],
+          "answer": 0,
+          "hint": "A. beside",
+          "explanation": "Jawaban yang tepat adalah beside. In berarti di dalam dan on berarti di atas."
+        },
+        {
+          "q": "Buah yang berwarna kuning pada gambar di atas adalah ....",
+          "options": [
+            "apple",
+            "banana",
+            "orange"
+          ],
+          "answer": 1,
+          "hint": "B. banana",
+          "explanation": "Jawaban yang tepat adalah banana. Pisang berwarna kuning, sedangkan jeruk (orange) berwarna oranye.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0zMCAxMCkgc2NhbGUoMC44KSI+PHBhdGggZD0iTTkwIDkwIFExMjAgMjMwIDI3MCAyMTAgUTI5MCAyMDUgMjg1IDE5MCBRMTcwIDIwMCAxMjUgODUgUTExNSA3MCAxMDAgNzUgUTg4IDgwIDkwIDkwIFoiIGZpbGw9IiNGREQ4MzUiIHN0cm9rZT0iI0Y5QTgyNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTk1IDc4IEwxMDIgNjIiIHN0cm9rZT0iIzZENEM0MSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjgzIDE5MiBMMjkyIDE4OCIgc3Ryb2tlPSIjNkQ0QzQxIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48Y2lyY2xlIGN4PSIyOTAiIGN5PSIxODAiIHI9IjYwIiBmaWxsPSIjRkI4QzAwIi8+PGNpcmNsZSBjeD0iMjkwIiBjeT0iMTgwIiByPSI2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRUY2QzAwIiBzdHJva2Utd2lkdGg9IjQiLz48ZWxsaXBzZSBjeD0iMzA1LjAiIGN5PSIxMjAiIHJ4PSIxOC4wIiByeT0iOC40IiBmaWxsPSIjNDNBMDQ3IiB0cmFuc2Zvcm09InJvdGF0ZSgtMjAgMzA1LjAgMTIwKSIvPjxjaXJjbGUgY3g9IjI5MCIgY3k9IjEyNCIgcj0iNSIgZmlsbD0iIzJFN0QzMiIvPjxlbGxpcHNlIGN4PSIyNjYuMCIgY3k9IjE2Mi4wIiByeD0iNi4wIiByeT0iMTIuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4zNSIvPjwvc3ZnPg==",
+          "imageAlt": "Pisang kuning dan jeruk segar tersusun bersama"
+        },
+        {
+          "q": "A: Do you like strawberries?\nB: ..., I don't. I like watermelons.",
+          "options": [
+            "Yes",
+            "No",
+            "Like"
+          ],
+          "answer": 1,
+          "hint": "B. No",
+          "explanation": "Jawaban yang tepat adalah No. Kalimat I don't menunjukkan penolakan, jadi jawabannya No, I don't."
+        },
+        {
+          "q": "I ... avocados, but I don't like papayas.",
+          "options": [
+            "like",
+            "likes",
+            "doesn't like"
+          ],
+          "answer": 0,
+          "hint": "A. like",
+          "explanation": "Jawaban yang tepat adalah like. Subjek I memakai kata kerja bentuk dasar, yaitu like. Kata but menunjukkan pertentangan dengan don't like."
+        },
+        {
+          "q": "My mother ... oranges every morning.",
+          "options": [
+            "like",
+            "likes",
+            "don't like"
+          ],
+          "answer": 1,
+          "hint": "B. likes",
+          "explanation": "Jawaban yang tepat adalah likes. My mother adalah subjek orang ketiga tunggal sehingga memakai likes."
+        },
+        {
+          "q": "Dina ... grapes because they are sour. (Dina tidak menyukai anggur karena asam)",
+          "options": [
+            "like",
+            "likes",
+            "doesn't like"
+          ],
+          "answer": 2,
+          "hint": "C. doesn't like",
+          "explanation": "Jawaban yang tepat adalah doesn't like. Dina tidak menyukai anggur karena rasanya asam, dan subjek Dina memakai doesn't."
+        },
+        {
+          "q": "Does Budi ... apples? — Yes, he does.",
+          "options": [
+            "like",
+            "likes",
+            "liking"
+          ],
+          "answer": 0,
+          "hint": "A. like",
+          "explanation": "Jawaban yang tepat adalah like. Setelah does, kata kerja kembali ke bentuk dasar (like), bukan likes."
+        },
+        {
+          "q": "Benda yang digunakan untuk menulis di buku tulis seperti pada gambar adalah ....",
+          "options": [
+            "pencil",
+            "eraser",
+            "bag"
+          ],
+          "answer": 0,
+          "hint": "A. pencil",
+          "explanation": "Jawaban yang tepat adalah pencil. Pensil dipakai untuk menulis, eraser untuk menghapus, dan bag adalah tas.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwIDE0MCkgcm90YXRlKC0xNSkiPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxODAiIGhlaWdodD0iMjIiIGZpbGw9IiNGREQ4MzUiLz48cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIGZpbGw9IiNFQzQwN0EiLz48cmVjdCB4PSIyMiIgeT0iMCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjIyIiBmaWxsPSIjQjBCRUM1Ii8+PHBvbHlnb24gcG9pbnRzPSIxODAsMCAyMjAsMTEuMCAxODAsMjIiIGZpbGw9IiNGRkNDODAiLz48cG9seWdvbiBwb2ludHM9IjIwOCw3LjA0IDIyMCwxMS4wIDIwOCwxNC45NiIgZmlsbD0iIzM3NDc0RiIvPjwvZz48L3N2Zz4=",
+          "imageAlt": "Ilustrasi pensil kuning untuk menulis"
+        },
+        {
+          "q": "Benda yang digunakan untuk menghapus tulisan pensil seperti pada gambar adalah ....",
+          "options": [
+            "ruler",
+            "eraser",
+            "door"
+          ],
+          "answer": 1,
+          "hint": "B. eraser",
+          "explanation": "Jawaban yang tepat adalah eraser. Eraser berarti penghapus. Ruler adalah penggaris dan door adalah pintu.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjExMCIgeT0iMTEwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjkwIiByeD0iMTIiIGZpbGw9IiNGOEJCRDAiLz48cmVjdCB4PSIxMTAiIHk9IjExMCIgd2lkdGg9IjExMCIgaGVpZ2h0PSI5MCIgcng9IjEyIiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iMTUwIiB5PSIxMzUiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxMiIgcng9IjQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNyIvPjwvc3ZnPg==",
+          "imageAlt": "Ilustrasi penghapus pensil"
+        },
+        {
+          "q": "Benda yang bertumpuk di sebelah kanan tas pada gambar tersebut adalah ....",
+          "options": [
+            "books",
+            "chairs",
+            "windows"
+          ],
+          "answer": 0,
+          "hint": "A. books",
+          "explanation": "Jawaban yang tepat adalah books. Di sebelah kanan tas terdapat tumpukan buku (books).",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1NSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0NSIgZmlsbD0iI0U4RDlCNSIvPjxwYXRoIGQ9Ik05MCA3MCBxMzAgLTQwIDYwIDAiIHN0cm9rZT0iI0Y5QTgyNSIgc3Ryb2tlLXdpZHRoPSIxMCIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjQwIiB5PSI3MCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxODAiIHJ4PSIzMCIgZmlsbD0iI0ZERDgzNSIvPjxyZWN0IHg9IjYwIiB5PSIxNTUiIHdpZHRoPSIxMjAiIGhlaWdodD0iNzAiIHJ4PSIxNCIgZmlsbD0iI0Y5QTgyNSIvPjxyZWN0IHg9IjcwIiB5PSIxNzAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAiIHJ4PSI1IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjYiLz48cGF0aCBkPSJNNTAgMTIwIEgxOTAiIHN0cm9rZT0iI0Y5QTgyNSIgc3Ryb2tlLXdpZHRoPSI2Ii8+PGNpcmNsZSBjeD0iMTIwIiBjeT0iMTIwIiByPSI5IiBmaWxsPSIjRkREODM1Ii8+PHJlY3QgeD0iMjM1IiB5PSIyMTUiIHdpZHRoPSIxMzAiIGhlaWdodD0iMzQiIHJ4PSI0IiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iMjM1IiB5PSIyMTUiIHdpZHRoPSIxNCIgaGVpZ2h0PSIzNCIgcng9IjQiIGZpbGw9IiMxNTY1QzAiLz48cmVjdCB4PSIyODAuNSIgeT0iMjIxLjgiIHdpZHRoPSI1OC41IiBoZWlnaHQ9IjYuODAwMDAwMDAwMDAwMDAxIiByeD0iMyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC43Ii8+PHJlY3QgeD0iMjQwIiB5PSIxODAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMzQiIHJ4PSI0IiBmaWxsPSIjRTUzOTM1Ii8+PHJlY3QgeD0iMjQwIiB5PSIxODAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIzNCIgcng9IjQiIGZpbGw9IiNDNjI4MjgiLz48cmVjdCB4PSIyODIuMCIgeT0iMTg2LjgiIHdpZHRoPSI1NC4wIiBoZWlnaHQ9IjYuODAwMDAwMDAwMDAwMDAxIiByeD0iMyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC43Ii8+PHJlY3QgeD0iMjM1IiB5PSIxNDUiIHdpZHRoPSIxMzAiIGhlaWdodD0iMzQiIHJ4PSI0IiBmaWxsPSIjNDNBMDQ3Ii8+PHJlY3QgeD0iMjM1IiB5PSIxNDUiIHdpZHRoPSIxNCIgaGVpZ2h0PSIzNCIgcng9IjQiIGZpbGw9IiMyRTdEMzIiLz48cmVjdCB4PSIyODAuNSIgeT0iMTUxLjgiIHdpZHRoPSI1OC41IiBoZWlnaHQ9IjYuODAwMDAwMDAwMDAwMDAxIiByeD0iMyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC43Ii8+PHJlY3QgeD0iMjQyIiB5PSIxMTAiIHdpZHRoPSIxMTYiIGhlaWdodD0iMzQiIHJ4PSI0IiBmaWxsPSIjOEUyNEFBIi8+PHJlY3QgeD0iMjQyIiB5PSIxMTAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIzNCIgcng9IjQiIGZpbGw9IiM2QTFCOUEiLz48cmVjdCB4PSIyODIuNiIgeT0iMTE2LjgiIHdpZHRoPSI1Mi4yIiBoZWlnaHQ9IjYuODAwMDAwMDAwMDAwMDAxIiByeD0iMyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC43Ii8+PHJlY3QgeD0iMjEwIiB5PSIyMjUiIHdpZHRoPSIwIiBoZWlnaHQ9IjAiLz48cmVjdCB4PSIyMCIgeT0iMjI1IiB3aWR0aD0iOTAiIGhlaWdodD0iMjgiIHJ4PSI4IiBmaWxsPSIjMjZBNjlBIi8+PHJlY3QgeD0iMTM1IiB5PSIyMzgiIHdpZHRoPSI4IiBoZWlnaHQ9IjMwIiBmaWxsPSIjRTUzOTM1Ii8+PHJlY3QgeD0iMTQ3IiB5PSIyMzgiIHdpZHRoPSI4IiBoZWlnaHQ9IjMwIiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iMTU5IiB5PSIyMzgiIHdpZHRoPSI4IiBoZWlnaHQ9IjMwIiBmaWxsPSIjNDNBMDQ3Ii8+PC9zdmc+",
+          "imageAlt": "Tas sekolah kuning, tumpukan buku di sebelah kanan tas, tempat pensil, dan pensil warna"
+        },
+        {
+          "q": "Angka 15 dalam bahasa Inggris adalah ....",
+          "options": [
+            "fifty",
+            "fifteen",
+            "five"
+          ],
+          "answer": 1,
+          "hint": "B. fifteen",
+          "explanation": "Jawaban yang tepat adalah fifteen. Fifty adalah 50 dan five adalah 5."
+        },
+        {
+          "q": "Seven plus six equals ....",
+          "options": [
+            "twelve",
+            "thirteen",
+            "fourteen"
+          ],
+          "answer": 1,
+          "hint": "B. thirteen",
+          "explanation": "Jawaban yang tepat adalah thirteen. Seven plus six berarti 7 + 6 = 13."
+        },
+        {
+          "q": "Ten minus four equals ....",
+          "options": [
+            "five",
+            "six",
+            "seven"
+          ],
+          "answer": 1,
+          "hint": "B. six",
+          "explanation": "Jawaban yang tepat adalah six. Ten minus four berarti 10 − 4 = 6."
+        },
+        {
+          "q": "Nine plus ... is fifteen.",
+          "options": [
+            "five",
+            "six",
+            "seven"
+          ],
+          "answer": 1,
+          "hint": "B. six",
+          "explanation": "Jawaban yang tepat adalah six. Karena 9 + 6 = 15."
+        },
+        {
+          "q": "Fourteen minus ... is eight.",
+          "options": [
+            "five",
+            "six",
+            "seven"
+          ],
+          "answer": 1,
+          "hint": "B. six",
+          "explanation": "Jawaban yang tepat adalah six. Karena 14 − 6 = 8."
+        },
+        {
+          "q": "Posisi kucing pada gambar di atas adalah ... the box.",
+          "options": [
+            "in",
+            "on",
+            "under"
+          ],
+          "answer": 1,
+          "hint": "B. on",
+          "explanation": "Jawaban yang tepat adalah on. Kucing berada di atas kotak, jadi memakai kata on.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjExMCIgeT0iMTcwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjkwIiBmaWxsPSIjQzY5QzZEIi8+PHJlY3QgeD0iMTEwIiB5PSIxNzAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTQiIGZpbGw9IiNBNjdDNTIiLz48cmVjdCB4PSIxODAuMCIgeT0iMTk4IiB3aWR0aD0iNDAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDk1KSBzY2FsZSgwLjkpIj48ZWxsaXBzZSBjeD0iMCIgY3k9IjQwIiByeD0iNTUiIHJ5PSI0MCIgZmlsbD0iI0ZGQTcyNiIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTAiIHI9IjQwIiBmaWxsPSIjRkZBNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSItMzgsLTI4IC0zNCwtNjggLTEwLC00MiIgZmlsbD0iI0ZGQTcyNiIvPjxwb2x5Z29uIHBvaW50cz0iMzgsLTI4IDM0LC02OCAxMCwtNDIiIGZpbGw9IiNGRkE3MjYiLz48cG9seWdvbiBwb2ludHM9Ii0zMSwtNDAgLTMwLC01OCAtMTcsLTQ0IiBmaWxsPSIjRjQ4RkIxIi8+PHBvbHlnb24gcG9pbnRzPSIzMSwtNDAgMzAsLTU4IDE3LC00NCIgZmlsbD0iI0Y0OEZCMSIvPjxjaXJjbGUgY3g9Ii0xNCIgY3k9Ii0xNCIgcj0iNiIgZmlsbD0iIzI2MzIzOCIvPjxjaXJjbGUgY3g9IjE0IiBjeT0iLTE0IiByPSI2IiBmaWxsPSIjMjYzMjM4Ii8+PGNpcmNsZSBjeD0iLTEyIiBjeT0iLTE2IiByPSIyIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTYiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiNmZmYiLz48cG9seWdvbiBwb2ludHM9Ii01LC0yIDUsLTIgMCw1IiBmaWxsPSIjRjA2MjkyIi8+PHBhdGggZD0iTTAgNSBxLTggMTAgLTE0IDQgTTAgNSBxOCAxMCAxNCA0IiBzdHJva2U9IiMyNjMyMzgiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0tMzggMCBoLTMwIE0tMzggOCBsLTI4IDggTTM4IDAgaDMwIE0zOCA4IGwyOCA4IiBzdHJva2U9IiMyNjMyMzgiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
+          "imageAlt": "Seekor kucing berdiri di atas kotak kardus"
+        },
+        {
+          "q": "Benda yang ditunjukkan pada gambar tersebut dalam bahasa Inggris disebut ....",
+          "options": [
+            "ruler",
+            "table",
+            "bag"
+          ],
+          "answer": 0,
+          "hint": "A. ruler",
+          "explanation": "Jawaban yang tepat adalah ruler. Ruler berarti penggaris. Table adalah meja dan bag adalah tas.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjQwIiB5PSIxMTAiIHdpZHRoPSIzMjAiIGhlaWdodD0iNzAiIHJ4PSI2IiBmaWxsPSIjRkZENTRGIiBzdHJva2U9IiNGOUE4MjUiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSI1NSIgeTE9IjExMCIgeDI9IjU1IiB5Mj0iMTQwIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSI3MCIgeTE9IjExMCIgeDI9IjcwIiB5Mj0iMTI4IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSI4NSIgeTE9IjExMCIgeDI9Ijg1IiB5Mj0iMTI4IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIxMDAiIHkxPSIxMTAiIHgyPSIxMDAiIHkyPSIxMjgiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjExNSIgeTE9IjExMCIgeDI9IjExNSIgeTI9IjEyOCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTMwIiB5MT0iMTEwIiB4Mj0iMTMwIiB5Mj0iMTQwIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIxNDUiIHkxPSIxMTAiIHgyPSIxNDUiIHkyPSIxMjgiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE2MCIgeTE9IjExMCIgeDI9IjE2MCIgeTI9IjEyOCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTc1IiB5MT0iMTEwIiB4Mj0iMTc1IiB5Mj0iMTI4IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIxOTAiIHkxPSIxMTAiIHgyPSIxOTAiIHkyPSIxMjgiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwNSIgeTE9IjExMCIgeDI9IjIwNSIgeTI9IjE0MCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjIwIiB5MT0iMTEwIiB4Mj0iMjIwIiB5Mj0iMTI4IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyMzUiIHkxPSIxMTAiIHgyPSIyMzUiIHkyPSIxMjgiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjI1MCIgeTE9IjExMCIgeDI9IjI1MCIgeTI9IjEyOCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjY1IiB5MT0iMTEwIiB4Mj0iMjY1IiB5Mj0iMTI4IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyODAiIHkxPSIxMTAiIHgyPSIyODAiIHkyPSIxNDAiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjI5NSIgeTE9IjExMCIgeDI9IjI5NSIgeTI9IjEyOCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMzEwIiB5MT0iMTEwIiB4Mj0iMzEwIiB5Mj0iMTI4IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIzMjUiIHkxPSIxMTAiIHgyPSIzMjUiIHkyPSIxMjgiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjM0MCIgeTE9IjExMCIgeDI9IjM0MCIgeTI9IjEyOCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMzU1IiB5MT0iMTEwIiB4Mj0iMzU1IiB5Mj0iMTQwIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+          "imageAlt": "Ilustrasi penggaris"
+        },
+        {
+          "q": "Berdasarkan gambar tersebut, kucing berada ... the box.",
+          "options": [
+            "in",
+            "beside",
+            "under"
+          ],
+          "answer": 0,
+          "hint": "A. in",
+          "explanation": "Jawaban yang tepat adalah in. Kucing berada di dalam kotak, jadi memakai kata in.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNTApIHNjYWxlKDAuOSkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iNDAiIHJ4PSI1NSIgcnk9IjQwIiBmaWxsPSIjRkZBNzI2Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMCIgcj0iNDAiIGZpbGw9IiNGRkE3MjYiLz48cG9seWdvbiBwb2ludHM9Ii0zOCwtMjggLTM0LC02OCAtMTAsLTQyIiBmaWxsPSIjRkZBNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSIzOCwtMjggMzQsLTY4IDEwLC00MiIgZmlsbD0iI0ZGQTcyNiIvPjxwb2x5Z29uIHBvaW50cz0iLTMxLC00MCAtMzAsLTU4IC0xNywtNDQiIGZpbGw9IiNGNDhGQjEiLz48cG9seWdvbiBwb2ludHM9IjMxLC00MCAzMCwtNTggMTcsLTQ0IiBmaWxsPSIjRjQ4RkIxIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTE0IiByPSI2IiBmaWxsPSIjMjYzMjM4Ii8+PGNpcmNsZSBjeD0iMTQiIGN5PSItMTQiIHI9IjYiIGZpbGw9IiMyNjMyMzgiLz48Y2lyY2xlIGN4PSItMTIiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNiIgY3k9Ii0xNiIgcj0iMiIgZmlsbD0iI2ZmZiIvPjxwb2x5Z29uIHBvaW50cz0iLTUsLTIgNSwtMiAwLDUiIGZpbGw9IiNGMDYyOTIiLz48cGF0aCBkPSJNMCA1IHEtOCAxMCAtMTQgNCBNMCA1IHE4IDEwIDE0IDQiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTS0zOCAwIGgtMzAgTS0zOCA4IGwtMjggOCBNMzggMCBoMzAgTTM4IDggbDI4IDgiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxyZWN0IHg9IjExMCIgeT0iMTkwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjcwIiBmaWxsPSIjQzY5QzZEIi8+PHJlY3QgeD0iMTEwIiB5PSIxOTAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTQiIGZpbGw9IiNBNjdDNTIiLz48cmVjdCB4PSIxODAuMCIgeT0iMjE4IiB3aWR0aD0iNDAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PC9zdmc+",
+          "imageAlt": "Kucing berada di dalam kotak"
+        },
+        {
+          "q": "Pada gambar tersebut, pensil berwarna hijau terletak di sebelah tempat pensil, yaitu ... the pencil case.",
+          "options": [
+            "in",
+            "on",
+            "beside"
+          ],
+          "answer": 2,
+          "hint": "C. beside",
+          "explanation": "Jawaban yang tepat adalah beside. Pensil hijau berada di luar dan di samping tempat pensil, jadi memakai beside.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjUwIiB5PSIxMzAiIHdpZHRoPSIxMzAiIGhlaWdodD0iMTAwIiByeD0iMTYiIGZpbGw9IiMyNkE2OUEiLz48cmVjdCB4PSI1MCIgeT0iMTMwIiB3aWR0aD0iMTMwIiBoZWlnaHQ9IjIyIiByeD0iMTAiIGZpbGw9IiMwMDg5N0IiLz48cmVjdCB4PSIxMDgiIHk9IjEwNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjQwIiBmaWxsPSIjRkREODM1Ii8+PHJlY3QgeD0iMTI4IiB5PSI5NSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjUwIiBmaWxsPSIjRTUzOTM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjE1IDE5NSkgcm90YXRlKC01KSI+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzQzQTA0NyIvPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMCIgZmlsbD0iI0VDNDA3QSIvPjxyZWN0IHg9IjIyIiB5PSIwIiB3aWR0aD0iMTAiIGhlaWdodD0iMjAiIGZpbGw9IiNCMEJFQzUiLz48cG9seWdvbiBwb2ludHM9IjExMCwwIDE1MCwxMC4wIDExMCwyMCIgZmlsbD0iI0ZGQ0M4MCIvPjxwb2x5Z29uIHBvaW50cz0iMTM4LDYuNCAxNTAsMTAuMCAxMzgsMTMuNjAwMDAwMDAwMDAwMDAxIiBmaWxsPSIjMzc0NzRGIi8+PC9nPjwvc3ZnPg==",
+          "imageAlt": "Tempat pensil terbuka dan pensil hijau di sebelahnya"
+        },
+        {
+          "q": "Ani berkata, \"I like sweet fruits like mangoes and bananas, but no, I don't like sour lemons.\" Buah yang disukai Ani adalah ....",
+          "options": [
+            "lemon",
+            "mango",
+            "both lemon and mango"
+          ],
+          "answer": 1,
+          "hint": "B. mango",
+          "explanation": "Jawaban yang tepat adalah mango. Ani menyukai buah manis seperti mangoes dan bananas, tetapi tidak menyukai sour lemons."
+        },
+        {
+          "q": "Bayu dan adiknya, Tari, sedang makan buah. Bayu makan apel, sedangkan Tari tidak mau makan apel. Kalimat yang tepat untuk menggambarkan Tari adalah ....",
+          "options": [
+            "Tari likes apples.",
+            "Tari doesn't like apples.",
+            "Tari like apples."
+          ],
+          "answer": 1,
+          "hint": "B. Tari doesn't like apples.",
+          "explanation": "Jawaban yang tepat adalah Tari doesn't like apples. Tari tidak mau makan apel, sehingga memakai doesn't like."
+        },
+        {
+          "q": "Perhatikan kalimat berikut:\n(1) Rafi likes apples.\n(2) Rafi doesn't like melons.\n(3) Do you like melons? — No, I don't.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+          "options": [
+            "(1), (2), dan (3)",
+            "(1) saja",
+            "(2) saja"
+          ],
+          "answer": 0,
+          "hint": "A. (1), (2), dan (3)",
+          "explanation": "Jawaban yang tepat adalah (1), (2), dan (3). Ketiga kalimat benar: Rafi likes, Rafi doesn't like, dan jawaban No, I don't untuk menolak."
+        },
+        {
+          "q": "Di dalam kelas ada one bag, two books, dan three pencils. Berapa jumlah seluruh benda yang disebutkan?",
+          "options": [
+            "five",
+            "six",
+            "seven"
+          ],
+          "answer": 1,
+          "hint": "B. six",
+          "explanation": "Jawaban yang tepat adalah six. 1 + 2 + 3 = 6."
+        },
+        {
+          "q": "Ibu guru meletakkan four erasers di meja. Lalu Budi mengambil one eraser. Sisa penghapus di meja adalah ....",
+          "options": [
+            "two",
+            "three",
+            "four"
+          ],
+          "answer": 1,
+          "hint": "B. three",
+          "explanation": "Jawaban yang tepat adalah three. 4 − 1 = 3."
+        },
+        {
+          "q": "Jika eight plus four dikurangi five, hasilnya adalah ....",
+          "options": [
+            "six",
+            "seven",
+            "eight"
+          ],
+          "answer": 1,
+          "hint": "B. seven",
+          "explanation": "Jawaban yang tepat adalah seven. 8 + 4 = 12, lalu 12 − 5 = 7."
+        },
+        {
+          "q": "Dani memiliki ten kelereng. Ia memberi three kelereng kepada adiknya, lalu ia mendapat two kelereng lagi dari ayah. Berapa jumlah kelereng Dani sekarang?",
+          "options": [
+            "eight",
+            "nine",
+            "ten"
+          ],
+          "answer": 1,
+          "hint": "B. nine",
+          "explanation": "Jawaban yang tepat adalah nine. 10 − 3 = 7, lalu 7 + 2 = 9."
+        },
+        {
+          "q": "Jika kucing pada gambar (in the box) berpindah keluar ke atas kotak (on the box), maka posisinya berubah menjadi ....",
+          "options": [
+            "di atas kotak",
+            "di dalam kotak",
+            "di bawah kotak"
+          ],
+          "answer": 0,
+          "hint": "A. di atas kotak",
+          "explanation": "Jawaban yang tepat adalah di atas kotak. On the box berarti di atas kotak.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNTApIHNjYWxlKDAuOSkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iNDAiIHJ4PSI1NSIgcnk9IjQwIiBmaWxsPSIjRkZBNzI2Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMCIgcj0iNDAiIGZpbGw9IiNGRkE3MjYiLz48cG9seWdvbiBwb2ludHM9Ii0zOCwtMjggLTM0LC02OCAtMTAsLTQyIiBmaWxsPSIjRkZBNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSIzOCwtMjggMzQsLTY4IDEwLC00MiIgZmlsbD0iI0ZGQTcyNiIvPjxwb2x5Z29uIHBvaW50cz0iLTMxLC00MCAtMzAsLTU4IC0xNywtNDQiIGZpbGw9IiNGNDhGQjEiLz48cG9seWdvbiBwb2ludHM9IjMxLC00MCAzMCwtNTggMTcsLTQ0IiBmaWxsPSIjRjQ4RkIxIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTE0IiByPSI2IiBmaWxsPSIjMjYzMjM4Ii8+PGNpcmNsZSBjeD0iMTQiIGN5PSItMTQiIHI9IjYiIGZpbGw9IiMyNjMyMzgiLz48Y2lyY2xlIGN4PSItMTIiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNiIgY3k9Ii0xNiIgcj0iMiIgZmlsbD0iI2ZmZiIvPjxwb2x5Z29uIHBvaW50cz0iLTUsLTIgNSwtMiAwLDUiIGZpbGw9IiNGMDYyOTIiLz48cGF0aCBkPSJNMCA1IHEtOCAxMCAtMTQgNCBNMCA1IHE4IDEwIDE0IDQiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTS0zOCAwIGgtMzAgTS0zOCA4IGwtMjggOCBNMzggMCBoMzAgTTM4IDggbDI4IDgiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxyZWN0IHg9IjExMCIgeT0iMTkwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjcwIiBmaWxsPSIjQzY5QzZEIi8+PHJlY3QgeD0iMTEwIiB5PSIxOTAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTQiIGZpbGw9IiNBNjdDNTIiLz48cmVjdCB4PSIxODAuMCIgeT0iMjE4IiB3aWR0aD0iNDAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PC9zdmc+",
+          "imageAlt": "Kucing berada di dalam kotak"
+        },
+        {
+          "q": "Pada gambar tersebut, buku-buku berada di atas meja (on the table). Jika two books dipindahkan ke tempat lain, sisa buku yang masih ada di atas meja adalah ....",
+          "options": [
+            "two",
+            "three",
+            "four"
+          ],
+          "answer": 0,
+          "hint": "A. two",
+          "explanation": "Jawaban yang tepat adalah two. Pada gambar ada 4 buku, jadi 4 − 2 = 2.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1NSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0NSIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjYwIiB5PSIyMDUiIHdpZHRoPSIyODAiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iNzUiIHk9IjIyNyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjMwIiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iMzA5IiB5PSIyMjciIHdpZHRoPSIxNiIgaGVpZ2h0PSIzMCIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjEyMCIgeT0iMTcwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjM1IiByeD0iNCIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9IjEyMCIgeT0iMTcwIiB3aWR0aD0iMTQiIGhlaWdodD0iMzUiIHJ4PSI0IiBmaWxsPSIjQzYyODI4Ii8+PHJlY3QgeD0iMTc2LjAiIHk9IjE3Ny4wIiB3aWR0aD0iNzIuMCIgaGVpZ2h0PSI3LjAiIHJ4PSIzIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjciLz48cmVjdCB4PSIxMjUiIHk9IjEzNSIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIzNSIgcng9IjQiIGZpbGw9IiMxRTg4RTUiLz48cmVjdCB4PSIxMjUiIHk9IjEzNSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjM1IiByeD0iNCIgZmlsbD0iIzE1NjVDMCIvPjxyZWN0IHg9IjE3Ny41IiB5PSIxNDIuMCIgd2lkdGg9IjY3LjUiIGhlaWdodD0iNy4wIiByeD0iMyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC43Ii8+PHJlY3QgeD0iMTIwIiB5PSIxMDAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMzUiIHJ4PSI0IiBmaWxsPSIjNDNBMDQ3Ii8+PHJlY3QgeD0iMTIwIiB5PSIxMDAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIzNSIgcng9IjQiIGZpbGw9IiMyRTdEMzIiLz48cmVjdCB4PSIxNzYuMCIgeT0iMTA3LjAiIHdpZHRoPSI3Mi4wIiBoZWlnaHQ9IjcuMCIgcng9IjMiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNyIvPjxyZWN0IHg9IjEyOCIgeT0iNjUiIHdpZHRoPSIxNDQiIGhlaWdodD0iMzUiIHJ4PSI0IiBmaWxsPSIjRkREODM1Ii8+PHJlY3QgeD0iMTI4IiB5PSI2NSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjM1IiByeD0iNCIgZmlsbD0iI0Y5QTgyNSIvPjxyZWN0IHg9IjE3OC40IiB5PSI3Mi4wIiB3aWR0aD0iNjQuOCIgaGVpZ2h0PSI3LjAiIHJ4PSIzIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjciLz48L3N2Zz4=",
+          "imageAlt": "Empat buku bertumpuk di atas meja"
+        },
+        {
+          "q": "The ruler is beside the book, and the pencil is on the ruler. Jika penggaris (ruler) dipindahkan ke posisi on buku (book), maka posisi penggaris sekarang adalah ....",
+          "options": [
+            "beside the book",
+            "on the book",
+            "in the book"
+          ],
+          "answer": 1,
+          "hint": "B. on the book",
+          "explanation": "Jawaban yang tepat adalah on the book. Penggaris dipindahkan ke atas buku, jadi posisinya on the book."
+        },
+        {
+          "q": "Rudi ditanya, \"Does Sinta like oranges?\" Temannya menjawab, \"No, she doesn't. She likes bananas.\" Pernyataan yang benar adalah ....",
+          "options": [
+            "Sinta likes oranges.",
+            "Sinta doesn't like bananas.",
+            "Sinta likes bananas."
+          ],
+          "answer": 2,
+          "hint": "C. Sinta likes bananas.",
+          "explanation": "Jawaban yang tepat adalah Sinta likes bananas. Sinta tidak menyukai jeruk, tetapi ia menyukai pisang."
+        },
+        {
+          "q": "Pada gambar tersebut, wadah pensil dan buku berada ... the desk.",
+          "options": [
+            "on",
+            "in",
+            "under"
+          ],
+          "answer": 0,
+          "hint": "A. on",
+          "explanation": "Jawaban yang tepat adalah on. Wadah pensil dan buku berada di atas meja, jadi memakai on.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjQwIiB5PSIxNDAiIHdpZHRoPSIyNjAiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iNTUiIHk9IjE2MiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjgzIiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iMjY5IiB5PSIxNjIiIHdpZHRoPSIxNiIgaGVpZ2h0PSI4MyIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjMwNSIgeT0iOTUiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxMiIgcng9IjQiIGZpbGw9IiNFNTM5MzUiLz48cmVjdCB4PSIzMDUiIHk9Ijk1IiB3aWR0aD0iMTIiIGhlaWdodD0iNzUiIGZpbGw9IiNDNjI4MjgiLz48cmVjdCB4PSIzMDUiIHk9IjE3MCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9IjMwOSIgeT0iMTg0IiB3aWR0aD0iMTAiIGhlaWdodD0iNjEiIGZpbGw9IiM2RDRDNDEiLz48cmVjdCB4PSIzNzkiIHk9IjE4NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjYxIiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iODAiIHk9Ijk1IiB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHJ4PSI2IiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iOTIiIHk9IjcwIiB3aWR0aD0iNiIgaGVpZ2h0PSIzMCIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9IjEwNCIgeT0iNjUiIHdpZHRoPSI2IiBoZWlnaHQ9IjM1IiBmaWxsPSIjRkREODM1Ii8+PHJlY3QgeD0iMTYwIiB5PSIxMTIiIHdpZHRoPSI5MCIgaGVpZ2h0PSIyOCIgcng9IjQiIGZpbGw9IiM0M0EwNDciLz48cmVjdCB4PSIxNjAiIHk9IjExMiIgd2lkdGg9IjE0IiBoZWlnaHQ9IjI4IiByeD0iNCIgZmlsbD0iIzJFN0QzMiIvPjxyZWN0IHg9IjE5MS41IiB5PSIxMTcuNiIgd2lkdGg9IjQwLjUiIGhlaWdodD0iNS42MDAwMDAwMDAwMDAwMDA1IiByeD0iMyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC43Ii8+PC9zdmc+",
+          "imageAlt": "Meja kerja dengan wadah pensil dan buku di atasnya, serta kursi"
+        },
+        {
+          "q": "Perhatikan pernyataan berikut!\n(1) \"No, I don't\" digunakan untuk menolak saat ditanya Do you like ...?\n(2) \"Doesn't like\" digunakan untuk menyatakan seseorang tidak menyukai sesuatu.\n(3) \"Plus\" berarti pengurangan dan \"minus\" berarti penjumlahan.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+          "options": [
+            "(1) dan (2)",
+            "(1) dan (3)",
+            "(2) dan (3)"
+          ],
+          "answer": 0,
+          "hint": "A. (1) dan (2)",
+          "explanation": "Jawaban yang tepat adalah (1) dan (2). Pernyataan (3) salah karena plus berarti penjumlahan dan minus berarti pengurangan."
+        },
+        {
+          "q": "Di atas meja terdapat nine pensil warna di dalam wadah biru. Jika three pensil diambil dan two pensil dimasukkan lagi, berapa jumlah pensil warna tersebut sekarang?",
+          "options": [
+            "eight",
+            "nine",
+            "ten"
+          ],
+          "answer": 0,
+          "hint": "A. eight",
+          "explanation": "Jawaban yang tepat adalah eight. 9 − 3 = 6, lalu 6 + 2 = 8.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1NSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0NSIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjYwIiB5PSIyMTUiIHdpZHRoPSIyODAiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iNzUiIHk9IjIzNyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjI1IiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iMzA5IiB5PSIyMzciIHdpZHRoPSIxNiIgaGVpZ2h0PSIyNSIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjEzOCIgeT0iODUiIHdpZHRoPSI5IiBoZWlnaHQ9IjcwIiBmaWxsPSIjRTUzOTM1Ii8+PHBvbHlnb24gcG9pbnRzPSIxMzgsODUgMTQyLjUsNzAgMTQ3LDg1IiBmaWxsPSIjRTUzOTM1Ii8+PHJlY3QgeD0iMTUxIiB5PSI3NSIgd2lkdGg9IjkiIGhlaWdodD0iODAiIGZpbGw9IiNGQjhDMDAiLz48cG9seWdvbiBwb2ludHM9IjE1MSw3NSAxNTUuNSw2MCAxNjAsNzUiIGZpbGw9IiNGQjhDMDAiLz48cmVjdCB4PSIxNjQiIHk9IjY1IiB3aWR0aD0iOSIgaGVpZ2h0PSI5MCIgZmlsbD0iI0ZERDgzNSIvPjxwb2x5Z29uIHBvaW50cz0iMTY0LDY1IDE2OC41LDUwIDE3Myw2NSIgZmlsbD0iI0ZERDgzNSIvPjxyZWN0IHg9IjE3NyIgeT0iODUiIHdpZHRoPSI5IiBoZWlnaHQ9IjcwIiBmaWxsPSIjNDNBMDQ3Ii8+PHBvbHlnb24gcG9pbnRzPSIxNzcsODUgMTgxLjUsNzAgMTg2LDg1IiBmaWxsPSIjNDNBMDQ3Ii8+PHJlY3QgeD0iMTkwIiB5PSI3NSIgd2lkdGg9IjkiIGhlaWdodD0iODAiIGZpbGw9IiMwMEFDQzEiLz48cG9seWdvbiBwb2ludHM9IjE5MCw3NSAxOTQuNSw2MCAxOTksNzUiIGZpbGw9IiMwMEFDQzEiLz48cmVjdCB4PSIyMDMiIHk9IjY1IiB3aWR0aD0iOSIgaGVpZ2h0PSI5MCIgZmlsbD0iIzFFODhFNSIvPjxwb2x5Z29uIHBvaW50cz0iMjAzLDY1IDIwNy41LDUwIDIxMiw2NSIgZmlsbD0iIzFFODhFNSIvPjxyZWN0IHg9IjIxNiIgeT0iODUiIHdpZHRoPSI5IiBoZWlnaHQ9IjcwIiBmaWxsPSIjOEUyNEFBIi8+PHBvbHlnb24gcG9pbnRzPSIyMTYsODUgMjIwLjUsNzAgMjI1LDg1IiBmaWxsPSIjOEUyNEFBIi8+PHJlY3QgeD0iMjI5IiB5PSI3NSIgd2lkdGg9IjkiIGhlaWdodD0iODAiIGZpbGw9IiNFQzQwN0EiLz48cG9seWdvbiBwb2ludHM9IjIyOSw3NSAyMzMuNSw2MCAyMzgsNzUiIGZpbGw9IiNFQzQwN0EiLz48cmVjdCB4PSIyNDIiIHk9IjY1IiB3aWR0aD0iOSIgaGVpZ2h0PSI5MCIgZmlsbD0iIzZENEM0MSIvPjxwb2x5Z29uIHBvaW50cz0iMjQyLDY1IDI0Ni41LDUwIDI1MSw2NSIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjEzMCIgeT0iMTQwIiB3aWR0aD0iMTMwIiBoZWlnaHQ9Ijc1IiByeD0iMTAiIGZpbGw9IiMxRTg4RTUiLz48L3N2Zz4=",
+          "imageAlt": "Sembilan pensil warna di dalam wadah biru di atas meja"
+        }
+      ],
+      "fill": []
+    }
+  ]
+},
     {
       "id": "bmr",
       "name": "BMR",
