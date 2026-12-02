@@ -3431,7 +3431,1151 @@
       "name": "BMR",
       "short": "BMR",
       "duration": 60,
-      "status": "unavailable"
+      "questions": [
+        {
+          "q": "Orang yang tinggal di sekitar rumah kita disebut ....",
+          "options": [
+            "Tamu",
+            "Tetangga",
+            "Pedagang"
+          ],
+          "answer": 1,
+          "hint": "B. Tetangga",
+          "explanation": "Jawaban yang tepat adalah Tetangga. Tetangga adalah orang yang tinggal di sekitar rumah kita."
+        },
+        {
+          "q": "Dalam bahasa Melayu Riau, sebutan lain untuk tetangga adalah ....",
+          "options": [
+            "Jiran",
+            "Datuk",
+            "Biduan"
+          ],
+          "answer": 0,
+          "hint": "A. Jiran",
+          "explanation": "Jawaban yang tepat adalah Jiran. Jiran adalah sebutan Melayu untuk tetangga. Datuk adalah orang tua atau pemuka adat, sedangkan biduan adalah penyanyi."
+        },
+        {
+          "q": "Sikap yang baik saat bertemu tetangga di dekat rumah adalah ....",
+          "options": [
+            "Memalingkan muka",
+            "Berlari tanpa pamit",
+            "Menyapa dan memberi salam"
+          ],
+          "answer": 2,
+          "hint": "C. Menyapa dan memberi salam",
+          "explanation": "Jawaban yang tepat adalah Menyapa dan memberi salam. Kita harus ramah kepada tetangga, yaitu dengan menyapa dan memberi salam.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSI0NSIgcj0iMjUiIGZpbGw9IiNGRkQ1NEYiLz48cmVjdCB5PSIyMzAiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzAiIGZpbGw9IiM4QkQxN0MiLz48cmVjdCB4PSIyNDAiIHk9IjEyMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI3MCIgZmlsbD0iI0ZGQ0M4MCIvPjxwb2x5Z29uIHBvaW50cz0iMjMwLDEyMCAzMDAuMCw3NSAzNzAsMTIwIiBmaWxsPSIjQzYyODI4Ii8+PHJlY3QgeD0iMjg4LjAiIHk9IjE1MiIgd2lkdGg9IjI0IiBoZWlnaHQ9IjM4IiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iMjUwIiB5PSIxMzQiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMCIgZmlsbD0iI0IzRTVGQyIvPjxyZWN0IHg9IjMyOCIgeT0iMTM0IiB3aWR0aD0iMjIiIGhlaWdodD0iMjAiIGZpbGw9IiNCM0U1RkMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTAsMTUwKSBzY2FsZSgxLjApIj48cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0OCIgcng9IjEwIiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iLTEyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjE0IiB5PSItNiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjM0IiByeD0iNSIgZmlsbD0iI0Y2QzlBMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTMwIDE0IDApIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE2IC0xNiBBMTYgMTYgMCAwIDEgMTYgLTE2IEwxNiAtMjIgQTE2IDE2IDAgMCAwIC0xNiAtMjJaIiBmaWxsPSIjM0UyNzIzIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzAsMTcwKSBzY2FsZSgwLjcpIj48cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0OCIgcng9IjEwIiBmaWxsPSIjRkREODM1Ii8+PHJlY3QgeD0iLTEyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTQiIHI9IjE2IiBmaWxsPSIjRjZDOUEwIi8+PHBhdGggZD0iTS0xNiAtMTYgQTE2IDE2IDAgMCAxIDE2IC0xNiBMMTYgLTIyIEExNiAxNiAwIDAgMCAtMTYgLTIyWiIgZmlsbD0iIzNFMjcyMyIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTUgLTUgUTAgMCA1IC01IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwNSwxNjApIHNjYWxlKDEuMCkiPjxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiM4RTI0QUEiLz48cmVjdCB4PSItMTIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE5IC0xMiBBMTkgMTkgMCAwIDEgMTkgLTEyIEwxOSA4IEwtMTkgOCBaIiBmaWxsPSIjRjQ4RkIxIiBvcGFjaXR5PSIwLjkiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTEwIiByPSIxMSIgZmlsbD0iI0Y2QzlBMCIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTUgLTUgUTAgMCA1IC01IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxsaW5lIHgxPSIyMTUiIHkxPSIyMTUiIHgyPSIyNTUiIHkyPSIxNjUiIHN0cm9rZT0iIzZENEM0MSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHJlY3QgeD0iMjUiIHk9IjE1MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjM1IiBmaWxsPSIjNkQ0QzQxIi8+PGNpcmNsZSBjeD0iMzAiIGN5PSIxNDUiIHI9IjI2IiBmaWxsPSIjNDNBMDQ3Ii8+PHJlY3QgeD0iOTUiIHk9IjYyIiB3aWR0aD0iNzAiIGhlaWdodD0iMjYiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5Ii8+PHRleHQgeD0iMTMwIiB5PSI4MSIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzMzMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID5IYWxvITwvdGV4dD48cGF0aCBkPSJNMTIwIDg4IGwtNSAxMCBsMTUgLTEweiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==",
+          "imageAlt": "Anak-anak menyapa tetangga yang sedang menyapu di halaman rumah"
+        },
+        {
+          "q": "Kata kaum berasal dari bahasa Arab yang berarti ....",
+          "options": [
+            "Rumah adat",
+            "Kelompok atau golongan masyarakat",
+            "Perahu layar"
+          ],
+          "answer": 1,
+          "hint": "B. Kelompok atau golongan masyarakat",
+          "explanation": "Jawaban yang tepat adalah Kelompok atau golongan masyarakat. Kaum berarti kelompok atau golongan masyarakat."
+        },
+        {
+          "q": "Kata kerabat berasal dari bahasa Arab (qorobah) yang artinya ....",
+          "options": [
+            "Orang yang dekat hubungannya dengan kita",
+            "Orang yang jauh sekali",
+            "Orang yang berjualan di pasar"
+          ],
+          "answer": 0,
+          "hint": "A. Orang yang dekat hubungannya dengan kita",
+          "explanation": "Jawaban yang tepat adalah Orang yang dekat hubungannya dengan kita. Kerabat berarti orang yang dekat hubungannya dengan kita, misalnya keluarga."
+        },
+        {
+          "q": "Orang yang memiliki hubungan darah atau ikatan keluarga dekat dengan kita disebut ....",
+          "options": [
+            "Tetangga kelas",
+            "Tukang musik",
+            "Kaum kerabat"
+          ],
+          "answer": 2,
+          "hint": "C. Kaum kerabat",
+          "explanation": "Jawaban yang tepat adalah Kaum kerabat. Orang yang memiliki hubungan darah atau ikatan keluarga dekat disebut kaum kerabat.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48cmVjdCB5PSIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI0ZGRjNFMCIvPjxyZWN0IHk9IjIyMCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI0JDQUFBNCIvPjxyZWN0IHg9IjMwIiB5PSI0MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjQjNFNUZDIiBzdHJva2U9IiM4RDZFNjMiIHN0cm9rZS13aWR0aD0iNSIvPjxyZWN0IHg9IjI5MCIgeT0iNDUiIHdpZHRoPSI3MCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0ZGQ0M4MCIgc3Ryb2tlPSIjOEQ2RTYzIiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSI2MCIgeT0iMTY1IiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjQ1IiByeD0iMTAiIGZpbGw9IiNBMTg4N0YiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTAsMTE1KSBzY2FsZSgxKSI+PHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzE1NjVDMCIvPjxyZWN0IHg9Ii0xMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTE0IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPjxwYXRoIGQ9Ik0tMTYgLTE2IEExNiAxNiAwIDAgMSAxNiAtMTYgTDE2IC0yMiBBMTYgMTYgMCAwIDAgLTE2IC0yMloiIGZpbGw9IiMzRTI3MjMiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS01IC01IFEwIDAgNSAtNSIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjUsMTE1KSBzY2FsZSgxKSI+PHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iI0Q4MUI2MCIvPjxyZWN0IHg9Ii0xMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTE0IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPjxwYXRoIGQ9Ik0tMTkgLTEyIEExOSAxOSAwIDAgMSAxOSAtMTIgTDE5IDggTC0xOSA4IFoiIGZpbGw9IiNGOEJCRDAiIG9wYWNpdHk9IjAuOSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTAiIHI9IjExIiBmaWxsPSIjRjZDOUEwIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjM1LDEyNSkgc2NhbGUoMC45NSkiPjxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiM2RDRDNDEiLz48cmVjdCB4PSItMTIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE2IC0xNiBBMTYgMTYgMCAwIDEgMTYgLTE2IEwxNiAtMjIgQTE2IDE2IDAgMCAwIC0xNiAtMjJaIiBmaWxsPSIjQkRCREJEIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjkwLDEyNSkgc2NhbGUoMC45NSkiPjxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiM3QjFGQTIiLz48cmVjdCB4PSItMTIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE5IC0xMiBBMTkgMTkgMCAwIDEgMTkgLTEyIEwxOSA4IEwtMTkgOCBaIiBmaWxsPSIjQ0U5M0Q4IiBvcGFjaXR5PSIwLjkiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTEwIiByPSIxMSIgZmlsbD0iI0Y2QzlBMCIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTUgLTUgUTAgMCA1IC01IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCwyMzUpIHNjYWxlKDAuNykiPjxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiNGREQ4MzUiLz48cmVjdCB4PSItMTIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE2IC0xNiBBMTYgMTYgMCAwIDEgMTYgLTE2IEwxNiAtMjIgQTE2IDE2IDAgMCAwIC0xNiAtMjJaIiBmaWxsPSIjM0UyNzIzIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PHRleHQgeD0iMTEwIiB5PSIyNjUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+QXlhaDwvdGV4dD48dGV4dCB4PSIxNjUiIHk9IjI2NSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID5JYnU8L3RleHQ+PHRleHQgeD0iMjM1IiB5PSIyNjUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+QXR1azwvdGV4dD48dGV4dCB4PSIyOTAiIHk9IjI2NSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID5XYW48L3RleHQ+PC9zdmc+",
+          "imageAlt": "Keluarga besar berkumpul di ruang tamu: ayah, ibu, atuk, dan wan"
+        },
+        {
+          "q": "Dalam urutan keluarga ke bawah, keturunan langsung dari bapa atau ibu adalah ....",
+          "options": [
+            "Anak",
+            "Cucu",
+            "Cicit"
+          ],
+          "answer": 0,
+          "hint": "A. Anak",
+          "explanation": "Jawaban yang tepat adalah Anak. Keturunan langsung dari bapa atau ibu adalah anak. Cucu adalah anak dari anak."
+        },
+        {
+          "q": "Anak dari anak kita disebut ....",
+          "options": [
+            "Buyut",
+            "Cucu",
+            "Moyang"
+          ],
+          "answer": 1,
+          "hint": "B. Cucu",
+          "explanation": "Jawaban yang tepat adalah Cucu. Anak dari anak kita disebut cucu. Buyut dan moyang berada di urutan ke atas."
+        },
+        {
+          "q": "Anak dari saudara kandung ayah atau ibu disebut ....",
+          "options": [
+            "Datuk",
+            "Moyang",
+            "Sepupu"
+          ],
+          "answer": 2,
+          "hint": "C. Sepupu",
+          "explanation": "Jawaban yang tepat adalah Sepupu. Anak dari saudara kandung ayah atau ibu disebut sepupu."
+        },
+        {
+          "q": "Leluhur paling jauh yang menjadi asal-usul seluruh umat manusia adalah ....",
+          "options": [
+            "Datuk Bendahara",
+            "Nabi Adam a.s.",
+            "Panglima Perang"
+          ],
+          "answer": 1,
+          "hint": "B. Nabi Adam a.s.",
+          "explanation": "Jawaban yang tepat adalah Nabi Adam a.s.. Seluruh manusia adalah anak cucu Nabi Adam a.s."
+        },
+        {
+          "q": "Dalam urutan keluarga ke atas, setelah bapak dan ibu adalah ....",
+          "options": [
+            "Atuk dan wan",
+            "Cucu",
+            "Cicit"
+          ],
+          "answer": 0,
+          "hint": "A. Atuk dan wan",
+          "explanation": "Jawaban yang tepat adalah Atuk dan wan. Urutan ke atas dimulai dari bapak dan ibu, lalu atuk dan wan. Cucu dan cicit berada di urutan ke bawah.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48ZyBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMyI+PGxpbmUgeDE9IjIwMCIgeTE9IjYyIiB4Mj0iMjAwIiB5Mj0iOTUiLz48bGluZSB4MT0iMjAwIiB5MT0iMTIyIiB4Mj0iMjAwIiB5Mj0iMTU1Ii8+PGxpbmUgeDE9IjIwMCIgeTE9IjE4MiIgeDI9IjIwMCIgeTI9IjIxNSIvPjxsaW5lIHgxPSIyMDAiIHkxPSIyNDIiIHgyPSIyMDAiIHkyPSIyNjIiLz48L2c+PHJlY3QgeD0iMTU1IiB5PSIyNCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjMyIiByeD0iMTAiIGZpbGw9IiNGRkUwODIiIHN0cm9rZT0iIzU1NSIvPjx0ZXh0IHg9IjIwMCIgeT0iNDYiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+QXR1ayAmYW1wOyBXYW48L3RleHQ+PHJlY3QgeD0iMTU1IiB5PSI5NCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjMyIiByeD0iMTAiIGZpbGw9IiNDNUUxQTUiIHN0cm9rZT0iIzU1NSIvPjx0ZXh0IHg9IjIwMCIgeT0iMTE2IiBmb250LXNpemU9IjE2IiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPkF5YWggJmFtcDsgSWJ1PC90ZXh0PjxyZWN0IHg9IjE1NSIgeT0iMTU0IiB3aWR0aD0iOTAiIGhlaWdodD0iMzIiIHJ4PSIxMCIgZmlsbD0iIzkwQ0FGOSIgc3Ryb2tlPSIjNTU1Ii8+PHRleHQgeD0iMjAwIiB5PSIxNzYiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+QW5hazwvdGV4dD48cmVjdCB4PSIxNTUiIHk9IjIxNCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjMyIiByeD0iMTAiIGZpbGw9IiNGNDhGQjEiIHN0cm9rZT0iIzU1NSIvPjx0ZXh0IHg9IjIwMCIgeT0iMjM2IiBmb250LXNpemU9IjE2IiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPkN1Y3U8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIyODUiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+U2lsc2lsYWgga2VsdWFyZ2E8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Bagan silsilah keluarga dari atuk dan wan sampai cucu"
+        },
+        {
+          "q": "Orang yang menyanyikan lagu Melayu disebut ....",
+          "options": [
+            "Tukang",
+            "Biduan",
+            "Jiran"
+          ],
+          "answer": 1,
+          "hint": "B. Biduan",
+          "explanation": "Jawaban yang tepat adalah Biduan. Penyanyi lagu Melayu disebut biduan."
+        },
+        {
+          "q": "Pemain alat musik dalam pertunjukan Melayu disebut ....",
+          "options": [
+            "Biduan",
+            "Kerabat",
+            "Tukang"
+          ],
+          "answer": 2,
+          "hint": "C. Tukang",
+          "explanation": "Jawaban yang tepat adalah Tukang. Pemain alat musik disebut tukang musik. Biduan adalah penyanyi."
+        },
+        {
+          "q": "Contoh lagu Melayu yang memakai iringan musik adalah ....",
+          "options": [
+            "Syair",
+            "Zapin",
+            "Nandong"
+          ],
+          "answer": 1,
+          "hint": "B. Zapin",
+          "explanation": "Jawaban yang tepat adalah Zapin. Zapin adalah lagu Melayu yang diiringi musik. Syair dibawakan tanpa musik."
+        },
+        {
+          "q": "Lagu daerah yang menjadi lambang Provinsi Riau adalah ....",
+          "options": [
+            "Soleram",
+            "Injit-Injit Semut",
+            "Lancang Kuning"
+          ],
+          "answer": 2,
+          "hint": "C. Lancang Kuning",
+          "explanation": "Jawaban yang tepat adalah Lancang Kuning. Lancang Kuning adalah lagu daerah yang menjadi lambang Provinsi Riau."
+        },
+        {
+          "q": "Kapal layar orang Melayu yang berwarna kuning dan menjadi lambang Provinsi Riau adalah ....",
+          "options": [
+            "Sampan dayung",
+            "Lancang Kuning",
+            "Rakit bambu"
+          ],
+          "answer": 1,
+          "hint": "B. Lancang Kuning",
+          "explanation": "Jawaban yang tepat adalah Lancang Kuning. Lancang Kuning adalah kapal layar orang Melayu berwarna kuning, lambang Provinsi Riau.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFMUY1RkUiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSI0NSIgcj0iMjUiIGZpbGw9IiNGRkQ1NEYiLz48cmVjdCB5PSIyMTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iOTAiIGZpbGw9IiM0RkMzRjciLz48cGF0aCBkPSJNMCAyMzUgcTEyIC0xMCAyNSAwIHQyNSAwIiBzdHJva2U9IiNmZmYiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik01MCAyMzUgcTEyIC0xMCAyNSAwIHQyNSAwIiBzdHJva2U9IiNmZmYiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xMDAgMjM1IHExMiAtMTAgMjUgMCB0MjUgMCIgc3Ryb2tlPSIjZmZmIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTUwIDIzNSBxMTIgLTEwIDI1IDAgdDI1IDAiIHN0cm9rZT0iI2ZmZiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTIwMCAyMzUgcTEyIC0xMCAyNSAwIHQyNSAwIiBzdHJva2U9IiNmZmYiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0yNTAgMjM1IHExMiAtMTAgMjUgMCB0MjUgMCIgc3Ryb2tlPSIjZmZmIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMzAwIDIzNSBxMTIgLTEwIDI1IDAgdDI1IDAiIHN0cm9rZT0iI2ZmZiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTM1MCAyMzUgcTEyIC0xMCAyNSAwIHQyNSAwIiBzdHJva2U9IiNmZmYiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5MCwxNzApIHNjYWxlKDEuMCkiPjxwYXRoIGQ9Ik0tMTIwIDAgUS0xMDAgNTAgLTYwIDUwIEw4MCA1MCBRMTIwIDUwIDE0MCAtMTAgWiIgZmlsbD0iI0Y5QTgyNSIgc3Ryb2tlPSIjRTY1MTAwIiBzdHJva2Utd2lkdGg9IjMiLz4KPHJlY3QgeD0iLTUiIHk9Ii0xMTAiIHdpZHRoPSI2IiBoZWlnaHQ9IjExMiIgZmlsbD0iIzZENEM0MSIvPjxwb2x5Z29uIHBvaW50cz0iMywtMTA4IDkwLC00MCAzLC0yMCIgZmlsbD0iI0ZGRUIzQiIgc3Ryb2tlPSIjRjU3RjE3IiBzdHJva2Utd2lkdGg9IjIiLz4KPHBvbHlnb24gcG9pbnRzPSItNywtMTAwIC04MCwtNDAgLTcsLTIwIiBmaWxsPSIjRkZGMTc2IiBzdHJva2U9IiNGNTdGMTciIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMTQwLC0xMCAxNjUsLTQ1IDE1MCwtNSIgZmlsbD0iI0Y5QTgyNSIvPgo8cmVjdCB4PSItMzAiIHk9Ii0xNSIgd2lkdGg9IjcwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjRkZDMTA3IiBzdHJva2U9IiNFNjUxMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
+          "imageAlt": "Kapal layar Lancang Kuning berwarna kuning keemasan di atas air"
+        },
+        {
+          "q": "Penulisan kata batu dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "باتو",
+            "ساكو",
+            "تاهو"
+          ],
+          "answer": 0,
+          "hint": "A. باتو",
+          "explanation": "Jawaban yang tepat adalah باتو. Kata batu ditulis باتو. ساكو dibaca sagu dan تاهو dibaca tahu."
+        },
+        {
+          "q": "Penulisan kata sagu dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "فالو",
+            "سافو",
+            "ساكو"
+          ],
+          "answer": 2,
+          "hint": "C. ساكو",
+          "explanation": "Jawaban yang tepat adalah ساكو. Kata sagu ditulis ساكو."
+        },
+        {
+          "q": "Penulisan kata tahu dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "كامو",
+            "تاهو",
+            "مالو"
+          ],
+          "answer": 1,
+          "hint": "B. تاهو",
+          "explanation": "Jawaban yang tepat adalah تاهو. Kata tahu ditulis تاهو."
+        },
+        {
+          "q": "Huruf Arab Melayu ب berbunyi ....",
+          "options": [
+            "Ta",
+            "Sa",
+            "Ba"
+          ],
+          "answer": 2,
+          "hint": "C. Ba",
+          "explanation": "Jawaban yang tepat adalah Ba. Huruf ب dibaca Ba.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48cmVjdCB4PSIzMiIgeT0iMjIiIHdpZHRoPSIzMzYiIGhlaWdodD0iMTg2IiByeD0iOCIgZmlsbD0iIzhENkU2MyIvPjxyZWN0IHg9IjQwIiB5PSIzMCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIxNzAiIGZpbGw9IiMyRTdEMzIiLz48dGV4dCB4PSIyMDAiIHk9IjExMCIgZm9udC1zaXplPSI4MCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID7YqNin2KrZiDwvdGV4dD48cmVjdCB4PSI2MCIgeT0iMTUwIiB3aWR0aD0iMjgwIiBoZWlnaHQ9IjYiIGZpbGw9IiNBNUQ2QTciIG9wYWNpdHk9IjAuNSIvPjxyZWN0IHg9IjMwIiB5PSIyMTUiIHdpZHRoPSIzNDAiIGhlaWdodD0iMTAiIGZpbGw9IiM4RDZFNjMiLz48cmVjdCB4PSIxNzAiIHk9IjIwNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjZmZmIi8+PHRleHQgeD0iMjAwIiB5PSIyNjUiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiM1NTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiPlR1bGlzYW4gQXJhYiBNZWxheXU8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Papan tulis bertuliskan kata batu dalam huruf Arab Melayu"
+        },
+        {
+          "q": "Penulisan kata api dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "أفي",
+            "أبي",
+            "أدي"
+          ],
+          "answer": 0,
+          "hint": "A. أفي",
+          "explanation": "Jawaban yang tepat adalah أفي. Kata api ditulis أفي. أبي dibaca abi dan أدي dibaca adi."
+        },
+        {
+          "q": "Penulisan kata padi dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "تافي",
+            "فادي",
+            "جاري"
+          ],
+          "answer": 1,
+          "hint": "B. فادي",
+          "explanation": "Jawaban yang tepat adalah فادي. Kata padi ditulis فادي."
+        },
+        {
+          "q": "Penulisan kata nasi dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "تالي",
+            "داسي",
+            "ناسي"
+          ],
+          "answer": 2,
+          "hint": "C. ناسي",
+          "explanation": "Jawaban yang tepat adalah ناسي. Kata nasi ditulis ناسي."
+        },
+        {
+          "q": "Kata هاتي jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Kami",
+            "Hati",
+            "Rawa"
+          ],
+          "answer": 1,
+          "hint": "B. Hati",
+          "explanation": "Jawaban yang tepat adalah Hati. Kata هاتي dibaca hati.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGRkY4RTEiLz48cmVjdCB5PSIyMDAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTAwIiBmaWxsPSIjRDdCOThFIi8+PGVsbGlwc2UgY3g9IjE0MCIgY3k9IjE5MCIgcng9IjkwIiByeT0iMjYiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI0JEQkRCRCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTcwIDE4NSBRMTQwIDkwIDIxMCAxODVaIiBmaWxsPSIjRkZGREU3IiBzdHJva2U9IiNFMEUwRTAiLz48cGF0aCBkPSJNMjYwIDE2MCBoMTAwIHYyMCBhNTAgNDAgMCAwIDEgLTEwMCAweiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjQkRCREJEIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTAiIGN5PSIxNTgiIHI9IjEwIiBmaWxsPSIjNDNBMDQ3Ii8+PGNpcmNsZSBjeD0iMzE1IiBjeT0iMTUyIiByPSIxMCIgZmlsbD0iIzY2QkI2QSIvPjxjaXJjbGUgY3g9IjMzOCIgY3k9IjE1OCIgcj0iMTAiIGZpbGw9IiM0M0EwNDciLz48dGV4dCB4PSIxNDAiIHk9IjcwIiBmb250LXNpemU9IjY0IiBmaWxsPSIjMzMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtmG2KfYs9mKPC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Sepiring nasi putih dan semangkuk sayur dengan tulisan ناسي"
+        },
+        {
+          "q": "Penulisan kata kami dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "راوا",
+            "باوا",
+            "كامي"
+          ],
+          "answer": 2,
+          "hint": "C. كامي",
+          "explanation": "Jawaban yang tepat adalah كامي. Kata kami ditulis كامي."
+        },
+        {
+          "q": "Penulisan kata saya dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "سايا",
+            "رايا",
+            "مايا"
+          ],
+          "answer": 0,
+          "hint": "A. سايا",
+          "explanation": "Jawaban yang tepat adalah سايا. Kata saya ditulis سايا."
+        },
+        {
+          "q": "Kata راجا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Baja",
+            "Raja",
+            "Kata"
+          ],
+          "answer": 1,
+          "hint": "B. Raja",
+          "explanation": "Jawaban yang tepat adalah Raja. Kata راجا dibaca raja."
+        },
+        {
+          "q": "Penulisan kata baca dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "ماسا",
+            "راتا",
+            "باجا"
+          ],
+          "answer": 2,
+          "hint": "C. باجا",
+          "explanation": "Jawaban yang tepat adalah باجا. Kata baca ditulis باجا."
+        },
+        {
+          "q": "Kata جال jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Jala",
+            "Kala",
+            "Sana"
+          ],
+          "answer": 0,
+          "hint": "A. Jala",
+          "explanation": "Jawaban yang tepat adalah Jala. Kata جال dibaca jala.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48cmVjdCB5PSIyNDAiIHdpZHRoPSI0MDAiIGhlaWdodD0iNjAiIGZpbGw9IiM4QkQxN0MiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTAsMTEwKSBzY2FsZSgxLjEpIj48cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0OCIgcng9IjEwIiBmaWxsPSIjNDNBMDQ3Ii8+PHJlY3QgeD0iLTEyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTQiIHI9IjE2IiBmaWxsPSIjRjZDOUEwIi8+PHBhdGggZD0iTS0xNiAtMTYgQTE2IDE2IDAgMCAxIDE2IC0xNiBMMTYgLTIyIEExNiAxNiAwIDAgMCAtMTYgLTIyWiIgZmlsbD0iIzNFMjcyMyIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTUgLTUgUTAgMCA1IC01IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxyZWN0IHg9IjEyNSIgeT0iMTIwIiB3aWR0aD0iNTIiIGhlaWdodD0iMzYiIHJ4PSIzIiBmaWxsPSIjRkZGIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSIxNTEiIHkxPSIxMjAiIHgyPSIxNTEiIHkyPSIxNTYiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMjMwIiB5PSI2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMwMCIgeT0iMTE1IiBmb250LXNpemU9IjQ4IiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtio2KfYrNinPC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjc1IiBmb250LXNpemU9IjE2IiBmaWxsPSIjNTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIj5BbmFrIG1lbWJhY2EgYnVrdTwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Anak membaca buku dengan tulisan باجا di sampingnya"
+        },
+        {
+          "q": "Kata هام jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Nama",
+            "Sama",
+            "Hama"
+          ],
+          "answer": 2,
+          "hint": "C. Hama",
+          "explanation": "Jawaban yang tepat adalah Hama. Kata هام dibaca hama."
+        },
+        {
+          "q": "Huruf Arab Melayu چ digunakan untuk mewakili bunyi huruf Latin ....",
+          "options": [
+            "C",
+            "G",
+            "P"
+          ],
+          "answer": 0,
+          "hint": "A. C",
+          "explanation": "Jawaban yang tepat adalah C. Huruf چ mewakili bunyi C."
+        },
+        {
+          "q": "Huruf Arab Melayu ڠ digunakan untuk mewakili bunyi huruf Latin ....",
+          "options": [
+            "Ny",
+            "Ng",
+            "V"
+          ],
+          "answer": 1,
+          "hint": "B. Ng",
+          "explanation": "Jawaban yang tepat adalah Ng. Huruf ڠ mewakili bunyi Ng."
+        },
+        {
+          "q": "Huruf Arab Melayu ڤ digunakan untuk mewakili bunyi huruf Latin ....",
+          "options": [
+            "F",
+            "Q",
+            "P"
+          ],
+          "answer": 2,
+          "hint": "C. P",
+          "explanation": "Jawaban yang tepat adalah P. Huruf ڤ mewakili bunyi P."
+        },
+        {
+          "q": "Huruf Arab Melayu ڬ digunakan untuk mewakili bunyi huruf Latin ....",
+          "options": [
+            "G",
+            "K",
+            "J"
+          ],
+          "answer": 0,
+          "hint": "A. G",
+          "explanation": "Jawaban yang tepat adalah G. Huruf ڬ mewakili bunyi G.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFMEYyRjEiLz48dGV4dCB4PSIyMDAiIHk9IjQ1IiBmb250LXNpemU9IjIyIiBmaWxsPSIjMDA0RDQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCI+SHVydWYgSmF3aSBLaHVzdXM8L3RleHQ+PHJlY3QgeD0iNDAiIHk9IjcwIiB3aWR0aD0iNjAiIGhlaWdodD0iOTAiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMDA4OTdCIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSI3MCIgeT0iMTM1IiBmb250LXNpemU9IjUyIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtqGPC90ZXh0PjxyZWN0IHg9IjEwNSIgeT0iNzAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI5MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwMDg5N0IiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjEzNSIgeT0iMTM1IiBmb250LXNpemU9IjUyIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtqgPC90ZXh0PjxyZWN0IHg9IjE3MCIgeT0iNzAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI5MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwMDg5N0IiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjIwMCIgeT0iMTM1IiBmb250LXNpemU9IjUyIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtqkPC90ZXh0PjxyZWN0IHg9IjIzNSIgeT0iNzAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI5MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwMDg5N0IiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjI2NSIgeT0iMTM1IiBmb250LXNpemU9IjUyIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtqsPC90ZXh0PjxyZWN0IHg9IjMwMCIgeT0iNzAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI5MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwMDg5N0IiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjMzMCIgeT0iMTM1IiBmb250LXNpemU9IjUyIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtq9PC90ZXh0Pjx0ZXh0IHg9IjIwMCIgeT0iMjEwIiBmb250LXNpemU9IjMwIiBmaWxsPSIjMDA3OTZCIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtqGINqgINqkINqsINq9PC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Bagan huruf Jawi khusus: چ, ڠ, ڤ, ڬ, ڽ"
+        },
+        {
+          "q": "Huruf Arab Melayu ڽ digunakan untuk mewakili bunyi huruf Latin ....",
+          "options": [
+            "Ng",
+            "N",
+            "Ny"
+          ],
+          "answer": 2,
+          "hint": "C. Ny",
+          "explanation": "Jawaban yang tepat adalah Ny. Huruf ڽ mewakili bunyi Ny."
+        },
+        {
+          "q": "Lagu Melayu yang dibawakan tanpa musik antara lain adalah ....",
+          "options": [
+            "Syair",
+            "Zapin",
+            "Joget"
+          ],
+          "answer": 0,
+          "hint": "A. Syair",
+          "explanation": "Jawaban yang tepat adalah Syair. Syair dibawakan tanpa iringan musik. Zapin dan joget memakai musik."
+        },
+        {
+          "q": "Orang yang tinggal di sekitar rumah kita adalah saudara terdekat di lingkungan ....",
+          "options": [
+            "Rumah",
+            "Sekolah",
+            "Pasar"
+          ],
+          "answer": 0,
+          "hint": "A. Rumah",
+          "explanation": "Jawaban yang tepat adalah Rumah. Tetangga adalah orang yang tinggal di sekitar rumah kita, jadi mereka saudara terdekat di lingkungan rumah."
+        },
+        {
+          "q": "Bersikap ramah dan peduli kepada tetangga dapat dilakukan dengan cara ....",
+          "options": [
+            "Menanyakan kabar saat bertemu",
+            "Mengunci pagar sepanjang hari",
+            "Berbicara dengan nada marah"
+          ],
+          "answer": 0,
+          "hint": "A. Menanyakan kabar saat bertemu",
+          "explanation": "Jawaban yang tepat adalah Menanyakan kabar saat bertemu. Menanyakan kabar menunjukkan sikap ramah dan peduli kepada tetangga."
+        },
+        {
+          "q": "Istilah kaum sering kita dengar dalam cerita sejarah agama, seperti ....",
+          "options": [
+            "Kaum Nabi Nuh",
+            "Kaum tukang kayu",
+            "Kaum pelaut layar"
+          ],
+          "answer": 0,
+          "hint": "A. Kaum Nabi Nuh",
+          "explanation": "Jawaban yang tepat adalah Kaum Nabi Nuh. Kaum Nabi Nuh adalah contoh penggunaan istilah kaum dalam cerita sejarah agama."
+        },
+        {
+          "q": "Sesama kaum kerabat wajib hidup dengan ....",
+          "options": [
+            "Saling bermusuhan",
+            "Rukun dan saling menghormati",
+            "Saling cuek"
+          ],
+          "answer": 1,
+          "hint": "B. Rukun dan saling menghormati",
+          "explanation": "Jawaban yang tepat adalah Rukun dan saling menghormati. Sesama kerabat harus hidup rukun dan saling menghormati.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSI0NSIgcj0iMjUiIGZpbGw9IiNGRkQ1NEYiLz48cmVjdCB5PSIyMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iODAiIGZpbGw9IiM4QkQxN0MiLz48cmVjdCB4PSIzNSIgeT0iMTUwIiB3aWR0aD0iMTAiIGhlaWdodD0iMzUiIGZpbGw9IiM2RDRDNDEiLz48Y2lyY2xlIGN4PSI0MCIgY3k9IjE0NSIgcj0iMjYiIGZpbGw9IiM0M0EwNDciLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzAsMTQwKSBzY2FsZSgxLjApIj48cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0OCIgcng9IjEwIiBmaWxsPSIjRTUzOTM1Ii8+PHJlY3QgeD0iLTEyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjE0IiB5PSItNiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjM0IiByeD0iNSIgZmlsbD0iI0Y2QzlBMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTMwIDE0IDApIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE2IC0xNiBBMTYgMTYgMCAwIDEgMTYgLTE2IEwxNiAtMjIgQTE2IDE2IDAgMCAwIC0xNiAtMjJaIiBmaWxsPSIjM0UyNzIzIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDE1MCkgc2NhbGUoMS4wKSI+PHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iI0ZERDgzNSIvPjxyZWN0IHg9Ii0xMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIxNCIgeT0iLTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzNCIgcng9IjUiIGZpbGw9IiNGNkM5QTAiIHRyYW5zZm9ybT0icm90YXRlKC0zMCAxNCAwKSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTQiIHI9IjE2IiBmaWxsPSIjRjZDOUEwIi8+PHBhdGggZD0iTS0xOSAtMTIgQTE5IDE5IDAgMCAxIDE5IC0xMiBMMTkgOCBMLTE5IDggWiIgZmlsbD0iI0ZGQjc0RCIgb3BhY2l0eT0iMC45Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMCIgcj0iMTEiIGZpbGw9IiNGNkM5QTAiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS01IC01IFEwIDAgNSAtNSIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNzAsMTQwKSBzY2FsZSgxLjApIj48cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0OCIgcng9IjEwIiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iLTEyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjE0IiB5PSItNiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjM0IiByeD0iNSIgZmlsbD0iI0Y2QzlBMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTMwIDE0IDApIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE2IC0xNiBBMTYgMTYgMCAwIDEgMTYgLTE2IEwxNiAtMjIgQTE2IDE2IDAgMCAwIC0xNiAtMjJaIiBmaWxsPSIjM0UyNzIzIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGNpcmNsZSBjeD0iMjAwIiBjeT0iMjE1IiByPSIxNCIgZmlsbD0iI0ZGNzA0MyIvPjxwYXRoIGQ9Ik0xMjAgMTIwIFEyMDAgOTAgMjgwIDEyMCIgc3Ryb2tlPSIjRjA2MjkyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNiIvPjwvc3ZnPg==",
+          "imageAlt": "Anak-anak bermain bersama dengan rukun di halaman"
+        },
+        {
+          "q": "Dalam urutan keluarga ke bawah, anak kepada cucu disebut ....",
+          "options": [
+            "Cicit",
+            "Bapa",
+            "Ibu"
+          ],
+          "answer": 0,
+          "hint": "A. Cicit",
+          "explanation": "Jawaban yang tepat adalah Cicit. Anak dari cucu disebut cicit."
+        },
+        {
+          "q": "Dalam urutan keluarga ke atas, setelah bapak dan ibu adalah atuk dan ....",
+          "options": [
+            "Wan",
+            "Adik",
+            "Abang"
+          ],
+          "answer": 0,
+          "hint": "A. Wan",
+          "explanation": "Jawaban yang tepat adalah Wan. Setelah bapak dan ibu adalah atuk dan wan."
+        },
+        {
+          "q": "Penyanyi lagu Melayu disebut ....",
+          "options": [
+            "Tukang",
+            "Jiran",
+            "Biduan"
+          ],
+          "answer": 2,
+          "hint": "C. Biduan",
+          "explanation": "Jawaban yang tepat adalah Biduan. Penyanyi lagu Melayu disebut biduan."
+        },
+        {
+          "q": "Pemain alat musik pengiring lagu Melayu disebut ....",
+          "options": [
+            "Biduan",
+            "Tukang",
+            "Sepupu"
+          ],
+          "answer": 1,
+          "hint": "B. Tukang",
+          "explanation": "Jawaban yang tepat adalah Tukang. Pemain alat musik pengiring disebut tukang musik. Biduan adalah penyanyi."
+        },
+        {
+          "q": "Lagu Lancang Kuning melambangkan Provinsi ....",
+          "options": [
+            "Riau",
+            "Jawa Tengah",
+            "Bali"
+          ],
+          "answer": 0,
+          "hint": "A. Riau",
+          "explanation": "Jawaban yang tepat adalah Riau. Lancang Kuning adalah lambang Provinsi Riau.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFM0YyRkQiLz48cmVjdCB4PSI2MCIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjI1MCIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjY2IiB5PSI0MCIgd2lkdGg9IjI3MCIgaGVpZ2h0PSIxNzAiIGZpbGw9IiNGQkMwMkQiIHN0cm9rZT0iI0U2NTEwMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwwKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjA1LDE1MCkgc2NhbGUoMC40MikiPjxwYXRoIGQ9Ik0tMTIwIDAgUS0xMDAgNTAgLTYwIDUwIEw4MCA1MCBRMTIwIDUwIDE0MCAtMTAgWiIgZmlsbD0iI0Y5QTgyNSIgc3Ryb2tlPSIjRTY1MTAwIiBzdHJva2Utd2lkdGg9IjMiLz4KPHJlY3QgeD0iLTUiIHk9Ii0xMTAiIHdpZHRoPSI2IiBoZWlnaHQ9IjExMiIgZmlsbD0iIzZENEM0MSIvPjxwb2x5Z29uIHBvaW50cz0iMywtMTA4IDkwLC00MCAzLC0yMCIgZmlsbD0iI0ZGRUIzQiIgc3Ryb2tlPSIjRjU3RjE3IiBzdHJva2Utd2lkdGg9IjIiLz4KPHBvbHlnb24gcG9pbnRzPSItNywtMTAwIC04MCwtNDAgLTcsLTIwIiBmaWxsPSIjRkZGMTc2IiBzdHJva2U9IiNGNTdGMTciIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iMTQwLC0xMCAxNjUsLTQ1IDE1MCwtNSIgZmlsbD0iI0Y5QTgyNSIvPgo8cmVjdCB4PSItMzAiIHk9Ii0xNSIgd2lkdGg9IjcwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjRkZDMTA3IiBzdHJva2U9IiNFNjUxMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L2c+PHJlY3QgeD0iODAiIHk9IjE3MCIgd2lkdGg9IjI0MCIgaGVpZ2h0PSI2IiBmaWxsPSIjMDM5QkU1IiBvcGFjaXR5PSIwLjgiLz48dGV4dCB4PSIyMDAiIHk9IjE5OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iI0I3MUMxQyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiPlJJQVU8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Bendera dengan lambang kapal Lancang Kuning Riau"
+        },
+        {
+          "q": "Kata مالو jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Malu",
+            "Tamu",
+            "Palu"
+          ],
+          "answer": 0,
+          "hint": "A. Malu",
+          "explanation": "Jawaban yang tepat adalah Malu. Kata مالو dibaca malu."
+        },
+        {
+          "q": "Kata تالي jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Nasi",
+            "Tali",
+            "Dasi"
+          ],
+          "answer": 1,
+          "hint": "B. Tali",
+          "explanation": "Jawaban yang tepat adalah Tali. Kata تالي dibaca tali."
+        },
+        {
+          "q": "Kata جاوا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Rawa",
+            "Bawa",
+            "Jawa"
+          ],
+          "answer": 2,
+          "hint": "C. Jawa",
+          "explanation": "Jawaban yang tepat adalah Jawa. Kata جاوا dibaca jawa."
+        },
+        {
+          "q": "Kata رايا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Saya",
+            "Raya",
+            "Baya"
+          ],
+          "answer": 1,
+          "hint": "B. Raya",
+          "explanation": "Jawaban yang tepat adalah Raya. Kata رايا dibaca raya."
+        },
+        {
+          "q": "Kata أسا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Apa",
+            "Ada",
+            "Asa"
+          ],
+          "answer": 2,
+          "hint": "C. Asa",
+          "explanation": "Jawaban yang tepat adalah Asa. Kata أسا dibaca asa."
+        },
+        {
+          "q": "Teman yang meja belajarnya bersebelahan dengan meja kita di kelas disebut ....",
+          "options": [
+            "Tetangga dusun",
+            "Tetangga meja kelas",
+            "Tetangga jauh"
+          ],
+          "answer": 1,
+          "hint": "B. Tetangga meja kelas",
+          "explanation": "Jawaban yang tepat adalah Tetangga meja kelas. Teman yang mejanya bersebelahan dengan meja kita disebut tetangga meja kelas."
+        },
+        {
+          "q": "Istilah yang tepat untuk ruang kelas yang letaknya bersebelahan dengan kelas kita adalah ....",
+          "options": [
+            "Tetangga kelas",
+            "Tetangga rumah",
+            "Tetangga jiran"
+          ],
+          "answer": 0,
+          "hint": "A. Tetangga kelas",
+          "explanation": "Jawaban yang tepat adalah Tetangga kelas. Kelas yang bersebelahan dengan kelas kita disebut tetangga kelas.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIzMCIgZmlsbD0iI0ZGRjhFMSIvPjxyZWN0IHk9IjIzMCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI3MCIgZmlsbD0iI0Q3Q0NDOCIvPjxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSI5MCIgZmlsbD0iIzJFN0QzMiIgc3Ryb2tlPSIjOEQ2RTYzIiBzdHJva2Utd2lkdGg9IjUiLz48cmVjdCB4PSIyMjAiIHk9IjIwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjkwIiBmaWxsPSIjMkU3RDMyIiBzdHJva2U9IiM4RDZFNjMiIHN0cm9rZS13aWR0aD0iNSIvPjxyZWN0IHg9IjE5OCIgeT0iMCIgd2lkdGg9IjYiIGhlaWdodD0iMjMwIiBmaWxsPSIjOEQ2RTYzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzUsMTQwKSBzY2FsZSgwLjgpIj48cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0OCIgcng9IjEwIiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iLTEyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTQiIHI9IjE2IiBmaWxsPSIjRjZDOUEwIi8+PHBhdGggZD0iTS0xNiAtMTYgQTE2IDE2IDAgMCAxIDE2IC0xNiBMMTYgLTIyIEExNiAxNiAwIDAgMCAtMTYgLTIyWiIgZmlsbD0iIzNFMjcyMyIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTUgLTUgUTAgMCA1IC01IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0NSwxNDApIHNjYWxlKDAuOCkiPjxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiNEODFCNjAiLz48cmVjdCB4PSItMTIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE5IC0xMiBBMTkgMTkgMCAwIDEgMTkgLTEyIEwxOSA4IEwtMTkgOCBaIiBmaWxsPSIjRjhCQkQwIiBvcGFjaXR5PSIwLjkiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTEwIiByPSIxMSIgZmlsbD0iI0Y2QzlBMCIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTUgLTUgUTAgMCA1IC01IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxyZWN0IHg9IjQwIiB5PSIxODUiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAiIGZpbGw9IiNBMTg4N0YiLz48cmVjdCB4PSI0OCIgeT0iMTk1IiB3aWR0aD0iNiIgaGVpZ2h0PSI0MCIgZmlsbD0iIzVENDAzNyIvPjxyZWN0IHg9IjEyNiIgeT0iMTk1IiB3aWR0aD0iNiIgaGVpZ2h0PSI0MCIgZmlsbD0iIzVENDAzNyIvPjxyZWN0IHg9IjExMCIgeT0iMTg1IiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjQkNBQUE0Ii8+PHJlY3QgeD0iMTE4IiB5PSIxOTUiIHdpZHRoPSI2IiBoZWlnaHQ9IjQwIiBmaWxsPSIjNUQ0MDM3Ii8+PHJlY3QgeD0iMTk2IiB5PSIxOTUiIHdpZHRoPSI2IiBoZWlnaHQ9IjQwIiBmaWxsPSIjNUQ0MDM3Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAwLDE0MCkgc2NhbGUoMC44KSI+PHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzQzQTA0NyIvPjxyZWN0IHg9Ii0xMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTE0IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPjxwYXRoIGQ9Ik0tMTYgLTE2IEExNiAxNiAwIDAgMSAxNiAtMTYgTDE2IC0yMiBBMTYgMTYgMCAwIDAgLTE2IC0yMloiIGZpbGw9IiMzRTI3MjMiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS01IC01IFEwIDAgNSAtNSIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48cmVjdCB4PSIyNTAiIHk9IjE4NSIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMCIgZmlsbD0iI0ExODg3RiIvPjxyZWN0IHg9IjI1OCIgeT0iMTk1IiB3aWR0aD0iNiIgaGVpZ2h0PSI0MCIgZmlsbD0iIzVENDAzNyIvPjxyZWN0IHg9IjMzNiIgeT0iMTk1IiB3aWR0aD0iNiIgaGVpZ2h0PSI0MCIgZmlsbD0iIzVENDAzNyIvPjx0ZXh0IHg9IjEwMCIgeT0iMjYyIiBmb250LXNpemU9IjE2IiBmaWxsPSIjNDQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIj5LZWxhcyBraXRhPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMjYyIiBmb250LXNpemU9IjE2IiBmaWxsPSIjNDQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIj5LZWxhcyBzZWJlbGFoPC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Dua meja siswa bersebelahan dan dua ruang kelas yang bersebelahan"
+        },
+        {
+          "q": "Kampung atau dusun yang letaknya berdekatan dengan kampung kita disebut tetangga ....",
+          "options": [
+            "Dusun atau kampung",
+            "Meja belajar",
+            "Ruang tamu"
+          ],
+          "answer": 0,
+          "hint": "A. Dusun atau kampung",
+          "explanation": "Jawaban yang tepat adalah Dusun atau kampung. Kampung yang berdekatan dengan kampung kita disebut tetangga dusun atau kampung."
+        },
+        {
+          "q": "Ketika ada tetangga yang sakit atau terkena musibah, sikap yang baik adalah ....",
+          "options": [
+            "Menertawakan dari jauh",
+            "Menjenguk dan membantu",
+            "Pura-pura tidak tahu"
+          ],
+          "answer": 1,
+          "hint": "B. Menjenguk dan membantu",
+          "explanation": "Jawaban yang tepat adalah Menjenguk dan membantu. Kita harus peduli dengan menjenguk dan membantu tetangga yang sakit atau terkena musibah."
+        },
+        {
+          "q": "Ayah, bunda, atuk, wan, pakcik, makcik, abang, kakak, adik, dan sepupu termasuk dalam ....",
+          "options": [
+            "Kaum kerabat",
+            "Tamu pasar",
+            "Tukang musik"
+          ],
+          "answer": 0,
+          "hint": "A. Kaum kerabat",
+          "explanation": "Jawaban yang tepat adalah Kaum kerabat. Semua anggota keluarga tersebut termasuk kaum kerabat."
+        },
+        {
+          "q": "Urutan keturunan setelah cucu ke bawah adalah ....",
+          "options": [
+            "Atuk",
+            "Cicit",
+            "Buyut"
+          ],
+          "answer": 1,
+          "hint": "B. Cicit",
+          "explanation": "Jawaban yang tepat adalah Cicit. Urutan ke bawah: anak, cucu, cicit, piut, lalu oneng-oneng. Atuk dan buyut berada di urutan ke atas.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGRkZERTciLz48dGV4dCB4PSIyMDAiIHk9IjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSIjMzMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCI+VXJ1dGFuIGtldHVydW5hbiBrZSBiYXdhaDwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDQ1KSI+PHJlY3QgeD0iMzAiIHk9IjIwMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjOTBDQUY5IiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjcwIiB5PSIyMjUiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiPkFuYWs8L3RleHQ+PHJlY3QgeD0iOTAiIHk9IjE2NSIgd2lkdGg9IjgwIiBoZWlnaHQ9IjY1IiBmaWxsPSIjQTVENkE3IiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEzMCIgeT0iMTkwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIj5DdWN1PC90ZXh0PjxyZWN0IHg9IjE1MCIgeT0iMTMwIiB3aWR0aD0iODAiIGhlaWdodD0iMTAwIiBmaWxsPSIjRkZFMDgyIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE5MCIgeT0iMTU1IiBmb250LXNpemU9IjE2IiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIj5DaWNpdDwvdGV4dD48cmVjdCB4PSIyMTAiIHk9Ijk1IiB3aWR0aD0iODAiIGhlaWdodD0iMTM1IiBmaWxsPSIjRkZBQjkxIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjI1MCIgeT0iMTIwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIj5QaXV0PC90ZXh0PjxyZWN0IHg9IjI3MCIgeT0iNjAiIHdpZHRoPSIxMTAiIGhlaWdodD0iMTcwIiBmaWxsPSIjQ0U5M0Q4IiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyNSIgeT0iODUiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiPk9uZW5nLW9uZW5nPC90ZXh0PjwvZz48L3N2Zz4=",
+          "imageAlt": "Tangga urutan keturunan: anak, cucu, cicit, piut, oneng-oneng"
+        },
+        {
+          "q": "Keturunan kelima atau cucu kepada cucu dalam urutan keluarga ke bawah disebut ....",
+          "options": [
+            "Piut atau cece",
+            "Anak",
+            "Ibu"
+          ],
+          "answer": 0,
+          "hint": "A. Piut atau cece",
+          "explanation": "Jawaban yang tepat adalah Piut atau cece. Keturunan kelima dalam urutan ke bawah disebut piut atau cece."
+        },
+        {
+          "q": "Anak dari piut dalam urutan keluarga ke bawah disebut ....",
+          "options": [
+            "Cucu",
+            "Ninik",
+            "Oneng-oneng"
+          ],
+          "answer": 2,
+          "hint": "C. Oneng-oneng",
+          "explanation": "Jawaban yang tepat adalah Oneng-oneng. Anak dari piut disebut oneng-oneng."
+        },
+        {
+          "q": "Dalam urutan keluarga ke atas, setelah atuk dan wan adalah ....",
+          "options": [
+            "Ninik",
+            "Anak",
+            "Cicit"
+          ],
+          "answer": 0,
+          "hint": "A. Ninik",
+          "explanation": "Jawaban yang tepat adalah Ninik. Urutan ke atas: bapak dan ibu, atuk dan wan, lalu ninik. Anak dan cicit berada di urutan ke bawah."
+        },
+        {
+          "q": "Urutan keluarga ke atas setelah moyang adalah ....",
+          "options": [
+            "Cucu",
+            "Buyut",
+            "Piut"
+          ],
+          "answer": 1,
+          "hint": "B. Buyut",
+          "explanation": "Jawaban yang tepat adalah Buyut. Setelah moyang dalam urutan ke atas adalah buyut. Cucu dan piut berada di urutan ke bawah."
+        },
+        {
+          "q": "Anak dari saudara kandung ayah atau ibu disebut ....",
+          "options": [
+            "Moyang",
+            "Jiran",
+            "Sepupu"
+          ],
+          "answer": 2,
+          "hint": "C. Sepupu",
+          "explanation": "Jawaban yang tepat adalah Sepupu. Anak dari saudara kandung ayah atau ibu disebut sepupu.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSI0NSIgcj0iMjUiIGZpbGw9IiNGRkQ1NEYiLz48cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiM4QkQxN0MiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTAsMTI1KSBzY2FsZSgxLjEpIj48cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0OCIgcng9IjEwIiBmaWxsPSIjMDI3N0JEIi8+PHJlY3QgeD0iLTEyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTQiIHI9IjE2IiBmaWxsPSIjRjZDOUEwIi8+PHBhdGggZD0iTS0xNiAtMTYgQTE2IDE2IDAgMCAxIDE2IC0xNiBMMTYgLTIyIEExNiAxNiAwIDAgMCAtMTYgLTIyWiIgZmlsbD0iIzNFMjcyMyIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTUgLTUgUTAgMCA1IC01IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI5MCwxMjUpIHNjYWxlKDEuMSkiPjxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiNDMjE4NUIiLz48cmVjdCB4PSItMTIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE5IC0xMiBBMTkgMTkgMCAwIDEgMTkgLTEyIEwxOSA4IEwtMTkgOCBaIiBmaWxsPSIjRjQ4RkIxIiBvcGFjaXR5PSIwLjkiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTEwIiByPSIxMSIgZmlsbD0iI0Y2QzlBMCIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEyIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTUgLTUgUTAgMCA1IC01IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4MCwxNzUpIHNjYWxlKDAuNykiPjxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiNGREQ4MzUiLz48cmVjdCB4PSItMTIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE2IC0xNiBBMTYgMTYgMCAwIDEgMTYgLTE2IEwxNiAtMjIgQTE2IDE2IDAgMCAwIC0xNiAtMjJaIiBmaWxsPSIjM0UyNzIzIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjI1LDE3NSkgc2NhbGUoMC43KSI+PHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzY2QkI2QSIvPjxyZWN0IHg9Ii0xMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTE0IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPjxwYXRoIGQ9Ik0tMTkgLTEyIEExOSAxOSAwIDAgMSAxOSAtMTIgTDE5IDggTC0xOSA4IFoiIGZpbGw9IiNBNUQ2QTciIG9wYWNpdHk9IjAuOSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTAiIHI9IjExIiBmaWxsPSIjRjZDOUEwIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PHJlY3QgeD0iMzU1IiB5PSIxNzAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzNSIgZmlsbD0iIzZENEM0MSIvPjxjaXJjbGUgY3g9IjM2MCIgY3k9IjE2NSIgcj0iMjYiIGZpbGw9IiM0M0EwNDciLz48L3N2Zz4=",
+          "imageAlt": "Paman, bibi, dan anak-anak tersenyum bersama"
+        },
+        {
+          "q": "Manusia adalah anak cucu dari Nabi Adam a.s., sehingga Nabi Adam a.s. disebut sebagai ....",
+          "options": [
+            "Nenek moyang manusia",
+            "Tetangga dekat",
+            "Biduan lagu"
+          ],
+          "answer": 0,
+          "hint": "A. Nenek moyang manusia",
+          "explanation": "Jawaban yang tepat adalah Nenek moyang manusia. Karena seluruh manusia adalah keturunannya, Nabi Adam a.s. disebut nenek moyang manusia."
+        },
+        {
+          "q": "Berikut ini yang termasuk lagu Melayu memakai musik adalah ....",
+          "options": [
+            "Syair",
+            "Gazal",
+            "Baghandu"
+          ],
+          "answer": 1,
+          "hint": "B. Gazal",
+          "explanation": "Jawaban yang tepat adalah Gazal. Gazal adalah lagu Melayu yang memakai musik. Syair dan baghandu tidak memakai musik."
+        },
+        {
+          "q": "Selain zapin dan gazal, contoh lagu Melayu yang memakai musik adalah ....",
+          "options": [
+            "Joget dan laggam",
+            "Syair dan malalak",
+            "Nandong dan baghandu"
+          ],
+          "answer": 0,
+          "hint": "A. Joget dan laggam",
+          "explanation": "Jawaban yang tepat adalah Joget dan laggam. Joget dan laggam adalah lagu Melayu yang memakai musik."
+        },
+        {
+          "q": "Pada lagu Lancang Kuning, kata kuning melambangkan ....",
+          "options": [
+            "Warna daun kering di hutan",
+            "Warna kepunyaan raja atau sultan",
+            "Warna pasir pantai"
+          ],
+          "answer": 1,
+          "hint": "B. Warna kepunyaan raja atau sultan",
+          "explanation": "Jawaban yang tepat adalah Warna kepunyaan raja atau sultan. Kuning pada lagu Lancang Kuning melambangkan warna kepunyaan raja atau sultan.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGM0U1RjUiLz48cmVjdCB5PSIyMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iODAiIGZpbGw9IiNBMTg4N0YiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTAsMTUwKSByb3RhdGUoLTIwKSI+PGVsbGlwc2UgY3g9IjAiIGN5PSI0MCIgcng9IjQ1IiByeT0iNjAiIGZpbGw9IiM4RDZFNjMiIHN0cm9rZT0iIzRFMzQyRSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGNpcmNsZSBjeD0iMCIgY3k9IjQ1IiByPSIxNCIgZmlsbD0iIzNFMjcyMyIvPjxyZWN0IHg9Ii02IiB5PSItMTEwIiB3aWR0aD0iMTIiIGhlaWdodD0iOTAiIGZpbGw9IiM1RDQwMzciLz48cmVjdCB4PSItMTQiIHk9Ii0xMjUiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyMiIgZmlsbD0iIzRFMzQyRSIvPjxnIHN0cm9rZT0iI0ZGRjlDNCIgc3Ryb2tlLXdpZHRoPSIxLjUiPjxsaW5lIHgxPSItMyIgeTE9Ii0xMDAiIHgyPSItMyIgeTI9IjgwIi8+PGxpbmUgeDE9IjMiIHkxPSItMTAwIiB4Mj0iMyIgeTI9IjgwIi8+PC9nPjwvZz48ZWxsaXBzZSBjeD0iMjkwIiBjeT0iMTMwIiByeD0iNTUiIHJ5PSIxNiIgZmlsbD0iI0ZGRTBCMiIgc3Ryb2tlPSIjNkQ0QzQxIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMjM1IDEzMCBMMjUwIDIxNSBRMjkwIDIzNSAzMzAgMjE1IEwzNDUgMTMwIiBmaWxsPSIjQzYyODI4IiBzdHJva2U9IiM2RDRDNDEiIHN0cm9rZS13aWR0aD0iMyIvPjxnIHN0cm9rZT0iI0ZGRDU0RiIgc3Ryb2tlLXdpZHRoPSIzIj48bGluZSB4MT0iMjQ4IiB5MT0iMTQwIiB4Mj0iMjYyIiB5Mj0iMjE1Ii8+PGxpbmUgeDE9IjI5MCIgeTE9IjE0NiIgeDI9IjI5MCIgeTI9IjIyNSIvPjxsaW5lIHgxPSIzMzIiIHkxPSIxNDAiIHgyPSIzMTgiIHkyPSIyMTUiLz48L2c+PHRleHQgeD0iMjAwIiB5PSIzNiIgZm9udC1zaXplPSIzMCIgZmlsbD0iIzdCMUZBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID7imaog4pmrIOKZqjwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Alat musik gambus dan gendang untuk mengiringi tarian Melayu"
+        },
+        {
+          "q": "Pada lagu Lancang Kuning, kata lancang berarti ....",
+          "options": [
+            "Kapal layar orang Melayu",
+            "Rumah panggung kayu",
+            "Alat musik petik"
+          ],
+          "answer": 0,
+          "hint": "A. Kapal layar orang Melayu",
+          "explanation": "Jawaban yang tepat adalah Kapal layar orang Melayu. Lancang berarti kapal layar orang Melayu."
+        },
+        {
+          "q": "Penulisan kata palu dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "سافو",
+            "كامو",
+            "فالو"
+          ],
+          "answer": 2,
+          "hint": "C. فالو",
+          "explanation": "Jawaban yang tepat adalah فالو. Kata palu ditulis فالو."
+        },
+        {
+          "q": "Penulisan kata tamu dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "مالو",
+            "تامو",
+            "فادو"
+          ],
+          "answer": 1,
+          "hint": "B. تامو",
+          "explanation": "Jawaban yang tepat adalah تامو. Kata tamu ditulis تامو."
+        },
+        {
+          "q": "Kata فادو jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Padu",
+            "Palu",
+            "Sapu"
+          ],
+          "answer": 0,
+          "hint": "A. Padu",
+          "explanation": "Jawaban yang tepat adalah Padu. Kata فادو dibaca padu.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFOEVBRjYiLz48cmVjdCB4PSIzMCIgeT0iNjAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTIwIiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzVDNkJDMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMTEwLjAiIHk9IjE0MCIgZm9udC1zaXplPSI1NiIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID7Yqtin2YXZiDwvdGV4dD48cmVjdCB4PSIyMTAiIHk9IjYwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEyMCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM1QzZCQzAiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjI5MC4wIiB5PSIxNDAiIGZvbnQtc2l6ZT0iNTYiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+2YXYp9mE2Yg8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIyMzAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMzOTQ5QUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiPlR1bGlzYW4gQXJhYiBNZWxheXU8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Dua kartu bertuliskan تامو dan مالو"
+        },
+        {
+          "q": "Kata أكي jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Adi",
+            "Abi",
+            "Aki"
+          ],
+          "answer": 2,
+          "hint": "C. Aki",
+          "explanation": "Jawaban yang tepat adalah Aki. Kata أكي dibaca aki."
+        },
+        {
+          "q": "Penulisan kata tapi dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "جاري",
+            "لاكي",
+            "تافي"
+          ],
+          "answer": 2,
+          "hint": "C. تافي",
+          "explanation": "Jawaban yang tepat adalah تافي. Kata tapi ditulis تافي."
+        },
+        {
+          "q": "Kata جاري jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Cari",
+            "Padi",
+            "Tali"
+          ],
+          "answer": 0,
+          "hint": "A. Cari",
+          "explanation": "Jawaban yang tepat adalah Cari. Kata جاري dibaca cari."
+        },
+        {
+          "q": "Penulisan kata dasi dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "ناسي",
+            "داسي",
+            "هاتي"
+          ],
+          "answer": 1,
+          "hint": "B. داسي",
+          "explanation": "Jawaban yang tepat adalah داسي. Kata dasi ditulis داسي."
+        },
+        {
+          "q": "Kata راوا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Bawa",
+            "Jawa",
+            "Rawa"
+          ],
+          "answer": 2,
+          "hint": "C. Rawa",
+          "explanation": "Jawaban yang tepat adalah Rawa. Kata راوا dibaca rawa.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFMUY1RkUiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSI0NSIgcj0iMjUiIGZpbGw9IiNGRkQ1NEYiLz48cmVjdCB5PSIxNzAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTMwIiBmaWxsPSIjQUVENTgxIi8+PHJlY3QgeT0iMjMwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjcwIiBmaWxsPSIjN0NCMzQyIi8+PGxpbmUgeDE9IjQwIiB5MT0iMjAwIiB4Mj0iNDAiIHkyPSIxMjAiIHN0cm9rZT0iIzdDQjM0MiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3g9IjMzIiBjeT0iMTIwIiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKC0xNSA0MCAxMjApIi8+PGVsbGlwc2UgY3g9IjQ3IiBjeT0iMTI5IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKDE1IDQwIDEyOSkiLz48ZWxsaXBzZSBjeD0iMzMiIGN5PSIxMzgiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDQwIDEzOCkiLz48ZWxsaXBzZSBjeD0iNDciIGN5PSIxNDciIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgNDAgMTQ3KSIvPjxlbGxpcHNlIGN4PSIzMyIgY3k9IjE1NiIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTUgNDAgMTU2KSIvPjxlbGxpcHNlIGN4PSI0NyIgY3k9IjE2NSIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSA0MCAxNjUpIi8+PGxpbmUgeDE9Ijg1IiB5MT0iMjEwIiB4Mj0iODUiIHkyPSIxMzAiIHN0cm9rZT0iIzdDQjM0MiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3g9Ijc4IiBjeT0iMTMwIiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKC0xNSA4NSAxMzApIi8+PGVsbGlwc2UgY3g9IjkyIiBjeT0iMTM5IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKDE1IDg1IDEzOSkiLz48ZWxsaXBzZSBjeD0iNzgiIGN5PSIxNDgiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDg1IDE0OCkiLz48ZWxsaXBzZSBjeD0iOTIiIGN5PSIxNTciIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgODUgMTU3KSIvPjxlbGxpcHNlIGN4PSI3OCIgY3k9IjE2NiIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTUgODUgMTY2KSIvPjxlbGxpcHNlIGN4PSI5MiIgY3k9IjE3NSIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSA4NSAxNzUpIi8+PGxpbmUgeDE9IjEzMCIgeTE9IjIwMCIgeDI9IjEzMCIgeTI9IjEyMCIgc3Ryb2tlPSIjN0NCMzQyIiBzdHJva2Utd2lkdGg9IjQiLz48ZWxsaXBzZSBjeD0iMTIzIiBjeT0iMTIwIiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKC0xNSAxMzAgMTIwKSIvPjxlbGxpcHNlIGN4PSIxMzciIGN5PSIxMjkiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgMTMwIDEyOSkiLz48ZWxsaXBzZSBjeD0iMTIzIiBjeT0iMTM4IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKC0xNSAxMzAgMTM4KSIvPjxlbGxpcHNlIGN4PSIxMzciIGN5PSIxNDciIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgMTMwIDE0NykiLz48ZWxsaXBzZSBjeD0iMTIzIiBjeT0iMTU2IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKC0xNSAxMzAgMTU2KSIvPjxlbGxpcHNlIGN4PSIxMzciIGN5PSIxNjUiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgMTMwIDE2NSkiLz48bGluZSB4MT0iMTc1IiB5MT0iMjEwIiB4Mj0iMTc1IiB5Mj0iMTMwIiBzdHJva2U9IiM3Q0IzNDIiIHN0cm9rZS13aWR0aD0iNCIvPjxlbGxpcHNlIGN4PSIxNjgiIGN5PSIxMzAiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDE3NSAxMzApIi8+PGVsbGlwc2UgY3g9IjE4MiIgY3k9IjEzOSIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSAxNzUgMTM5KSIvPjxlbGxpcHNlIGN4PSIxNjgiIGN5PSIxNDgiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDE3NSAxNDgpIi8+PGVsbGlwc2UgY3g9IjE4MiIgY3k9IjE1NyIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSAxNzUgMTU3KSIvPjxlbGxpcHNlIGN4PSIxNjgiIGN5PSIxNjYiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDE3NSAxNjYpIi8+PGVsbGlwc2UgY3g9IjE4MiIgY3k9IjE3NSIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSAxNzUgMTc1KSIvPjxsaW5lIHgxPSIyMjAiIHkxPSIyMDAiIHgyPSIyMjAiIHkyPSIxMjAiIHN0cm9rZT0iIzdDQjM0MiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3g9IjIxMyIgY3k9IjEyMCIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTUgMjIwIDEyMCkiLz48ZWxsaXBzZSBjeD0iMjI3IiBjeT0iMTI5IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKDE1IDIyMCAxMjkpIi8+PGVsbGlwc2UgY3g9IjIxMyIgY3k9IjEzOCIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTUgMjIwIDEzOCkiLz48ZWxsaXBzZSBjeD0iMjI3IiBjeT0iMTQ3IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKDE1IDIyMCAxNDcpIi8+PGVsbGlwc2UgY3g9IjIxMyIgY3k9IjE1NiIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTUgMjIwIDE1NikiLz48ZWxsaXBzZSBjeD0iMjI3IiBjeT0iMTY1IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKDE1IDIyMCAxNjUpIi8+PGxpbmUgeDE9IjI2NSIgeTE9IjIxMCIgeDI9IjI2NSIgeTI9IjEzMCIgc3Ryb2tlPSIjN0NCMzQyIiBzdHJva2Utd2lkdGg9IjQiLz48ZWxsaXBzZSBjeD0iMjU4IiBjeT0iMTMwIiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKC0xNSAyNjUgMTMwKSIvPjxlbGxpcHNlIGN4PSIyNzIiIGN5PSIxMzkiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgMjY1IDEzOSkiLz48ZWxsaXBzZSBjeD0iMjU4IiBjeT0iMTQ4IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKC0xNSAyNjUgMTQ4KSIvPjxlbGxpcHNlIGN4PSIyNzIiIGN5PSIxNTciIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgMjY1IDE1NykiLz48ZWxsaXBzZSBjeD0iMjU4IiBjeT0iMTY2IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKC0xNSAyNjUgMTY2KSIvPjxlbGxpcHNlIGN4PSIyNzIiIGN5PSIxNzUiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoMTUgMjY1IDE3NSkiLz48bGluZSB4MT0iMzEwIiB5MT0iMjAwIiB4Mj0iMzEwIiB5Mj0iMTIwIiBzdHJva2U9IiM3Q0IzNDIiIHN0cm9rZS13aWR0aD0iNCIvPjxlbGxpcHNlIGN4PSIzMDMiIGN5PSIxMjAiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDMxMCAxMjApIi8+PGVsbGlwc2UgY3g9IjMxNyIgY3k9IjEyOSIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSAzMTAgMTI5KSIvPjxlbGxpcHNlIGN4PSIzMDMiIGN5PSIxMzgiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDMxMCAxMzgpIi8+PGVsbGlwc2UgY3g9IjMxNyIgY3k9IjE0NyIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSAzMTAgMTQ3KSIvPjxlbGxpcHNlIGN4PSIzMDMiIGN5PSIxNTYiIHJ4PSI1IiByeT0iOSIgZmlsbD0iI0ZCQzAyRCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDMxMCAxNTYpIi8+PGVsbGlwc2UgY3g9IjMxNyIgY3k9IjE2NSIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgxNSAzMTAgMTY1KSIvPjxsaW5lIHgxPSIzNTUiIHkxPSIyMTAiIHgyPSIzNTUiIHkyPSIxMzAiIHN0cm9rZT0iIzdDQjM0MiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGVsbGlwc2UgY3g9IjM0OCIgY3k9IjEzMCIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTUgMzU1IDEzMCkiLz48ZWxsaXBzZSBjeD0iMzYyIiBjeT0iMTM5IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKDE1IDM1NSAxMzkpIi8+PGVsbGlwc2UgY3g9IjM0OCIgY3k9IjE0OCIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTUgMzU1IDE0OCkiLz48ZWxsaXBzZSBjeD0iMzYyIiBjeT0iMTU3IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKDE1IDM1NSAxNTcpIi8+PGVsbGlwc2UgY3g9IjM0OCIgY3k9IjE2NiIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjRkJDMDJEIiB0cmFuc2Zvcm09InJvdGF0ZSgtMTUgMzU1IDE2NikiLz48ZWxsaXBzZSBjeD0iMzYyIiBjeT0iMTc1IiByeD0iNSIgcnk9IjkiIGZpbGw9IiNGQkMwMkQiIHRyYW5zZm9ybT0icm90YXRlKDE1IDM1NSAxNzUpIi8+PHJlY3QgeD0iMTMwIiB5PSI0MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI3MCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5OTkiLz48dGV4dCB4PSIyMDAiIHk9IjkyIiBmb250LXNpemU9IjQ2IiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPtmB2KfYr9mKPC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Tanaman padi di sawah dengan tulisan فادي"
+        },
+        {
+          "q": "Penulisan kata tawa dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "تاوا",
+            "جايا",
+            "مايا"
+          ],
+          "answer": 0,
+          "hint": "A. تاوا",
+          "explanation": "Jawaban yang tepat adalah تاوا. Kata tawa ditulis تاوا."
+        },
+        {
+          "q": "Kata بايا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Raya",
+            "Saya",
+            "Baya"
+          ],
+          "answer": 2,
+          "hint": "C. Baya",
+          "explanation": "Jawaban yang tepat adalah Baya. Kata بايا dibaca baya."
+        },
+        {
+          "q": "Penulisan kata apa dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "أسا",
+            "أدا",
+            "أفا"
+          ],
+          "answer": 2,
+          "hint": "C. أفا",
+          "explanation": "Jawaban yang tepat adalah أفا. Kata apa ditulis أفا."
+        },
+        {
+          "q": "Kata أدا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Ada",
+            "Ara",
+            "Ana"
+          ],
+          "answer": 0,
+          "hint": "A. Ada",
+          "explanation": "Jawaban yang tepat adalah Ada. Kata أدا dibaca ada."
+        },
+        {
+          "q": "Penulisan kata kata dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "باجا",
+            "راتا",
+            "كاتا"
+          ],
+          "answer": 2,
+          "hint": "C. كاتا",
+          "explanation": "Jawaban yang tepat adalah كاتا. Kata kata ditulis كاتا.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFOEVBRjYiLz48cmVjdCB4PSIzMCIgeT0iNjAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTIwIiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzVDNkJDMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMTEwLjAiIHk9IjE0MCIgZm9udC1zaXplPSI1NiIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID7Zg9in2KrYpzwvdGV4dD48cmVjdCB4PSIyMTAiIHk9IjYwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEyMCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM1QzZCQzAiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjI5MC4wIiB5PSIxNDAiIGZvbnQtc2l6ZT0iNTYiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+2YXYp9iz2Kc8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIyMzAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMzOTQ5QUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiPlR1bGlzYW4gQXJhYiBNZWxheXU8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Dua kartu bertuliskan كاتا dan ماسا"
+        },
+        {
+          "q": "Kata ماسا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Baca",
+            "Masa",
+            "Raja"
+          ],
+          "answer": 1,
+          "hint": "B. Masa",
+          "explanation": "Jawaban yang tepat adalah Masa. Kata ماسا dibaca masa."
+        },
+        {
+          "q": "Penulisan kata rata dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "راتا",
+            "كالا",
+            "سانا"
+          ],
+          "answer": 0,
+          "hint": "A. راتا",
+          "explanation": "Jawaban yang tepat adalah راتا. Kata rata ditulis راتا."
+        },
+        {
+          "q": "Penulisan kata jala dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "هاما",
+            "جال",
+            "فادو"
+          ],
+          "answer": 1,
+          "hint": "B. جال",
+          "explanation": "Jawaban yang tepat adalah جال. Kata jala ditulis جال."
+        },
+        {
+          "q": "Bentuk huruf Arab Melayu ب ketika berada di awal kata (seperti pada kata باوا) ditulis ....",
+          "options": [
+            "ﺏ",
+            "ـﺐ",
+            "ﺑ"
+          ],
+          "answer": 2,
+          "hint": "C. ﺑ",
+          "explanation": "Jawaban yang tepat adalah ﺑ. Bentuk huruf ب di awal kata adalah ﺑ."
+        },
+        {
+          "q": "Bentuk huruf Arab Melayu ک ketika berdiri sendiri ditulis ....",
+          "options": [
+            "ک",
+            "ـکـ",
+            "ـک"
+          ],
+          "answer": 0,
+          "hint": "A. ک",
+          "explanation": "Jawaban yang tepat adalah ک. Bentuk huruf ک ketika berdiri sendiri adalah ک."
+        },
+        {
+          "q": "Bentuk huruf Arab Melayu م ketika berada di tengah kata ditulis ....",
+          "options": [
+            "ﻡ",
+            "ـﻤ",
+            "ـﻢ"
+          ],
+          "answer": 1,
+          "hint": "B. ـﻤ",
+          "explanation": "Jawaban yang tepat adalah ـﻤ. Bentuk huruf م di tengah kata adalah ـﻤ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFREU3RjYiLz48dGV4dCB4PSIyMDAiIHk9IjQwIiBmb250LXNpemU9IjE4IiBmaWxsPSIjNDUyN0EwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCI+QmVudHVrIGh1cnVmIEphd2kgKGNvbnRvaDog2LMpPC90ZXh0PjxyZWN0IHg9IjMwIiB5PSI2MCIgd2lkdGg9Ijg1IiBoZWlnaHQ9IjM2IiBmaWxsPSIjN0U1N0MyIiBzdHJva2U9IiNmZmYiLz48dGV4dCB4PSI3MiIgeT0iODQiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj5TZW5kaXJpPC90ZXh0PjxyZWN0IHg9IjMwIiB5PSI5NiIgd2lkdGg9Ijg1IiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjN0U1N0MyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI3MiIgeT0iMTYwIiBmb250LXNpemU9IjUyIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPu+6sTwvdGV4dD48cmVjdCB4PSIxMTUiIHk9IjYwIiB3aWR0aD0iODUiIGhlaWdodD0iMzYiIGZpbGw9IiM3RTU3QzIiIHN0cm9rZT0iI2ZmZiIvPjx0ZXh0IHg9IjE1NyIgeT0iODQiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj5Bd2FsPC90ZXh0PjxyZWN0IHg9IjExNSIgeT0iOTYiIHdpZHRoPSI4NSIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzdFNTdDMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTU3IiB5PSIxNjAiIGZvbnQtc2l6ZT0iNTIiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+77qzPC90ZXh0PjxyZWN0IHg9IjIwMCIgeT0iNjAiIHdpZHRoPSI4NSIgaGVpZ2h0PSIzNiIgZmlsbD0iIzdFNTdDMiIgc3Ryb2tlPSIjZmZmIi8+PHRleHQgeD0iMjQyIiB5PSI4NCIgZm9udC1zaXplPSIxNSIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiPlRlbmdhaDwvdGV4dD48cmVjdCB4PSIyMDAiIHk9Ijk2IiB3aWR0aD0iODUiIGhlaWdodD0iMTAwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3RTU3QzIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjI0MiIgeT0iMTYwIiBmb250LXNpemU9IjUyIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPu+6tDwvdGV4dD48cmVjdCB4PSIyODUiIHk9IjYwIiB3aWR0aD0iODUiIGhlaWdodD0iMzYiIGZpbGw9IiM3RTU3QzIiIHN0cm9rZT0iI2ZmZiIvPjx0ZXh0IHg9IjMyNyIgeT0iODQiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ba2hpcjwvdGV4dD48cmVjdCB4PSIyODUiIHk9Ijk2IiB3aWR0aD0iODUiIGhlaWdodD0iMTAwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3RTU3QzIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyNyIgeT0iMTYwIiBmb250LXNpemU9IjUyIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsQW1pcmksQXJpYWwsc2Fucy1zZXJpZiIgPu+6sjwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjIzNSIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzU1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgIGZvbnQtZmFtaWx5PSJBcmlhbCI+QmVudHVrIGh1cnVmIGJlcnViYWggbWVudXJ1dCBwb3Npc2lueWE8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Tabel bentuk huruf Jawi di awal, tengah, akhir, dan berdiri sendiri"
+        },
+        {
+          "q": "Kata أبي jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Abi",
+            "Aki",
+            "Adi"
+          ],
+          "answer": 0,
+          "hint": "A. Abi",
+          "explanation": "Jawaban yang tepat adalah Abi. Kata أبي dibaca abi."
+        },
+        {
+          "q": "Kata أدي jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Api",
+            "Adi",
+            "Tapi"
+          ],
+          "answer": 1,
+          "hint": "B. Adi",
+          "explanation": "Jawaban yang tepat adalah Adi. Kata أدي dibaca adi."
+        },
+        {
+          "q": "Penulisan kata lagi dalam huruf Arab Melayu sesuai catatan adalah ....",
+          "options": [
+            "لاكي",
+            "فادي",
+            "داسي"
+          ],
+          "answer": 0,
+          "hint": "A. لاكي",
+          "explanation": "Jawaban yang tepat adalah لاكي. Kata lagi ditulis لاكي."
+        },
+        {
+          "q": "Kata جايا jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Jaya",
+            "Tawa",
+            "Raja"
+          ],
+          "answer": 0,
+          "hint": "A. Jaya",
+          "explanation": "Jawaban yang tepat adalah Jaya. Kata جايا dibaca jaya.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFOEVBRjYiLz48cmVjdCB4PSIzMCIgeT0iNjAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTIwIiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzVDNkJDMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMTEwLjAiIHk9IjE0MCIgZm9udC1zaXplPSI1NiIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID7YrNin2YrYpzwvdGV4dD48cmVjdCB4PSIyMTAiIHk9IjYwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEyMCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM1QzZCQzAiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjI5MC4wIiB5PSIxNDAiIGZvbnQtc2l6ZT0iNTYiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+2YXYp9mK2Kc8L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIyMzAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMzOTQ5QUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiPlR1bGlzYW4gQXJhYiBNZWxheXU8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Dua kartu bertuliskan جايا dan مايا"
+        },
+        {
+          "q": "Penulisan kata baja dalam huruf Arab Melayu yang tepat adalah ....",
+          "options": [
+            "باجا",
+            "كاتا",
+            "ماسا"
+          ],
+          "answer": 0,
+          "hint": "A. باجا",
+          "explanation": "Jawaban yang tepat adalah باجا. Kata baja ditulis باجا."
+        },
+        {
+          "q": "Kata كال jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Kala",
+            "Sana",
+            "Jala"
+          ],
+          "answer": 0,
+          "hint": "A. Kala",
+          "explanation": "Jawaban yang tepat adalah Kala. Kata كال dibaca kala."
+        },
+        {
+          "q": "Kata سان jika dibaca dalam huruf Latin adalah ....",
+          "options": [
+            "Hama",
+            "Sana",
+            "Rata"
+          ],
+          "answer": 1,
+          "hint": "B. Sana",
+          "explanation": "Jawaban yang tepat adalah Sana. Kata سان dibaca sana."
+        },
+        {
+          "q": "Lagu Melayu yang dibawakan tanpa iringan musik selain syair dan baghandu adalah ....",
+          "options": [
+            "Nandong dan malalak",
+            "Zapin dan joget",
+            "Gazal dan laggam"
+          ],
+          "answer": 0,
+          "hint": "A. Nandong dan malalak",
+          "explanation": "Jawaban yang tepat adalah Nandong dan malalak. Selain syair dan baghandu, nandong dan malalak juga dibawakan tanpa iringan musik."
+        },
+        {
+          "q": "Saudara kandung ayah dan bunda beserta anak dan keturunannya termasuk ke dalam ....",
+          "options": [
+            "Kerabat kita",
+            "Tamu jauh",
+            "Biduan lagu"
+          ],
+          "answer": 0,
+          "hint": "A. Kerabat kita",
+          "explanation": "Jawaban yang tepat adalah Kerabat kita. Saudara kandung ayah dan bunda beserta keturunannya termasuk kerabat kita."
+        },
+        {
+          "q": "Pesan dalam pantun keladi moyang mengajarkan kita untuk ....",
+          "options": [
+            "Rukun, saling menyayangi, dan tidak berkelahi",
+            "Saling mengejek saudara",
+            "Melupakan keluarga"
+          ],
+          "answer": 0,
+          "hint": "A. Rukun, saling menyayangi, dan tidak berkelahi",
+          "explanation": "Jawaban yang tepat adalah Rukun, saling menyayangi, dan tidak berkelahi. Pantun keladi moyang mengajarkan kita untuk rukun, saling menyayangi, dan tidak berkelahi.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFQUY2RkYiLz48cmVjdCB5PSIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIxNSIgZmlsbD0iI0ZGRjNFMCIvPjxyZWN0IHk9IjIxNSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI4NSIgZmlsbD0iI0JDQUFBNCIvPjxyZWN0IHg9IjQwIiB5PSIzNSIgd2lkdGg9IjcwIiBoZWlnaHQ9IjU1IiBmaWxsPSIjQjNFNUZDIiBzdHJva2U9IiM4RDZFNjMiIHN0cm9rZS13aWR0aD0iNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCwxMjUpIHNjYWxlKDEuMCkiPjxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiMxNTY1QzAiLz48cmVjdCB4PSItMTIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48cmVjdCB4PSIyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xNCIgcj0iMTYiIGZpbGw9IiNGNkM5QTAiLz48cGF0aCBkPSJNLTE2IC0xNiBBMTYgMTYgMCAwIDEgMTYgLTE2IEwxNiAtMjIgQTE2IDE2IDAgMCAwIC0xNiAtMjJaIiBmaWxsPSIjM0UyNzIzIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTYwLDEyNSkgc2NhbGUoMS4wKSI+PHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iI0Q4MUI2MCIvPjxyZWN0IHg9Ii0xMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTE0IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPjxwYXRoIGQ9Ik0tMTkgLTEyIEExOSAxOSAwIDAgMSAxOSAtMTIgTDE5IDggTC0xOSA4IFoiIGZpbGw9IiNGOEJCRDAiIG9wYWNpdHk9IjAuOSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTAiIHI9IjExIiBmaWxsPSIjRjZDOUEwIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTIiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNSAtNSBRMCAwIDUgLTUiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjI1LDE1MCkgc2NhbGUoMC43KSI+PHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iI0ZERDgzNSIvPjxyZWN0IHg9Ii0xMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxyZWN0IHg9IjIiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMzAiIGZpbGw9IiMzNzQ3NEYiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTE0IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPjxwYXRoIGQ9Ik0tMTYgLTE2IEExNiAxNiAwIDAgMSAxNiAtMTYgTDE2IC0yMiBBMTYgMTYgMCAwIDAgLTE2IC0yMloiIGZpbGw9IiMzRTI3MjMiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS01IC01IFEwIDAgNSAtNSIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjUsMTUwKSBzY2FsZSgwLjcpIj48cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0OCIgcng9IjEwIiBmaWxsPSIjNjZCQjZBIi8+PHJlY3QgeD0iLTEyIiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzM3NDc0RiIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTQiIHI9IjE2IiBmaWxsPSIjRjZDOUEwIi8+PHBhdGggZD0iTS0xOSAtMTIgQTE5IDE5IDAgMCAxIDE5IC0xMiBMMTkgOCBMLTE5IDggWiIgZmlsbD0iI0E1RDZBNyIgb3BhY2l0eT0iMC45Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMCIgcj0iMTEiIGZpbGw9IiNGNkM5QTAiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS01IC01IFEwIDAgNSAtNSIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48cmVjdCB4PSIyNzAiIHk9IjQ1IiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjcwIiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzIwIiB5PSI3MiIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgIGZvbnQtZmFtaWx5PSJBcmlhbCI+UGFudHVuPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iOTgiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiNFOTFFNjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+4pmlIOKZpSDimaU8L3RleHQ+PHBhdGggZD0iTTI5MCAxMTUgbC0xMiAyMCBsMjYgLTEyeiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5Ii8+PHJlY3QgeD0iMTQ1IiB5PSIxNTAiIHdpZHRoPSI1MiIgaGVpZ2h0PSIzNCIgcng9IjMiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjE3MSIgeTE9IjE1MCIgeDI9IjE3MSIgeTI9IjE4NCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+          "imageAlt": "Keluarga membaca pantun bersama di rumah"
+        },
+        {
+          "q": "Huruf Arab Melayu yang memiliki satu titik di bawah adalah ....",
+          "options": [
+            "ج",
+            "چ",
+            "ڬ"
+          ],
+          "answer": 0,
+          "hint": "A. ج",
+          "explanation": "Jawaban yang tepat adalah ج. Huruf ج memiliki satu titik di bawah."
+        },
+        {
+          "q": "Huruf Arab Melayu yang memiliki tiga titik di bawah adalah ....",
+          "options": [
+            "چ dan ڽ",
+            "ب dan ت",
+            "س dan ش"
+          ],
+          "answer": 0,
+          "hint": "A. چ dan ڽ",
+          "explanation": "Jawaban yang tepat adalah چ dan ڽ. Sesuai catatan pelajaran, huruf yang memiliki tiga titik di bawah adalah چ dan ڽ."
+        },
+        {
+          "q": "Huruf ف memiliki satu titik di atas, sedangkan huruf ڤ memiliki ....",
+          "options": [
+            "Tiga titik di atas",
+            "Dua titik di bawah",
+            "Tanpa titik"
+          ],
+          "answer": 0,
+          "hint": "A. Tiga titik di atas",
+          "explanation": "Jawaban yang tepat adalah Tiga titik di atas. Huruf ڤ memiliki tiga titik di atas.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFOEVBRjYiLz48cmVjdCB4PSIzMCIgeT0iNTAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTIwIiByeD0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzVDNkJDMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMTEwLjAiIHk9IjEzMCIgZm9udC1zaXplPSI1NiIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLEFtaXJpLEFyaWFsLHNhbnMtc2VyaWYiID7ZgTwvdGV4dD48cmVjdCB4PSIyMTAiIHk9IjUwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEyMCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM1QzZCQzAiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjI5MC4wIiB5PSIxMzAiIGZvbnQtc2l6ZT0iNTYiIGZpbGw9IiMyMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYyxBbWlyaSxBcmlhbCxzYW5zLXNlcmlmIiA+2qQ8L3RleHQ+PHRleHQgeD0iMTEwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiMzMzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiICBmb250LWZhbWlseT0iQXJpYWwiPkh1cnVmINmBPC90ZXh0Pjx0ZXh0IHg9IjI5MCIgeT0iMjAwIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMzMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiAgZm9udC1mYW1pbHk9IkFyaWFsIj5IdXJ1ZiDapDwvdGV4dD48dGV4dCB4PSIyMDAiIHk9IjI0NSIgZm9udC1zaXplPSIxNiIgZmlsbD0iIzM5NDlBQiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgIGZvbnQtZmFtaWx5PSJBcmlhbCI+QmFuZGluZ2thbiBrZWR1YSBodXJ1ZjwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Perbandingan huruf ف dan ڤ"
+        },
+        {
+          "q": "Huruf ک dan ڬ dibedakan karena huruf ڬ memiliki ....",
+          "options": [
+            "Satu titik di atas",
+            "Tiga titik di bawah",
+            "Dua titik di atas"
+          ],
+          "answer": 0,
+          "hint": "A. Satu titik di atas",
+          "explanation": "Jawaban yang tepat adalah Satu titik di atas. Huruf ڬ memiliki satu titik di atas, sedangkan ک tidak memiliki titik."
+        },
+        {
+          "q": "Orang yang tinggal di sekitar rumah kita disebut tetangga, dan dalam bahasa Melayu Riau disebut ....",
+          "options": [
+            "Jiran",
+            "Tukang",
+            "Biduan"
+          ],
+          "answer": 0,
+          "hint": "A. Jiran",
+          "explanation": "Jawaban yang tepat adalah Jiran. Dalam bahasa Melayu Riau, tetangga disebut jiran."
+        }
+      ],
+      "fill": []
     },
     {
       "id": "indonesia",
