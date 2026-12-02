@@ -3219,7 +3219,7 @@
           "answer": 1,
           "hint": "B. on",
           "explanation": "Jawaban yang tepat adalah on. Kucing berada di atas kotak, jadi memakai kata on.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjExMCIgeT0iMTcwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjkwIiBmaWxsPSIjQzY5QzZEIi8+PHJlY3QgeD0iMTEwIiB5PSIxNzAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTQiIGZpbGw9IiNBNjdDNTIiLz48cmVjdCB4PSIxODAuMCIgeT0iMTk4IiB3aWR0aD0iNDAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDk1KSBzY2FsZSgwLjkpIj48ZWxsaXBzZSBjeD0iMCIgY3k9IjQwIiByeD0iNTUiIHJ5PSI0MCIgZmlsbD0iI0ZGQTcyNiIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTAiIHI9IjQwIiBmaWxsPSIjRkZBNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSItMzgsLTI4IC0zNCwtNjggLTEwLC00MiIgZmlsbD0iI0ZGQTcyNiIvPjxwb2x5Z29uIHBvaW50cz0iMzgsLTI4IDM0LC02OCAxMCwtNDIiIGZpbGw9IiNGRkE3MjYiLz48cG9seWdvbiBwb2ludHM9Ii0zMSwtNDAgLTMwLC01OCAtMTcsLTQ0IiBmaWxsPSIjRjQ4RkIxIi8+PHBvbHlnb24gcG9pbnRzPSIzMSwtNDAgMzAsLTU4IDE3LC00NCIgZmlsbD0iI0Y0OEZCMSIvPjxjaXJjbGUgY3g9Ii0xNCIgY3k9Ii0xNCIgcj0iNiIgZmlsbD0iIzI2MzIzOCIvPjxjaXJjbGUgY3g9IjE0IiBjeT0iLTE0IiByPSI2IiBmaWxsPSIjMjYzMjM4Ii8+PGNpcmNsZSBjeD0iLTEyIiBjeT0iLTE2IiByPSIyIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTYiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiNmZmYiLz48cG9seWdvbiBwb2ludHM9Ii01LC0yIDUsLTIgMCw1IiBmaWxsPSIjRjA2MjkyIi8+PHBhdGggZD0iTTAgNSBxLTggMTAgLTE0IDQgTTAgNSBxOCAxMCAxNCA0IiBzdHJva2U9IiMyNjMyMzgiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0tMzggMCBoLTMwIE0tMzggOCBsLTI4IDggTTM4IDAgaDMwIE0zOCA4IGwyOCA4IiBzdHJva2U9IiMyNjMyMzgiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjExMCIgeT0iMTcwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjkwIiBmaWxsPSIjQzY5QzZEIi8+PHJlY3QgeD0iMTEwIiB5PSIxNzAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTQiIGZpbGw9IiNBNjdDNTIiLz48cmVjdCB4PSIxODAuMCIgeT0iMTk4IiB3aWR0aD0iNDAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDk1KSBzY2FsZSgwLjkpIj48ZWxsaXBzZSBjeD0iMCIgY3k9IjQwIiByeD0iNTUiIHJ5PSI0MCIgZmlsbD0iI0ZGQTcyNiIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTAiIHI9IjQwIiBmaWxsPSIjRkZBNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSItMzgsLTI4IC0zNCwtNjggLTEwLC00MiIgZmlsbD0iI0ZGQTcyNiIvPjxwb2x5Z29uIHBvaW50cz0iMzgsLTI4IDM0LC02OCAxMCwtNDIiIGZpbGw9IiNGRkE3MjYiLz48cG9seWdvbiBwb2ludHM9Ii0zMSwtNDAgMzAsLTU4IC0xNywtNDQiIGZpbGw9IiNGNDhGQjEiLz48cG9seWdvbiBwb2ludHM9IjMxLC00MCAzMCwtNTggMTcsLTQ0IiBmaWxsPSIjRjQ4RkIxIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTE0IiByPSI2IiBmaWxsPSIjMjYzMjM4Ii8+PGNpcmNsZSBjeD0iMTQiIGN5PSItMTQiIHI9IjYiIGZpbGw9IiMyNjMyMzgiLz48Y2lyY2xlIGN4PSItMTIiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNiIgY3k9Ii0xNiIgcj0iMiIgZmlsbD0iI2ZmZiIvPjxwb2x5Z29uIHBvaW50cz0iLTUsLTIgNSwtMiAwLDUiIGZpbGw9IiNGMDYyOTIiLz48cGF0aCBkPSJNMCA1IHEtOCAxMCAtMTQgNCBNMCA1IHE4IDEwIDE0IDQiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTS0zOCAwIGgtMzAgTS0zOCA4IGwtMjggOCBNMzggMCBoMzAgTTM4IDggbDI4IDgiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjwvc3ZnPg==",
           "imageAlt": "Seekor kucing berdiri di atas kotak kardus"
         },
         {
@@ -3245,7 +3245,7 @@
           "answer": 0,
           "hint": "A. in",
           "explanation": "Jawaban yang tepat adalah in. Kucing berada di dalam kotak, jadi memakai kata in.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNTApIHNjYWxlKDAuOSkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iNDAiIHJ4PSI1NSIgcnk9IjQwIiBmaWxsPSIjRkZBNzI2Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMCIgcj0iNDAiIGZpbGw9IiNGRkE3MjYiLz48cG9seWdvbiBwb2ludHM9Ii0zOCwtMjggLTM0LC02OCAtMTAsLTQyIiBmaWxsPSIjRkZBNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSIzOCwtMjggMzQsLTY4IDEwLC00MiIgZmlsbD0iI0ZGQTcyNiIvPjxwb2x5Z29uIHBvaW50cz0iLTMxLC00MCAtMzAsLTU4IC0xNywtNDQiIGZpbGw9IiNGNDhGQjEiLz48cG9seWdvbiBwb2ludHM9IjMxLC00MCAzMCwtNTggMTcsLTQ0IiBmaWxsPSIjRjQ4RkIxIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTE0IiByPSI2IiBmaWxsPSIjMjYzMjM4Ii8+PGNpcmNsZSBjeD0iMTQiIGN5PSItMTQiIHI9IjYiIGZpbGw9IiMyNjMyMzgiLz48Y2lyY2xlIGN4PSItMTIiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNiIgY3k9Ii0xNiIgcj0iMiIgZmlsbD0iI2ZmZiIvPjxwb2x5Z29uIHBvaW50cz0iLTUsLTIgNSwtMiAwLDUiIGZpbGw9IiNGMDYyOTIiLz48cGF0aCBkPSJNMCA1IHEtOCAxMCAtMTQgNCBNMCA1IHE4IDEwIDE0IDQiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTS0zOCAwIGgtMzAgTS0zOCA4IGwtMjggOCBNMzggMCBoMzAgTTM4IDggbDI4IDgiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxyZWN0IHg9IjExMCIgeT0iMTkwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjcwIiBmaWxsPSIjQzY5QzZEIi8+PHJlY3QgeD0iMTEwIiB5PSIxOTAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTQiIGZpbGw9IiNBNjdDNTIiLz48cmVjdCB4PSIxODAuMCIgeT0iMjE4IiB3aWR0aD0iNDAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PC9zdmc+",
+          "image": "[gambar: kucing berada di dalam kotak]",
           "imageAlt": "Kucing berada di dalam kotak"
         },
         {
@@ -3258,7 +3258,7 @@
           "answer": 2,
           "hint": "C. beside",
           "explanation": "Jawaban yang tepat adalah beside. Pensil hijau berada di luar dan di samping tempat pensil, jadi memakai beside.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjUwIiB5PSIxMzAiIHdpZHRoPSIxMzAiIGhlaWdodD0iMTAwIiByeD0iMTYiIGZpbGw9IiMyNkE2OUEiLz48cmVjdCB4PSI1MCIgeT0iMTMwIiB3aWR0aD0iMTMwIiBoZWlnaHQ9IjIyIiByeD0iMTAiIGZpbGw9IiMwMDg5N0IiLz48cmVjdCB4PSIxMDgiIHk9IjEwNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjQwIiBmaWxsPSIjRkREODM1Ii8+PHJlY3QgeD0iMTI4IiB5PSI5NSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjUwIiBmaWxsPSIjRTUzOTM1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjE1IDE5NSkgcm90YXRlKC01KSI+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjExMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzQzQTA0NyIvPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMCIgZmlsbD0iI0VDNDA3QSIvPjxyZWN0IHg9IjIyIiB5PSIwIiB3aWR0aD0iMTAiIGhlaWdodD0iMjAiIGZpbGw9IiNCMEJFQzUiLz48cG9seWdvbiBwb2ludHM9IjExMCwwIDE1MCwxMC4wIDExMCwyMCIgZmlsbD0iI0ZGQ0M4MCIvPjxwb2x5Z29uIHBvaW50cz0iMTM4LDYuNCAxNTAsMTAuMCAxMzgsMTMuNjAwMDAwMDAwMDAwMDAxIiBmaWxsPSIjMzc0NzRGIi8+PC9nPjwvc3ZnPg==",
+          "image": "[gambar: tempat pensil terbuka dan pensil hijau di sebelahnya]",
           "imageAlt": "Tempat pensil terbuka dan pensil hijau di sebelahnya"
         },
         {
@@ -3284,15 +3284,15 @@
           "explanation": "Jawaban yang tepat adalah Tari doesn't like apples. Tari tidak mau makan apel, sehingga memakai doesn't like."
         },
         {
-          "q": "Perhatikan kalimat berikut:\n(1) Rafi likes apples.\n(2) Rafi doesn't like melons.\n(3) Do you like melons? — No, I don't.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+          "q": "Rafi tidak menyukai melon. Kalimat bahasa Inggris yang tepat adalah ....",
           "options": [
-            "(1), (2), dan (3)",
-            "(1) saja",
-            "(2) saja"
+            "Rafi doesn't like melons.",
+            "Rafi likes melons.",
+            "Rafi don't like melons."
           ],
           "answer": 0,
-          "hint": "A. (1), (2), dan (3)",
-          "explanation": "Jawaban yang tepat adalah (1), (2), dan (3). Ketiga kalimat benar: Rafi likes, Rafi doesn't like, dan jawaban No, I don't untuk menolak."
+          "hint": "A. Rafi doesn't like melons.",
+          "explanation": "Jawaban yang tepat adalah Rafi doesn't like melons. Untuk subjek tunggal orang ketiga (Rafi) dalam kalimat negatif digunakan doesn't like."
         },
         {
           "q": "Di dalam kelas ada one bag, two books, dan three pencils. Berapa jumlah seluruh benda yang disebutkan?",
@@ -3339,20 +3339,20 @@
           "explanation": "Jawaban yang tepat adalah nine. 10 − 3 = 7, lalu 7 + 2 = 9."
         },
         {
-          "q": "Jika kucing pada gambar (in the box) berpindah keluar ke atas kotak (on the box), maka posisinya berubah menjadi ....",
+          "q": "Berdasarkan gambar tersebut, kucing berada ... the box.",
           "options": [
-            "di atas kotak",
-            "di dalam kotak",
-            "di bawah kotak"
+            "on",
+            "in",
+            "under"
           ],
           "answer": 0,
-          "hint": "A. di atas kotak",
-          "explanation": "Jawaban yang tepat adalah di atas kotak. On the box berarti di atas kotak.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNTApIHNjYWxlKDAuOSkiPjxlbGxpcHNlIGN4PSIwIiBjeT0iNDAiIHJ4PSI1NSIgcnk9IjQwIiBmaWxsPSIjRkZBNzI2Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMCIgcj0iNDAiIGZpbGw9IiNGRkE3MjYiLz48cG9seWdvbiBwb2ludHM9Ii0zOCwtMjggLTM0LC02OCAtMTAsLTQyIiBmaWxsPSIjRkZBNzI2Ii8+PHBvbHlnb24gcG9pbnRzPSIzOCwtMjggMzQsLTY4IDEwLC00MiIgZmlsbD0iI0ZGQTcyNiIvPjxwb2x5Z29uIHBvaW50cz0iLTMxLC00MCAtMzAsLTU4IC0xNywtNDQiIGZpbGw9IiNGNDhGQjEiLz48cG9seWdvbiBwb2ludHM9IjMxLC00MCAzMCwtNTggMTcsLTQ0IiBmaWxsPSIjRjQ4RkIxIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTE0IiByPSI2IiBmaWxsPSIjMjYzMjM4Ii8+PGNpcmNsZSBjeD0iMTQiIGN5PSItMTQiIHI9IjYiIGZpbGw9IiMyNjMyMzgiLz48Y2lyY2xlIGN4PSItMTIiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxNiIgY3k9Ii0xNiIgcj0iMiIgZmlsbD0iI2ZmZiIvPjxwb2x5Z29uIHBvaW50cz0iLTUsLTIgNSwtMiAwLDUiIGZpbGw9IiNGMDYyOTIiLz48cGF0aCBkPSJNMCA1IHEtOCAxMCAtMTQgNCBNMCA1IHE4IDEwIDE0IDQiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTS0zOCAwIGgtMzAgTS0zOCA4IGwtMjggOCBNMzggMCBoMzAgTTM4IDggbDI4IDgiIHN0cm9rZT0iIzI2MzIzOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxyZWN0IHg9IjExMCIgeT0iMTkwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjcwIiBmaWxsPSIjQzY5QzZEIi8+PHJlY3QgeD0iMTEwIiB5PSIxOTAiIHdpZHRoPSIxODAiIGhlaWdodD0iMTQiIGZpbGw9IiNBNjdDNTIiLz48cmVjdCB4PSIxODAuMCIgeT0iMjE4IiB3aWR0aD0iNDAiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PC9zdmc+",
-          "imageAlt": "Kucing berada di dalam kotak"
+          "hint": "A. on",
+          "explanation": "Jawaban yang tepat adalah on. Posisi di atas kotak dalam bahasa Inggris adalah on the box.",
+          "image": "[gambar: seekor kucing berdiri di atas kotak]",
+          "imageAlt": "Kucing berada di atas kotak"
         },
         {
-          "q": "Pada gambar tersebut, buku-buku berada di atas meja (on the table). Jika two books dipindahkan ke tempat lain, sisa buku yang masih ada di atas meja adalah ....",
+          "q": "Di atas meja ada four books. Jika two books diambil, sisa buku di atas meja adalah ....",
           "options": [
             "two",
             "three",
@@ -3360,20 +3360,20 @@
           ],
           "answer": 0,
           "hint": "A. two",
-          "explanation": "Jawaban yang tepat adalah two. Pada gambar ada 4 buku, jadi 4 − 2 = 2.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1NSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0NSIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjYwIiB5PSIyMDUiIHdpZHRoPSIyODAiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iNzUiIHk9IjIyNyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjMwIiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iMzA5IiB5PSIyMjciIHdpZHRoPSIxNiIgaGVpZ2h0PSIzMCIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjEyMCIgeT0iMTcwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjM1IiByeD0iNCIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9IjEyMCIgeT0iMTcwIiB3aWR0aD0iMTQiIGhlaWdodD0iMzUiIHJ4PSI0IiBmaWxsPSIjQzYyODI4Ii8+PHJlY3QgeD0iMTc2LjAiIHk9IjE3Ny4wIiB3aWR0aD0iNzIuMCIgaGVpZ2h0PSI3LjAiIHJ4PSIzIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjciLz48cmVjdCB4PSIxMjUiIHk9IjEzNSIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIzNSIgcng9IjQiIGZpbGw9IiMxRTg4RTUiLz48cmVjdCB4PSIxMjUiIHk9IjEzNSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjM1IiByeD0iNCIgZmlsbD0iIzE1NjVDMCIvPjxyZWN0IHg9IjE3Ny41IiB5PSIxNDIuMCIgd2lkdGg9IjY3LjUiIGhlaWdodD0iNy4wIiByeD0iMyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC43Ii8+PHJlY3QgeD0iMTIwIiB5PSIxMDAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMzUiIHJ4PSI0IiBmaWxsPSIjNDNBMDQ3Ii8+PHJlY3QgeD0iMTIwIiB5PSIxMDAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIzNSIgcng9IjQiIGZpbGw9IiMyRTdEMzIiLz48cmVjdCB4PSIxNzYuMCIgeT0iMTA3LjAiIHdpZHRoPSI3Mi4wIiBoZWlnaHQ9IjcuMCIgcng9IjMiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuNyIvPjxyZWN0IHg9IjEyOCIgeT0iNjUiIHdpZHRoPSIxNDQiIGhlaWdodD0iMzUiIHJ4PSI0IiBmaWxsPSIjRkREODM1Ii8+PHJlY3QgeD0iMTI4IiB5PSI2NSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjM1IiByeD0iNCIgZmlsbD0iI0Y5QTgyNSIvPjxyZWN0IHg9IjE3OC40IiB5PSI3Mi4wIiB3aWR0aD0iNjQuOCIgaGVpZ2h0PSI3LjAiIHJ4PSIzIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjciLz48L3N2Zz4=",
+          "explanation": "Jawaban yang tepat adalah two. Empat buku dikurangi dua buku sama dengan dua buku (4 − 2 = 2).",
+          "image": "[gambar: empat buku bertumpuk di atas meja]",
           "imageAlt": "Empat buku bertumpuk di atas meja"
         },
         {
-          "q": "The ruler is beside the book, and the pencil is on the ruler. Jika penggaris (ruler) dipindahkan ke posisi on buku (book), maka posisi penggaris sekarang adalah ....",
+          "q": "The ruler is ... the book. (Penggaris berada di atas buku)",
           "options": [
-            "beside the book",
-            "on the book",
-            "in the book"
+            "beside",
+            "on",
+            "in"
           ],
           "answer": 1,
-          "hint": "B. on the book",
-          "explanation": "Jawaban yang tepat adalah on the book. Penggaris dipindahkan ke atas buku, jadi posisinya on the book."
+          "hint": "B. on",
+          "explanation": "Jawaban yang tepat adalah on. Kata on berarti di atas, sehingga di atas buku adalah on the book."
         },
         {
           "q": "Rudi ditanya, \"Does Sinta like oranges?\" Temannya menjawab, \"No, she doesn't. She likes bananas.\" Pernyataan yang benar adalah ....",
@@ -3396,19 +3396,19 @@
           "answer": 0,
           "hint": "A. on",
           "explanation": "Jawaban yang tepat adalah on. Wadah pensil dan buku berada di atas meja, jadi memakai on.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjQwIiB5PSIxNDAiIHdpZHRoPSIyNjAiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iNTUiIHk9IjE2MiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjgzIiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iMjY5IiB5PSIxNjIiIHdpZHRoPSIxNiIgaGVpZ2h0PSI4MyIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjMwNSIgeT0iOTUiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxMiIgcng9IjQiIGZpbGw9IiNFNTM5MzUiLz48cmVjdCB4PSIzMDUiIHk9Ijk1IiB3aWR0aD0iMTIiIGhlaWdodD0iNzUiIGZpbGw9IiNDNjI4MjgiLz48cmVjdCB4PSIzMDUiIHk9IjE3MCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9IjMwOSIgeT0iMTg0IiB3aWR0aD0iMTAiIGhlaWdodD0iNjEiIGZpbGw9IiM2RDRDNDEiLz48cmVjdCB4PSIzNzkiIHk9IjE4NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjYxIiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iODAiIHk9Ijk1IiB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHJ4PSI2IiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iOTIiIHk9IjcwIiB3aWR0aD0iNiIgaGVpZ2h0PSIzMCIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9IjEwNCIgeT0iNjUiIHdpZHRoPSI2IiBoZWlnaHQ9IjM1IiBmaWxsPSIjRkREODM1Ii8+PHJlY3QgeD0iMTYwIiB5PSIxMTIiIHdpZHRoPSI5MCIgaGVpZ2h0PSIyOCIgcng9IjQiIGZpbGw9IiM0M0EwNDciLz48cmVjdCB4PSIxNjAiIHk9IjExMiIgd2lkdGg9IjE0IiBoZWlnaHQ9IjI4IiByeD0iNCIgZmlsbD0iIzJFN0QzMiIvPjxyZWN0IHg9IjE5MS41IiB5PSIxMTcuNiIgd2lkdGg9IjQwLjUiIGhlaWdodD0iNS42MDAwMDAwMDAwMDAwMDA1IiByeD0iMyIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC43Ii8+PC9zdmc+",
+          "image": "[gambar: meja kerja dengan wadah pensil dan buku di atasnya]",
           "imageAlt": "Meja kerja dengan wadah pensil dan buku di atasnya, serta kursi"
         },
         {
-          "q": "Perhatikan pernyataan berikut!\n(1) \"No, I don't\" digunakan untuk menolak saat ditanya Do you like ...?\n(2) \"Doesn't like\" digunakan untuk menyatakan seseorang tidak menyukai sesuatu.\n(3) \"Plus\" berarti pengurangan dan \"minus\" berarti penjumlahan.\nPernyataan yang benar ditunjukkan oleh nomor ....",
+          "q": "Jawaban singkat untuk menolak pertanyaan \"Do you like apples?\" adalah ....",
           "options": [
-            "(1) dan (2)",
-            "(1) dan (3)",
-            "(2) dan (3)"
+            "No, I don't.",
+            "Yes, I don't.",
+            "No, I does."
           ],
           "answer": 0,
-          "hint": "A. (1) dan (2)",
-          "explanation": "Jawaban yang tepat adalah (1) dan (2). Pernyataan (3) salah karena plus berarti penjumlahan dan minus berarti pengurangan."
+          "hint": "A. No, I don't.",
+          "explanation": "Jawaban yang tepat adalah No, I don't. Bentuk penolakan singkat untuk subjek I menggunakan don't."
         },
         {
           "q": "Di atas meja terdapat nine pensil warna di dalam wadah biru. Jika three pensil diambil dan two pensil dimasukkan lagi, berapa jumlah pensil warna tersebut sekarang?",
@@ -3420,7 +3420,7 @@
           "answer": 0,
           "hint": "A. eight",
           "explanation": "Jawaban yang tepat adalah eight. 9 − 3 = 6, lalu 6 + 2 = 8.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjI1NSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0NSIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjYwIiB5PSIyMTUiIHdpZHRoPSIyODAiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iNzUiIHk9IjIzNyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjI1IiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iMzA5IiB5PSIyMzciIHdpZHRoPSIxNiIgaGVpZ2h0PSIyNSIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjEzOCIgeT0iODUiIHdpZHRoPSI5IiBoZWlnaHQ9IjcwIiBmaWxsPSIjRTUzOTM1Ii8+PHBvbHlnb24gcG9pbnRzPSIxMzgsODUgMTQyLjUsNzAgMTQ3LDg1IiBmaWxsPSIjRTUzOTM1Ii8+PHJlY3QgeD0iMTUxIiB5PSI3NSIgd2lkdGg9IjkiIGhlaWdodD0iODAiIGZpbGw9IiNGQjhDMDAiLz48cG9seWdvbiBwb2ludHM9IjE1MSw3NSAxNTUuNSw2MCAxNjAsNzUiIGZpbGw9IiNGQjhDMDAiLz48cmVjdCB4PSIxNjQiIHk9IjY1IiB3aWR0aD0iOSIgaGVpZ2h0PSI5MCIgZmlsbD0iI0ZERDgzNSIvPjxwb2x5Z29uIHBvaW50cz0iMTY0LDY1IDE2OC41LDUwIDE3Myw2NSIgZmlsbD0iI0ZERDgzNSIvPjxyZWN0IHg9IjE3NyIgeT0iODUiIHdpZHRoPSI5IiBoZWlnaHQ9IjcwIiBmaWxsPSIjNDNBMDQ3Ii8+PHBvbHlnb24gcG9pbnRzPSIxNzcsODUgMTgxLjUsNzAgMTg2LDg1IiBmaWxsPSIjNDNBMDQ3Ii8+PHJlY3QgeD0iMTkwIiB5PSI3NSIgd2lkdGg9IjkiIGhlaWdodD0iODAiIGZpbGw9IiMwMEFDQzEiLz48cG9seWdvbiBwb2ludHM9IjE5MCw3NSAxOTQuNSw2MCAxOTksNzUiIGZpbGw9IiMwMEFDQzEiLz48cmVjdCB4PSIyMDMiIHk9IjY1IiB3aWR0aD0iOSIgaGVpZ2h0PSI5MCIgZmlsbD0iIzFFODhFNSIvPjxwb2x5Z29uIHBvaW50cz0iMjAzLDY1IDIwNy41LDUwIDIxMiw2NSIgZmlsbD0iIzFFODhFNSIvPjxyZWN0IHg9IjIxNiIgeT0iODUiIHdpZHRoPSI5IiBoZWlnaHQ9IjcwIiBmaWxsPSIjOEUyNEFBIi8+PHBvbHlnb24gcG9pbnRzPSIyMTYsODUgMjIwLjUsNzAgMjI1LDg1IiBmaWxsPSIjOEUyNEFBIi8+PHJlY3QgeD0iMjI5IiB5PSI3NSIgd2lkdGg9IjkiIGhlaWdodD0iODAiIGZpbGw9IiNFQzQwN0EiLz48cG9seWdvbiBwb2ludHM9IjIyOSw3NSAyMzMuNSw2MCAyMzgsNzUiIGZpbGw9IiNFQzQwN0EiLz48cmVjdCB4PSIyNDIiIHk9IjY1IiB3aWR0aD0iOSIgaGVpZ2h0PSI5MCIgZmlsbD0iIzZENEM0MSIvPjxwb2x5Z29uIHBvaW50cz0iMjQyLDY1IDI0Ni41LDUwIDI1MSw2NSIgZmlsbD0iIzZENEM0MSIvPjxyZWN0IHg9IjEzMCIgeT0iMTQwIiB3aWR0aD0iMTMwIiBoZWlnaHQ9Ijc1IiByeD0iMTAiIGZpbGw9IiMxRTg4RTUiLz48L3N2Zz4=",
+          "image": "[gambar: sembilan pensil warna di dalam wadah biru di atas meja]",
           "imageAlt": "Sembilan pensil warna di dalam wadah biru di atas meja"
         }
       ],
