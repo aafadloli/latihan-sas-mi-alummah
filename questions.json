@@ -2829,8 +2829,6 @@
       ],
       "fill": []
     },
-{
-  "subjects": [
     {
       "id": "inggris",
       "name": "Bahasa Inggris",
@@ -3427,9 +3425,7 @@
         }
       ],
       "fill": []
-    }
-  ]
-},
+    },
     {
       "id": "bmr",
       "name": "BMR",
