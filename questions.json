@@ -5177,7 +5177,591 @@
       "name": "PJOK",
       "short": "PJOK",
       "duration": 60,
-      "status": "unavailable"
+      "questions": [
+        {
+          "q": "Kecepatan adalah kemampuan tubuh untuk bergerak dengan ....",
+          "options": [
+            "Lambat",
+            "Cepat",
+            "Diam"
+          ],
+          "answer": 1,
+          "hint": "B. Cepat",
+          "explanation": "Jawaban yang tepat adalah Cepat. Kecepatan adalah kemampuan tubuh bergerak dengan cepat dalam waktu singkat."
+        },
+        {
+          "q": "Saat menendang bola, posisi badan sebaiknya sedikit ....",
+          "options": [
+            "Membungkuk",
+            "Tegak lurus",
+            "Tidur"
+          ],
+          "answer": 0,
+          "hint": "A. Membungkuk",
+          "explanation": "Jawaban yang tepat adalah Membungkuk. Badan sedikit membungkuk membuat tubuh seimbang dan tendangan lebih terarah."
+        },
+        {
+          "q": "Menggiring bola artinya ....",
+          "options": [
+            "Melempar bola",
+            "Mengatur bola saat berjalan atau berlari",
+            "Memegang bola diam"
+          ],
+          "answer": 1,
+          "hint": "B. Mengatur bola saat berjalan atau berlari",
+          "explanation": "Jawaban yang tepat adalah Mengatur bola saat berjalan atau berlari. Menggiring bola adalah mengatur bola dengan kaki sambil berjalan atau berlari."
+        },
+        {
+          "q": "Perhatikan gambar! Gerakan seperti pada gambar bertujuan untuk melatih ....",
+          "options": [
+            "Kecepatan",
+            "Keseimbangan",
+            "Kelenturan"
+          ],
+          "answer": 1,
+          "hint": "B. Keseimbangan",
+          "explanation": "Jawaban yang tepat adalah Keseimbangan. Berdiri tegak tanpa goyah melatih keseimbangan agar tubuh tidak mudah jatuh.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNTApIHNjYWxlKDEuMzUgMS4zNSkiPjxwYXRoIGQ9Ik0wIDAgTC04IDQwIEwtMTAgODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItNyIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEw4IDQwIEwxMCA4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjEzIiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDAgLTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNlODU5MGMiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMCAtNTAgTC0xOCAtMzAgTC0yMiAtNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMjIiIGN5PSItNSIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0wIC01MCBMMTggLTMwIEwyMiAtNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSIyMiIgY3k9Ii01IiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iMC4wIiBjeT0iLTcyLjAiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0xNC43IC03NS4wIEExNSAxNSAwIDAgMSAxNC43IC03NS4wIFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSItNS4wIiBjeT0iLTcwLjAiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUuMCIgY3k9Ii03MC4wIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNLTQuMCAtNjUuMCBRMC4wIC02MS4wIDQuMCAtNjUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjIwMCIgeT0iMjg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIwIj4uPC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Anak berdiri tegak diam seperti patung di lapangan"
+        },
+        {
+          "q": "Bermain bersama teman sebaiknya dilakukan dengan sikap ....",
+          "options": [
+            "Curang",
+            "Egois",
+            "Adil"
+          ],
+          "answer": 2,
+          "hint": "C. Adil",
+          "explanation": "Jawaban yang tepat adalah Adil. Bermain dengan adil dan jujur membuat permainan menyenangkan bagi semua teman."
+        },
+        {
+          "q": "Permainan kasti dimainkan oleh ....",
+          "options": [
+            "Dua tim",
+            "Satu orang",
+            "Tiga orang"
+          ],
+          "answer": 0,
+          "hint": "A. Dua tim",
+          "explanation": "Jawaban yang tepat adalah Dua tim. Kasti dimainkan oleh dua tim, yaitu tim pemukul dan tim penjaga."
+        },
+        {
+          "q": "Perhatikan gambar! Alat pada gambar tersebut digunakan dalam permainan ....",
+          "options": [
+            "Gobak sodor",
+            "Kasti",
+            "Hijau hitam"
+          ],
+          "answer": 1,
+          "hint": "B. Kasti",
+          "explanation": "Jawaban yang tepat adalah Kasti. Pemukul kayu seperti pada gambar adalah alat yang dipakai dalam permainan kasti.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxwYXRoIGQ9Ik0yMCAyNzAgcTIgLTE0IDYgLTE4IE0yNCAyNzAgcTAgLTEyIC00IC0xNiIgc3Ryb2tlPSIjNGM5YTJhIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01OCAyNzAgcTIgLTE0IDYgLTE4IE02MiAyNzAgcTAgLTEyIC00IC0xNiIgc3Ryb2tlPSIjNGM5YTJhIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik05NiAyNzAgcTIgLTE0IDYgLTE4IE0xMDAgMjcwIHEwIC0xMiAtNCAtMTYiIHN0cm9rZT0iIzRjOWEyYSIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTM0IDI3MCBxMiAtMTQgNiAtMTggTTEzOCAyNzAgcTAgLTEyIC00IC0xNiIgc3Ryb2tlPSIjNGM5YTJhIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNzIgMjcwIHEyIC0xNCA2IC0xOCBNMTc2IDI3MCBxMCAtMTIgLTQgLTE2IiBzdHJva2U9IiM0YzlhMmEiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIxMCAyNzAgcTIgLTE0IDYgLTE4IE0yMTQgMjcwIHEwIC0xMiAtNCAtMTYiIHN0cm9rZT0iIzRjOWEyYSIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjQ4IDI3MCBxMiAtMTQgNiAtMTggTTI1MiAyNzAgcTAgLTEyIC00IC0xNiIgc3Ryb2tlPSIjNGM5YTJhIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yODYgMjcwIHEyIC0xNCA2IC0xOCBNMjkwIDI3MCBxMCAtMTIgLTQgLTE2IiBzdHJva2U9IiM0YzlhMmEiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMyNCAyNzAgcTIgLTE0IDYgLTE4IE0zMjggMjcwIHEwIC0xMiAtNCAtMTYiIHN0cm9rZT0iIzRjOWEyYSIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzYyIDI3MCBxMiAtMTQgNiAtMTggTTM2NiAyNzAgcTAgLTEyIC00IC0xNiIgc3Ryb2tlPSIjNGM5YTJhIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0icm90YXRlKC0xOCAyMDAgMjM1KSI+PHJlY3QgeD0iNzAiIHk9IjIyMiIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNiIgcng9IjgiIGZpbGw9IiNjNjg2NDIiIHN0cm9rZT0iIzdiNGExZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjU1IiB5PSIyMjYiIHdpZHRoPSI3NSIgaGVpZ2h0PSI5IiByeD0iNC41IiBmaWxsPSIjYzY4NjQyIiBzdHJva2U9IiM3YjRhMWUiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjI2MCIgeT0iMjI2IiB3aWR0aD0iNDAiIGhlaWdodD0iOSIgZmlsbD0iI2UwYTQ1ZSIgb3BhY2l0eT0iLjAiLz48cmVjdCB4PSIyNzAiIHk9IjIyMCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIxIiByeD0iMyIgZmlsbD0iIzdiNGExZSIgb3BhY2l0eT0iLjI1Ii8+PC9nPjxjaXJjbGUgY3g9IjgwIiBjeT0iMjYyIiByPSIxMiIgZmlsbD0iI2Y4ZjlmYSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNzIuOCAyNTguNCBMODAgMjUzLjYgTDg3LjIgMjU4LjQgTDg0LjIgMjY4LjYgTDc1LjggMjY4LjYgWiIgZmlsbD0iIzMzMyIvPjwvc3ZnPg==",
+          "imageAlt": "Pemukul kayu kasti diletakkan di atas rumput"
+        },
+        {
+          "q": "Dalam permainan kasti, tim pemukul berusaha untuk ....",
+          "options": [
+            "Menjaga garis",
+            "Mengejar lawan",
+            "Memukul bola"
+          ],
+          "answer": 2,
+          "hint": "C. Memukul bola",
+          "explanation": "Jawaban yang tepat adalah Memukul bola. Tim pemukul berusaha memukul bola sejauh mungkin lalu berlari ke tiang."
+        },
+        {
+          "q": "Gobak sodor dimainkan secara ....",
+          "options": [
+            "Individu",
+            "Beregu",
+            "Sendiri"
+          ],
+          "answer": 1,
+          "hint": "B. Beregu",
+          "explanation": "Jawaban yang tepat adalah Beregu. Gobak sodor dimainkan beregu, yaitu regu penjaga dan regu penyerang."
+        },
+        {
+          "q": "Perhatikan gambar! Saat berjalan meniti garis lurus, kita harus ....",
+          "options": [
+            "Keluar dari garis",
+            "Berlari sekencang-kencangnya",
+            "Berjalan tepat di garis"
+          ],
+          "answer": 2,
+          "hint": "C. Berjalan tepat di garis",
+          "explanation": "Jawaban yang tepat adalah Berjalan tepat di garis. Berjalan meniti garis harus tepat di garis agar tubuh tetap seimbang.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmMWVjZGYiLz48cmVjdCB5PSIxOTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTEwIiBmaWxsPSIjZDliMzgyIi8+PHBhdGggZD0iTTAgMTkwIEg0MDAiIHN0cm9rZT0iI2I5OGQ1YSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTYwIDI4NSBMMjAwIDE5NSBNMjAwIDE5NSBMMzQwIDI4NSIgc3Ryb2tlPSJub25lIi8+PHBvbHlnb24gcG9pbnRzPSIxODgsMTkyIDIxMiwxOTIgMjYyLDI5MiAxMzgsMjkyIiBmaWxsPSIjZTBkM2I4Ii8+PGxpbmUgeDE9IjIwMCIgeTE9IjE5MiIgeDI9IjIwMCIgeTI9IjI5MiIgc3Ryb2tlPSIjZDYzMzZjIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1kYXNoYXJyYXk9IjE0IDgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMTUwKSBzY2FsZSgxLjEgMS4xKSI+PHBhdGggZD0iTTAgMCBMLTUgNDAgTC0zIDgyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMCIgY3k9Ijg0IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEw5IDM2IEwxMCA4MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjEzIiBjeT0iODQiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDAgLTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMmI4ODYiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMCAtNTAgTC0zNSAtNTUgTC02MiAtNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTYyIiBjeT0iLTYyIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTAgLTUwIEwzNSAtNDUgTDYyIC00MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI2MiIgY3k9Ii00MCIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjAuMCIgY3k9Ii03Mi4wIiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMTQuNyAtNzUuMCBBMTUgMTUgMCAwIDEgMTQuNyAtNzUuMCBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iLTUuMCIgY3k9Ii03MC4wIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1LjAiIGN5PSItNzAuMCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS00LjAgLTY1LjAgUTAuMCAtNjEuMCA0LjAgLTY1LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48L3N2Zz4=",
+          "imageAlt": "Anak berjalan pelan mengikuti garis lurus di lantai"
+        },
+        {
+          "q": "Permainan lompat tali dapat dilakukan secara ....",
+          "options": [
+            "Beregu saja",
+            "Sendiri atau beregu",
+            "Berbaring"
+          ],
+          "answer": 1,
+          "hint": "B. Sendiri atau beregu",
+          "explanation": "Jawaban yang tepat adalah Sendiri atau beregu. Lompat tali dapat dimainkan sendiri maupun beregu secara bergantian."
+        },
+        {
+          "q": "Perhatikan gambar! Cara melakukan permainan pada gambar adalah ....",
+          "options": [
+            "Melompati tali",
+            "Menarik tali",
+            "Mengikat tali"
+          ],
+          "answer": 0,
+          "hint": "A. Melompati tali",
+          "explanation": "Jawaban yang tepat adalah Melompati tali. Pada gambar, satu anak melompati tali yang dipegang oleh dua temannya.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxwYXRoIGQ9Ik05NSAyMzIgUTIwMCAzMzIgMzA1IDIzMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzkyYTJhIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwIDE1MCkgc2NhbGUoMSAxKSI+PHBhdGggZD0iTTAgMCBMLTggNDAgTC0xMCA4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii03IiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDggNDAgTDEwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTMiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMMCAtNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y1OWYwMCIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0wIC01MCBMMjUgLTQwIEw1MiAtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iNTIiIGN5PSItMzAiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIwLjAiIGN5PSItNzIuMCIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTE0LjcgLTc1LjAgQTE1IDE1IDAgMCAxIDE0LjcgLTc1LjAgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9Ii0yLjAiIGN5PSItNzAuMCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iOC4wIiBjeT0iLTcwLjAiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tMS4wIC02NS4wIFEzLjAgLTYxLjAgNy4wIC02NS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNhMzMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMwIDE1MCkgc2NhbGUoMSAxKSI+PHBhdGggZD0iTTAgMCBMLTggNDAgTC0xMCA4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii03IiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDggNDAgTDEwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTMiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMMCAtNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JlNGJkYiIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0wIC01MCBMLTI1IC00MCBMLTUyIC0zMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItNTIiIGN5PSItMzAiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIwLjAiIGN5PSItNzIuMCIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTE0LjcgLTc1LjAgQTE1IDE1IDAgMCAxIDE0LjcgLTc1LjAgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9Ii04LjAiIGN5PSItNzAuMCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMi4wIiBjeT0iLTcwLjAiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNy4wIC02NS4wIFEtMy4wIC02MS4wIDEuMCAtNjUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxMzgpIHNjYWxlKDEuMDUgMS4wNSkiPjxwYXRoIGQ9Ik0wIDAgTC0xMCAzMiBMLTI0IDQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTIxIiBjeT0iNTAiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDEwIDMyIEwyNCA0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjI3IiBjeT0iNTAiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDAgLTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxYzdlZDYiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMCAtNTAgTC0zMCAtNjUgTC00MiAtOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTQyIiBjeT0iLTkyIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTAgLTUwIEwzMCAtNjUgTDQyIC05MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI0MiIgY3k9Ii05MiIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjAuMCIgY3k9Ii03Mi4wIiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMTQuNyAtNzUuMCBBMTUgMTUgMCAwIDEgMTQuNyAtNzUuMCBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iLTUuMCIgY3k9Ii03MC4wIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1LjAiIGN5PSItNzAuMCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS00LjAgLTY1LjAgUTAuMCAtNjEuMCA0LjAgLTY1LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48L3N2Zz4=",
+          "imageAlt": "Dua anak memegang ujung tali dan satu anak melompat di tengah"
+        },
+        {
+          "q": "Perhatikan gambar! Nama alat olahraga yang ditunjukkan pada gambar adalah ....",
+          "options": [
+            "Ban bekas",
+            "Simpai",
+            "Matras"
+          ],
+          "answer": 1,
+          "hint": "B. Simpai",
+          "explanation": "Jawaban yang tepat adalah Simpai. Alat berbentuk lingkaran dari rotan atau plastik disebut simpai.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmMWVjZGYiLz48cmVjdCB5PSIxOTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTEwIiBmaWxsPSIjZDliMzgyIi8+PHBhdGggZD0iTTAgMTkwIEg0MDAiIHN0cm9rZT0iI2I5OGQ1YSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGVsbGlwc2UgY3g9IjYwIiBjeT0iMjM1IiByeD0iMzAiIHJ5PSIxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTg1OTBjIiBzdHJva2Utd2lkdGg9IjciLz48ZWxsaXBzZSBjeD0iNjAiIGN5PSIyMzMiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIuNiIvPjxlbGxpcHNlIGN4PSIxMzAiIGN5PSIyMzUiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxYzdlZDYiIHN0cm9rZS13aWR0aD0iNyIvPjxlbGxpcHNlIGN4PSIxMzAiIGN5PSIyMzMiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIuNiIvPjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIyMzUiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyZjllNDQiIHN0cm9rZS13aWR0aD0iNyIvPjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIyMzMiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIuNiIvPjxlbGxpcHNlIGN4PSIyNzAiIGN5PSIyMzUiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMDhjMDAiIHN0cm9rZS13aWR0aD0iNyIvPjxlbGxpcHNlIGN4PSIyNzAiIGN5PSIyMzMiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIuNiIvPjxlbGxpcHNlIGN4PSIzNDAiIGN5PSIyMzUiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNhZTNlYzkiIHN0cm9rZS13aWR0aD0iNyIvPjxlbGxpcHNlIGN4PSIzNDAiIGN5PSIyMzMiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIuNiIvPjwvc3ZnPg==",
+          "imageAlt": "Beberapa simpai (gelang rotan) diletakkan berjejer di lantai"
+        },
+        {
+          "q": "Dalam permainan kelinci dan wortel, bola diibaratkan sebagai ....",
+          "options": [
+            "Batu",
+            "Daun",
+            "Wortel"
+          ],
+          "answer": 2,
+          "hint": "C. Wortel",
+          "explanation": "Jawaban yang tepat adalah Wortel. Dalam permainan ini, bola diibaratkan sebagai wortel yang diperebutkan kelinci."
+        },
+        {
+          "q": "Permainan bola ketawa dilakukan dengan bergerak mengikuti ....",
+          "options": [
+            "Irama musik",
+            "Peluit wasit saja",
+            "Arah angin"
+          ],
+          "answer": 0,
+          "hint": "A. Irama musik",
+          "explanation": "Jawaban yang tepat adalah Irama musik. Dalam bola ketawa, pemain bergerak dan berhenti mengikuti irama musik."
+        },
+        {
+          "q": "Saat bermain gunting batu kertas, batu akan menang melawan ....",
+          "options": [
+            "Kertas",
+            "Gunting",
+            "Batu"
+          ],
+          "answer": 1,
+          "hint": "B. Gunting",
+          "explanation": "Jawaban yang tepat adalah Gunting. Batu menang melawan gunting karena batu dapat menumpulkan gunting."
+        },
+        {
+          "q": "Kertas akan menang melawan ....",
+          "options": [
+            "Gunting",
+            "Kertas",
+            "Batu"
+          ],
+          "answer": 2,
+          "hint": "C. Batu",
+          "explanation": "Jawaban yang tepat adalah Batu. Kertas menang melawan batu karena kertas dapat membungkus batu."
+        },
+        {
+          "q": "Perhatikan gambar! Gerakan seperti pada gambar melatih ....",
+          "options": [
+            "Kecepatan",
+            "Keseimbangan",
+            "Kelenturan"
+          ],
+          "answer": 2,
+          "hint": "C. Kelenturan",
+          "explanation": "Jawaban yang tepat adalah Kelenturan. Membungkukkan badan hingga kepala mendekati lutut melatih kelenturan otot.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmMWVjZGYiLz48cmVjdCB5PSIxOTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTEwIiBmaWxsPSIjZDliMzgyIi8+PHBhdGggZD0iTTAgMTkwIEg0MDAiIHN0cm9rZT0iI2I5OGQ1YSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMzAiIHk9IjIyOCIgd2lkdGg9IjM0MCIgaGVpZ2h0PSIzMCIgcng9IjgiIGZpbGw9IiMxOTcxYzIiLz48cmVjdCB4PSIzMCIgeT0iMjI4IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjkiIHJ4PSI0IiBmaWxsPSIjNGRhYmY3Ii8+PHBhdGggZD0iTTEzMCAyMjIgTDIxMCAyMjIgTDI4NSAyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSIyODgiIGN5PSIyMjQiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0xMzAgMjIyIEwyMDAgMTkwIiBmaWxsPSJub25lIiBzdHJva2U9IiNlODU5MGMiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMjAwIDE5MCBMMjQwIDIwNSBMMjc4IDIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSIyNzgiIGN5PSIyMjIiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIyMzIiIGN5PSIxNzgiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTIxNy4zIDE3NSBBMTUgMTUgMCAwIDEgMjQ2LjcgMTc1IFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSIyMzIiIGN5PSIxODAiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjI0MiIgY3k9IjE4MCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTIzMyAxODUgUTIzNyAxODkgMjQxIDE4NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+",
+          "imageAlt": "Anak duduk di atas matras lalu membungkukkan badan hingga kepala mendekati lutut"
+        },
+        {
+          "q": "Perhatikan gambar! Alat yang aman digunakan untuk latihan lantai seperti berguling atau sikap kobra adalah ....",
+          "options": [
+            "Batu",
+            "Matras",
+            "Simpai"
+          ],
+          "answer": 1,
+          "hint": "B. Matras",
+          "explanation": "Jawaban yang tepat adalah Matras. Matras empuk dan aman sehingga cocok untuk latihan lantai.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmMWVjZGYiLz48cmVjdCB5PSIxOTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTEwIiBmaWxsPSIjZDliMzgyIi8+PHBhdGggZD0iTTAgMTkwIEg0MDAiIHN0cm9rZT0iI2I5OGQ1YSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBvbHlnb24gcG9pbnRzPSI3MCwyNTAgMzMwLDI1MCAzNjAsMjE1IDEwMCwyMTUiIGZpbGw9IiMyZjllNDQiLz48cG9seWdvbiBwb2ludHM9IjcwLDI1MCAzMzAsMjUwIDMzMCwyNjIgNzAsMjYyIiBmaWxsPSIjMjM3YTM1Ii8+PHBvbHlnb24gcG9pbnRzPSIzMzAsMjUwIDM2MCwyMTUgMzYwLDIyNyAzMzAsMjYyIiBmaWxsPSIjMWI1ZTJjIi8+PGxpbmUgeDE9IjIwMCIgeTE9IjIxNSIgeDI9IjIxNSIgeTI9IjI1MCIgc3Ryb2tlPSIjYjJmMmJiIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNSIvPjxlbGxpcHNlIGN4PSI5NSIgY3k9IjIwNSIgcng9IjE1IiByeT0iMjIiIGZpbGw9IiMyZjllNDQiIHN0cm9rZT0iIzFiNWUyYyIgc3Ryb2tlLXdpZHRoPSIzIi8+PGVsbGlwc2UgY3g9Ijk1IiBjeT0iMjA1IiByeD0iNiIgcnk9IjEwIiBmaWxsPSIjYjJmMmJiIi8+PHJlY3QgeD0iOTUiIHk9IjE4MyIgd2lkdGg9IjcwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjMmY5ZTQ0IiBvcGFjaXR5PSIwIi8+PC9zdmc+",
+          "imageAlt": "Matras olahraga gulung terhampar di lantai ruang olahraga"
+        },
+        {
+          "q": "Sikap kayang dimulai dengan posisi awal ....",
+          "options": [
+            "Tidur telentang",
+            "Berdiri tegak",
+            "Duduk bersila"
+          ],
+          "answer": 0,
+          "hint": "A. Tidur telentang",
+          "explanation": "Jawaban yang tepat adalah Tidur telentang. Sikap kayang dimulai dari tidur telentang, lalu tangan dan kaki menumpu lantai."
+        },
+        {
+          "q": "Perhatikan gambar! Bagian tubuh yang menumpu lantai saat melakukan sikap kayang adalah ....",
+          "options": [
+            "Kepala dan lutut",
+            "Tangan dan kaki",
+            "Siku dan punggung"
+          ],
+          "answer": 1,
+          "hint": "B. Tangan dan kaki",
+          "explanation": "Jawaban yang tepat adalah Tangan dan kaki. Pada sikap kayang, tangan dan kaki menumpu lantai sementara badan melengkung ke atas.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmMWVjZGYiLz48cmVjdCB5PSIxOTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTEwIiBmaWxsPSIjZDliMzgyIi8+PHBhdGggZD0iTTAgMTkwIEg0MDAiIHN0cm9rZT0iI2I5OGQ1YSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iNDAiIHk9IjIzNiIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIyNiIgcng9IjgiIGZpbGw9IiMxOTcxYzIiLz48cmVjdCB4PSI0MCIgeT0iMjM2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjNGRhYmY3Ii8+PHBhdGggZD0iTTI0OCAxNTIgTDI3OCAxOTAgTDI5MCAyMzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSIyOTQiIGN5PSIyMzQiIHJ4PSIxMCIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMTQwIDE3NiBRMTkwIDkyIDI0OCAxNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U4NTkwYyIgc3Ryb2tlLXdpZHRoPSIyNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE0MCAxNzYgTDEzMyAyMDUgTDEyOCAyMzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iMTI4IiBjeT0iMjMyIiByPSI2IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iMTA0IiBjeT0iMjA4IiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik04OS41IDIxMiBBMTUgMTUgMCAwIDAgMTE4LjUgMjEyIFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIyMDQiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjEwOCIgY3k9IjIwNCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMTA0IiBjeT0iMjA4IiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik04OS41IDIxMiBBMTUgMTUgMCAwIDAgMTE4LjUgMjEyIFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIyMDQiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjEwOCIgY3k9IjIwNCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PC9zdmc+",
+          "imageAlt": "Gerakan sikap kayang dengan tangan dan kaki menumpu di matras"
+        },
+        {
+          "q": "Perhatikan gambar! Gerakan pada gambar tersebut melatih ....",
+          "options": [
+            "Kekuatan lengan",
+            "Keseimbangan",
+            "Kecepatan lari"
+          ],
+          "answer": 1,
+          "hint": "B. Keseimbangan",
+          "explanation": "Jawaban yang tepat adalah Keseimbangan. Berdiri satu kaki dengan tangan direntangkan melatih keseimbangan.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNTApIHNjYWxlKDEuMyAxLjMpIj48cGF0aCBkPSJNMCAwIEwyIDQwIEwyIDgyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iNSIgY3k9Ijg0IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEwtMjIgMjggTC01OCA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii01NSIgY3k9IjQyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEw2IC01MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTg1OTBjIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTYgLTUwIEwzNiAtNTIgTDY2IC01OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI2NiIgY3k9Ii01OCIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik02IC01MCBMLTMwIC01MiBMLTYyIC01MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItNjIiIGN5PSItNTIiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSI4LjYyMTE5NDg1MzYwNTQ3MyIgY3k9Ii03MS44NDMyOTA0NDY3MTIyOSIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTYuMDc4ODA1MTQ2Mzk0NTI2IC03NC44NDMyOTA0NDY3MTIyOSBBMTUgMTUgMCAwIDEgMjMuMzIxMTk0ODUzNjA1NDczIC03NC44NDMyOTA0NDY3MTIyOSBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iNy42MjExOTQ4NTM2MDU0NzMiIGN5PSItNjkuODQzMjkwNDQ2NzEyMjkiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjE3LjYyMTE5NDg1MzYwNTQ3MyIgY3k9Ii02OS44NDMyOTA0NDY3MTIyOSIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTguNjIxMTk0ODUzNjA1NDczIC02NC44NDMyOTA0NDY3MTIyOSBRMTIuNjIxMTk0ODUzNjA1NDczIC02MC44NDMyOTA0NDY3MTIyOSAxNi42MjExOTQ4NTM2MDU0NzMgLTY0Ljg0MzI5MDQ0NjcxMjI5IiBmaWxsPSJub25lIiBzdHJva2U9IiNhMzMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PC9zdmc+",
+          "imageAlt": "Anak berdiri dengan satu kaki, kaki lain diangkat ke belakang dan kedua tangan direntangkan"
+        },
+        {
+          "q": "Dalam permainan bola tangan, pemain tidak diperbolehkan ....",
+          "options": [
+            "Mengoper bola",
+            "Berjalan sambil membawa bola tanpa memantulkan atau mengoper",
+            "Menjaga daerah"
+          ],
+          "answer": 1,
+          "hint": "B. Berjalan sambil membawa bola tanpa memantulkan atau mengoper",
+          "explanation": "Jawaban yang tepat adalah Berjalan sambil membawa bola tanpa memantulkan atau mengoper. Pemain tidak boleh berjalan sambil membawa bola tanpa memantulkan atau mengoper."
+        },
+        {
+          "q": "Perhatikan gambar! Kegiatan yang sedang dilakukan anak pada gambar adalah ....",
+          "options": [
+            "Menangkap bola",
+            "Menggiring bola",
+            "Melempar bola"
+          ],
+          "answer": 1,
+          "hint": "B. Menggiring bola",
+          "explanation": "Jawaban yang tepat adalah Menggiring bola. Anak pada gambar mengatur bola dengan kaki sambil berlari melewati kerucut, yaitu menggiring bola.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxwb2x5Z29uIHBvaW50cz0iNTAsMjM4IDM2LDI2OCA2NCwyNjgiIGZpbGw9IiNmZjkyMmIiIHN0cm9rZT0iI2Q5NDgwZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iNDEiIHk9IjI1MiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjUiIGZpbGw9IiNmZmYiLz48cG9seWdvbiBwb2ludHM9IjEyMCwyMzggMTA2LDI2OCAxMzQsMjY4IiBmaWxsPSIjZmY5MjJiIiBzdHJva2U9IiNkOTQ4MGYiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjExMSIgeT0iMjUyIiB3aWR0aD0iMTgiIGhlaWdodD0iNSIgZmlsbD0iI2ZmZiIvPjxwb2x5Z29uIHBvaW50cz0iMTkwLDIzOCAxNzYsMjY4IDIwNCwyNjgiIGZpbGw9IiNmZjkyMmIiIHN0cm9rZT0iI2Q5NDgwZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMTgxIiB5PSIyNTIiIHdpZHRoPSIxOCIgaGVpZ2h0PSI1IiBmaWxsPSIjZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU1IDE0NSkgc2NhbGUoMS4wNSAxLjA1KSI+PHBhdGggZD0iTTAgMCBMMjYgMzIgTDQ0IDcyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iNDciIGN5PSI3NCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMLTE0IDM2IEwtMzQgNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItMzEiIGN5PSI2NCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMMTAgLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiNlODU5MGMiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMTAgLTQ4IEwtMjYgLTM1IEwtMzggLTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0zOCIgY3k9Ii0xMiIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0xMCAtNDggTDMwIC01MCBMNDAgLTI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjQwIiBjeT0iLTI2IiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iMTQuNDg2OTkzNTkwNDY0MDI0IiBjeT0iLTY5LjUzNzU2OTIzNDIyNzMiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0wLjIxMzAwNjQwOTUzNTk3NDk0IC03Mi41Mzc1NjkyMzQyMjczIEExNSAxNSAwIDAgMSAyOS4xODY5OTM1OTA0NjQwMjQgLTcyLjUzNzU2OTIzNDIyNzMgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9IjE0LjQ4Njk5MzU5MDQ2NDAyNCIgY3k9Ii02Ny41Mzc1NjkyMzQyMjczIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIyNC40ODY5OTM1OTA0NjQwMjQiIGN5PSItNjcuNTM3NTY5MjM0MjI3MyIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTE1LjQ4Njk5MzU5MDQ2NDAyNCAtNjIuNTM3NTY5MjM0MjI3MzA2IFExOS40ODY5OTM1OTA0NjQwMjQgLTU4LjUzNzU2OTIzNDIyNzMwNiAyMy40ODY5OTM1OTA0NjQwMjQgLTYyLjUzNzU2OTIzNDIyNzMwNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxjaXJjbGUgY3g9IjMyOCIgY3k9IjI2MiIgcj0iMTIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTMyMC44IDI1OC40IEwzMjggMjUzLjYgTDMzNS4yIDI1OC40IEwzMzIuMiAyNjguNiBMMzIzLjggMjY4LjYgWiIgZmlsbD0iIzMzMyIvPjwvc3ZnPg==",
+          "imageAlt": "Anak menggiring bola sepak melewati beberapa kerucut di lapangan"
+        },
+        {
+          "q": "Bermain dengan sportif artinya bermain dengan ....",
+          "options": [
+            "Menaati aturan dan menerima hasil",
+            "Marah saat kalah",
+            "Mengejek teman"
+          ],
+          "answer": 0,
+          "hint": "A. Menaati aturan dan menerima hasil",
+          "explanation": "Jawaban yang tepat adalah Menaati aturan dan menerima hasil. Sportif berarti menaati aturan dan menerima menang atau kalah dengan lapang dada."
+        },
+        {
+          "q": "Permainan hijau hitam melatih tubuh untuk bergerak ....",
+          "options": [
+            "Lambat dan diam",
+            "Cepat dan lincah",
+            "Tidur dan rebahan"
+          ],
+          "answer": 1,
+          "hint": "B. Cepat dan lincah",
+          "explanation": "Jawaban yang tepat adalah Cepat dan lincah. Hijau hitam menuntut pemain bergerak cepat dan lincah menghindari lawan."
+        },
+        {
+          "q": "Perhatikan gambar! Permainan hijau hitam dilakukan dengan ....",
+          "options": [
+            "Satu orang",
+            "Dua regu",
+            "Empat regu"
+          ],
+          "answer": 1,
+          "hint": "B. Dua regu",
+          "explanation": "Jawaban yang tepat adalah Dua regu. Hijau hitam dimainkan oleh dua regu yang saling berhadapan.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxsaW5lIHgxPSIyMDAiIHkxPSIyMDUiIHgyPSIyMDAiIHkyPSIyOTAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtZGFzaGFycmF5PSIxMCA2Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAgMTgwKSBzY2FsZSgwLjc4IDAuNzgpIj48cGF0aCBkPSJNMCAwIEwxOCAzMCBMMzAgNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSIzMyIgY3k9IjY4IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEwtMTQgMzQgTC0yOCA2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii0yNSIgY3k9IjY4IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEwxMiAtNDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJmOWU0NCIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0xMiAtNDYgTC0xNCAtMjggTC0yNiAtMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTI2IiBjeT0iLTEwIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTEyIC00NiBMMzAgLTQwIEw0NCAtMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iNDQiIGN5PSItMjQiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIxNy41NTMyODE3MzcyMzQwNiIgY3k9Ii02Ny4yODc1Nzk5OTI3MzA1NyIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNMi44NTMyODE3MzcyMzQwNTk1IC03MC4yODc1Nzk5OTI3MzA1NyBBMTUgMTUgMCAwIDEgMzIuMjUzMjgxNzM3MjM0MDYgLTcwLjI4NzU3OTk5MjczMDU3IFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSIxNi41NTMyODE3MzcyMzQwNiIgY3k9Ii02NS4yODc1Nzk5OTI3MzA1NyIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjYuNTUzMjgxNzM3MjM0MDYiIGN5PSItNjUuMjg3NTc5OTkyNzMwNTciIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0xNy41NTMyODE3MzcyMzQwNiAtNjAuMjg3NTc5OTkyNzMwNTcgUTIxLjU1MzI4MTczNzIzNDA2IC01Ni4yODc1Nzk5OTI3MzA1NyAyNS41NTMyODE3MzcyMzQwNiAtNjAuMjg3NTc5OTkyNzMwNTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5NSAxODApIHNjYWxlKDAuNzggMC43OCkiPjxwYXRoIGQ9Ik0wIDAgTDE4IDMwIEwzMCA2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjMzIiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTC0xNCAzNCBMLTI4IDY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTI1IiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDEyIC00NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY5ZTQ0IiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTEyIC00NiBMLTE0IC0yOCBMLTI2IC0xMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMjYiIGN5PSItMTAiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNMTIgLTQ2IEwzMCAtNDAgTDQ0IC0yNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI0NCIgY3k9Ii0yNCIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjE3LjU1MzI4MTczNzIzNDA2IiBjeT0iLTY3LjI4NzU3OTk5MjczMDU3IiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0yLjg1MzI4MTczNzIzNDA1OTUgLTcwLjI4NzU3OTk5MjczMDU3IEExNSAxNSAwIDAgMSAzMi4yNTMyODE3MzcyMzQwNiAtNzAuMjg3NTc5OTkyNzMwNTcgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9IjE2LjU1MzI4MTczNzIzNDA2IiBjeT0iLTY1LjI4NzU3OTk5MjczMDU3IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIyNi41NTMyODE3MzcyMzQwNiIgY3k9Ii02NS4yODc1Nzk5OTI3MzA1NyIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTE3LjU1MzI4MTczNzIzNDA2IC02MC4yODc1Nzk5OTI3MzA1NyBRMjEuNTUzMjgxNzM3MjM0MDYgLTU2LjI4NzU3OTk5MjczMDU3IDI1LjU1MzI4MTczNzIzNDA2IC02MC4yODc1Nzk5OTI3MzA1NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCAxODApIHNjYWxlKDAuNzggMC43OCkiPjxwYXRoIGQ9Ik0wIDAgTDE4IDMwIEwzMCA2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjMzIiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTC0xNCAzNCBMLTI4IDY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTI1IiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDEyIC00NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY5ZTQ0IiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTEyIC00NiBMLTE0IC0yOCBMLTI2IC0xMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMjYiIGN5PSItMTAiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNMTIgLTQ2IEwzMCAtNDAgTDQ0IC0yNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI0NCIgY3k9Ii0yNCIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjE3LjU1MzI4MTczNzIzNDA2IiBjeT0iLTY3LjI4NzU3OTk5MjczMDU3IiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0yLjg1MzI4MTczNzIzNDA1OTUgLTcwLjI4NzU3OTk5MjczMDU3IEExNSAxNSAwIDAgMSAzMi4yNTMyODE3MzcyMzQwNiAtNzAuMjg3NTc5OTkyNzMwNTcgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9IjE2LjU1MzI4MTczNzIzNDA2IiBjeT0iLTY1LjI4NzU3OTk5MjczMDU3IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIyNi41NTMyODE3MzcyMzQwNiIgY3k9Ii02NS4yODc1Nzk5OTI3MzA1NyIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTE3LjU1MzI4MTczNzIzNDA2IC02MC4yODc1Nzk5OTI3MzA1NyBRMjEuNTUzMjgxNzM3MjM0MDYgLTU2LjI4NzU3OTk5MjczMDU3IDI1LjU1MzI4MTczNzIzNDA2IC02MC4yODc1Nzk5OTI3MzA1NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2MCAxODApIHNjYWxlKC0wLjc4IDAuNzgpIj48cGF0aCBkPSJNMCAwIEwxOCAzMCBMMzAgNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSIzMyIgY3k9IjY4IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEwtMTQgMzQgTC0yOCA2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii0yNSIgY3k9IjY4IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEwxMiAtNDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIxMjUyOSIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0xMiAtNDYgTC0xNCAtMjggTC0yNiAtMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTI2IiBjeT0iLTEwIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTEyIC00NiBMMzAgLTQwIEw0NCAtMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iNDQiIGN5PSItMjQiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIxNy41NTMyODE3MzcyMzQwNiIgY3k9Ii02Ny4yODc1Nzk5OTI3MzA1NyIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNMi44NTMyODE3MzcyMzQwNTk1IC03MC4yODc1Nzk5OTI3MzA1NyBBMTUgMTUgMCAwIDEgMzIuMjUzMjgxNzM3MjM0MDYgLTcwLjI4NzU3OTk5MjczMDU3IFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSIxNi41NTMyODE3MzcyMzQwNiIgY3k9Ii02NS4yODc1Nzk5OTI3MzA1NyIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjYuNTUzMjgxNzM3MjM0MDYiIGN5PSItNjUuMjg3NTc5OTkyNzMwNTciIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0xNy41NTMyODE3MzcyMzQwNiAtNjAuMjg3NTc5OTkyNzMwNTcgUTIxLjU1MzI4MTczNzIzNDA2IC01Ni4yODc1Nzk5OTI3MzA1NyAyNS41NTMyODE3MzcyMzQwNiAtNjAuMjg3NTc5OTkyNzMwNTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDUgMTgwKSBzY2FsZSgtMC43OCAwLjc4KSI+PHBhdGggZD0iTTAgMCBMMTggMzAgTDMwIDY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMzMiIGN5PSI2OCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMLTE0IDM0IEwtMjggNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItMjUiIGN5PSI2OCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMMTIgLTQ2IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTI1MjkiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMTIgLTQ2IEwtMTQgLTI4IEwtMjYgLTEwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0yNiIgY3k9Ii0xMCIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0xMiAtNDYgTDMwIC00MCBMNDQgLTI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjQ0IiBjeT0iLTI0IiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iMTcuNTUzMjgxNzM3MjM0MDYiIGN5PSItNjcuMjg3NTc5OTkyNzMwNTciIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTIuODUzMjgxNzM3MjM0MDU5NSAtNzAuMjg3NTc5OTkyNzMwNTcgQTE1IDE1IDAgMCAxIDMyLjI1MzI4MTczNzIzNDA2IC03MC4yODc1Nzk5OTI3MzA1NyBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iMTYuNTUzMjgxNzM3MjM0MDYiIGN5PSItNjUuMjg3NTc5OTkyNzMwNTciIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjI2LjU1MzI4MTczNzIzNDA2IiBjeT0iLTY1LjI4NzU3OTk5MjczMDU3IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMTcuNTUzMjgxNzM3MjM0MDYgLTYwLjI4NzU3OTk5MjczMDU3IFEyMS41NTMyODE3MzcyMzQwNiAtNTYuMjg3NTc5OTkyNzMwNTcgMjUuNTUzMjgxNzM3MjM0MDYgLTYwLjI4NzU3OTk5MjczMDU3IiBmaWxsPSJub25lIiBzdHJva2U9IiNhMzMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzUwIDE4MCkgc2NhbGUoLTAuNzggMC43OCkiPjxwYXRoIGQ9Ik0wIDAgTDE4IDMwIEwzMCA2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjMzIiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTC0xNCAzNCBMLTI4IDY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTI1IiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDEyIC00NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjEyNTI5IiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTEyIC00NiBMLTE0IC0yOCBMLTI2IC0xMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMjYiIGN5PSItMTAiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNMTIgLTQ2IEwzMCAtNDAgTDQ0IC0yNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI0NCIgY3k9Ii0yNCIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjE3LjU1MzI4MTczNzIzNDA2IiBjeT0iLTY3LjI4NzU3OTk5MjczMDU3IiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0yLjg1MzI4MTczNzIzNDA1OTUgLTcwLjI4NzU3OTk5MjczMDU3IEExNSAxNSAwIDAgMSAzMi4yNTMyODE3MzcyMzQwNiAtNzAuMjg3NTc5OTkyNzMwNTcgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9IjE2LjU1MzI4MTczNzIzNDA2IiBjeT0iLTY1LjI4NzU3OTk5MjczMDU3IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIyNi41NTMyODE3MzcyMzQwNiIgY3k9Ii02NS4yODc1Nzk5OTI3MzA1NyIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTE3LjU1MzI4MTczNzIzNDA2IC02MC4yODc1Nzk5OTI3MzA1NyBRMjEuNTUzMjgxNzM3MjM0MDYgLTU2LjI4NzU3OTk5MjczMDU3IDI1LjU1MzI4MTczNzIzNDA2IC02MC4yODc1Nzk5OTI3MzA1NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjwvc3ZnPg==",
+          "imageAlt": "Dua baris anak berhadapan di tengah lapangan siap berlari (hijau hitam)"
+        },
+        {
+          "q": "Sebelum melakukan olahraga, sebaiknya kita melakukan ....",
+          "options": [
+            "Pemanasan",
+            "Tidur siang",
+            "Makan banyak"
+          ],
+          "answer": 0,
+          "hint": "A. Pemanasan",
+          "explanation": "Jawaban yang tepat adalah Pemanasan. Pemanasan menyiapkan otot agar tidak mudah cedera saat berolahraga."
+        },
+        {
+          "q": "Perhatikan gambar! Gerakan menekuk satu kaki ke belakang melatih ....",
+          "options": [
+            "Kecepatan lari",
+            "Keseimbangan tubuh",
+            "Kekuatan jari"
+          ],
+          "answer": 1,
+          "hint": "B. Keseimbangan tubuh",
+          "explanation": "Jawaban yang tepat adalah Keseimbangan tubuh. Berdiri dengan satu kaki sambil memegang kaki yang ditekuk melatih keseimbangan tubuh.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNTApIHNjYWxlKDEuMyAxLjMpIj48cGF0aCBkPSJNMCAwIEwyIDQwIEwyIDgyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iNSIgY3k9Ijg0IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEwxMCAzMCBMLTggNjYgTC0yMCAzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii0xNyIgY3k9IjMyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEwwIC01MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTg1OTBjIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTAgLTUwIEwtMjYgLTE0IEwtMjAgMjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTIwIiBjeT0iMjgiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNMCAtNTAgTDI2IC0zMCBMNDYgLTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjQ2IiBjeT0iLTUwIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iMC4wIiBjeT0iLTcyLjAiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0xNC43IC03NS4wIEExNSAxNSAwIDAgMSAxNC43IC03NS4wIFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSItMS4wIiBjeT0iLTcwLjAiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjkuMCIgY3k9Ii03MC4wIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMC4wIC02NS4wIFE0LjAgLTYxLjAgOC4wIC02NS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNhMzMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PC9zdmc+",
+          "imageAlt": "Anak berdiri satu kaki sambil memegang pergelangan kaki yang ditekuk ke belakang"
+        },
+        {
+          "q": "Manfaat latihan kelenturan bagi tubuh adalah membuat tubuh ....",
+          "options": [
+            "Mudah kaku",
+            "Tidak kaku",
+            "Cepat lelah"
+          ],
+          "answer": 1,
+          "hint": "B. Tidak kaku",
+          "explanation": "Jawaban yang tepat adalah Tidak kaku. Latihan kelenturan membuat tubuh tidak kaku dan mudah bergerak."
+        },
+        {
+          "q": "Gerak berjalan jinjit pada permainan petualang cilik melatih ....",
+          "options": [
+            "Keseimbangan tubuh",
+            "Lemparan jauh",
+            "Pukulan bola"
+          ],
+          "answer": 0,
+          "hint": "A. Keseimbangan tubuh",
+          "explanation": "Jawaban yang tepat adalah Keseimbangan tubuh. Berjalan jinjit membuat tubuh harus menjaga posisi sehingga melatih keseimbangan."
+        },
+        {
+          "q": "Dalam permainan menyusun warna beregu, setiap anak hanya boleh mengambil ....",
+          "options": [
+            "Tiga bola sekaligus",
+            "Satu bola",
+            "Semua bola"
+          ],
+          "answer": 1,
+          "hint": "B. Satu bola",
+          "explanation": "Jawaban yang tepat adalah Satu bola. Setiap anak hanya boleh mengambil satu bola agar permainan adil."
+        },
+        {
+          "q": "Sikap yang baik saat bermain bersama teman di sekolah adalah ....",
+          "options": [
+            "Rukun dan saling menghargai",
+            "Saling berebut marah-marah",
+            "Saling mengejek"
+          ],
+          "answer": 0,
+          "hint": "A. Rukun dan saling menghargai",
+          "explanation": "Jawaban yang tepat adalah Rukun dan saling menghargai. Rukun dan saling menghargai membuat suasana bermain nyaman dan menyenangkan."
+        },
+        {
+          "q": "Perhatikan gambar! Untuk mengangkat dada pada sikap kobra, bagian yang menekan lantai adalah ....",
+          "options": [
+            "Kedua kaki",
+            "Kedua tangan",
+            "Kepala"
+          ],
+          "answer": 1,
+          "hint": "B. Kedua tangan",
+          "explanation": "Jawaban yang tepat adalah Kedua tangan. Pada sikap kobra, kedua tangan menekan lantai untuk mengangkat dada.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmMWVjZGYiLz48cmVjdCB5PSIxOTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTEwIiBmaWxsPSIjZDliMzgyIi8+PHBhdGggZD0iTTAgMTkwIEg0MDAiIHN0cm9rZT0iI2I5OGQ1YSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMzAiIHk9IjIzMiIgd2lkdGg9IjM0MCIgaGVpZ2h0PSIyOCIgcng9IjgiIGZpbGw9IiMxOTcxYzIiLz48cmVjdCB4PSIzMCIgeT0iMjMyIiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjNGRhYmY3Ii8+PHBhdGggZD0iTTE2NSAyMTggTDExMCAyMjQgTDYyIDIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjY1IiBjeT0iMjI4IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMTY1IDIxOCBMMjQwIDE5NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTg1OTBjIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTI0MCAxOTYgTDI1MiAyMjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iMjUyIiBjeT0iMjI2IiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iMjY4IiBjeT0iMTcyIiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0yNTMuMyAxNjkgQTE1IDE1IDAgMCAxIDI4Mi43IDE2OSBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iMjY4IiBjeT0iMTc0IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIyNzgiIGN5PSIxNzQiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0yNjkgMTc5IFEyNzMgMTgzIDI3NyAxNzkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==",
+          "imageAlt": "Anak melakukan sikap kobra: dada terangkat dan telapak tangan menekan lantai"
+        },
+        {
+          "q": "Dalam permainan kelinci dan wortel, tugas penjaga adalah ....",
+          "options": [
+            "Menghalangi kelinci mengambil wortel",
+            "Membantu kelinci berlari",
+            "Menghitung skor"
+          ],
+          "answer": 0,
+          "hint": "A. Menghalangi kelinci mengambil wortel",
+          "explanation": "Jawaban yang tepat adalah Menghalangi kelinci mengambil wortel. Penjaga bertugas menghalangi kelinci agar tidak dapat mengambil wortel."
+        },
+        {
+          "q": "Pada permainan lompat tali beregu, jumlah pemegang tali umumnya ada ....",
+          "options": [
+            "Satu orang",
+            "Dua orang",
+            "Lima orang"
+          ],
+          "answer": 1,
+          "hint": "B. Dua orang",
+          "explanation": "Jawaban yang tepat adalah Dua orang. Tali dipegang oleh dua orang, satu di setiap ujung."
+        },
+        {
+          "q": "Perhatikan gambar! Jika pemain yang melompat menyentuh atau mengenai tali, maka yang harus dilakukan adalah ....",
+          "options": [
+            "Tetap melompat terus",
+            "Bergantian menjadi pemegang tali",
+            "Keluar dari lapangan"
+          ],
+          "answer": 1,
+          "hint": "B. Bergantian menjadi pemegang tali",
+          "explanation": "Jawaban yang tepat adalah Bergantian menjadi pemegang tali. Pemain yang mengenai tali bergantian menjadi pemegang tali.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxwYXRoIGQ9Ik05NSAyMzIgUTIwMCAyNzAgMzA1IDIzMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzkyYTJhIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwIDE1MCkgc2NhbGUoMSAxKSI+PHBhdGggZD0iTTAgMCBMLTggNDAgTC0xMCA4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii03IiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDggNDAgTDEwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTMiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMMCAtNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y1OWYwMCIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0wIC01MCBMMjUgLTQwIEw1MiAtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iNTIiIGN5PSItMzAiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIwLjAiIGN5PSItNzIuMCIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTE0LjcgLTc1LjAgQTE1IDE1IDAgMCAxIDE0LjcgLTc1LjAgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9Ii0yLjAiIGN5PSItNzAuMCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iOC4wIiBjeT0iLTcwLjAiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tMS4wIC02NS4wIFEzLjAgLTYxLjAgNy4wIC02NS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNhMzMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMwIDE1MCkgc2NhbGUoMSAxKSI+PHBhdGggZD0iTTAgMCBMLTggNDAgTC0xMCA4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii03IiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDggNDAgTDEwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTMiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMMCAtNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JlNGJkYiIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0wIC01MCBMLTI1IC00MCBMLTUyIC0zMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItNTIiIGN5PSItMzAiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIwLjAiIGN5PSItNzIuMCIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTE0LjcgLTc1LjAgQTE1IDE1IDAgMCAxIDE0LjcgLTc1LjAgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9Ii04LjAiIGN5PSItNzAuMCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMi4wIiBjeT0iLTcwLjAiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNy4wIC02NS4wIFEtMy4wIC02MS4wIDEuMCAtNjUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNTgpIHNjYWxlKDEuMDUgMS4wNSkiPjxwYXRoIGQ9Ik0wIDAgTC0xMCAzNSBMLTI0IDYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTIxIiBjeT0iNjQiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDEwIDM1IEwxOCA2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjIxIiBjeT0iNjQiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDAgLTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxYzdlZDYiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMCAtNTAgTC0zMCAtNjIgTC00NCAtODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTQ0IiBjeT0iLTgwIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTAgLTUwIEwzMCAtNjIgTDQ0IC04MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI0NCIgY3k9Ii04MCIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjAuMCIgY3k9Ii03Mi4wIiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMTQuNyAtNzUuMCBBMTUgMTUgMCAwIDEgMTQuNyAtNzUuMCBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iLTUuMCIgY3k9Ii03MC4wIiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1LjAiIGN5PSItNzAuMCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS00LjAgLTY1LjAgUTAuMCAtNjEuMCA0LjAgLTY1LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMzYgMjUwKSI+PHBhdGggZD0iTTAgLTEyIEwzIC00IEwxMiAtNCBMNSAyIEw4IDExIEwwIDUgTC04IDExIEwtNSAyIEwtMTIgLTQgTC0zIC00IFoiIGZpbGw9IiNmZmQ0M2IiIHN0cm9rZT0iI2U2NzcwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjx0ZXh0IHg9IjI2MiIgeT0iMjU4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNjOTJhMmEiPiE8L3RleHQ+PC9zdmc+",
+          "imageAlt": "Anak melompat melewati tali yang diayunkan oleh dua temannya; kaki menyentuh tali"
+        },
+        {
+          "q": "Sikap fair play dalam permainan ditunjukkan dengan cara ....",
+          "options": [
+            "Menyembunyikan bola",
+            "Tidak curang saat bermain",
+            "Menyalahkan teman"
+          ],
+          "answer": 1,
+          "hint": "B. Tidak curang saat bermain",
+          "explanation": "Jawaban yang tepat adalah Tidak curang saat bermain. Fair play berarti bermain jujur dan tidak curang."
+        },
+        {
+          "q": "Manfaat bermain gobak sodor secara beregu bagi kerja sama tim adalah ....",
+          "options": [
+            "Melatih saling bekerja sama",
+            "Membuat tim terpecah",
+            "Mengabaikan teman"
+          ],
+          "answer": 0,
+          "hint": "A. Melatih saling bekerja sama",
+          "explanation": "Jawaban yang tepat adalah Melatih saling bekerja sama. Bermain beregu membuat anggota tim saling bekerja sama untuk menjaga dan menyerang."
+        },
+        {
+          "q": "Perhatikan gambar! Gerakan melompat pada permainan gerak berantai melatih ....",
+          "options": [
+            "Kelenturan leher",
+            "Kekuatan otot kaki dan koordinasi",
+            "Keseimbangan duduk"
+          ],
+          "answer": 1,
+          "hint": "B. Kekuatan otot kaki dan koordinasi",
+          "explanation": "Jawaban yang tepat adalah Kekuatan otot kaki dan koordinasi. Melompat dari jongkok ke depan melatih kekuatan otot kaki dan koordinasi gerak.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxyZWN0IHg9IjE5MCIgeT0iMjQwIiB3aWR0aD0iOCIgaGVpZ2h0PSI0MCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMDUgMjI1IFExOTAgNzAgMzAwIDIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDYzMzZjIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNiIvPjxwb2x5Z29uIHBvaW50cz0iMzAwLDIxNSAyODgsMjA1IDI5MiwyMjIiIGZpbGw9IiNkNjMzNmMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5NSAxOTApIHNjYWxlKDAuODUgMC44NSkiPjxwYXRoIGQ9Ik0tMTQgMCBMMiAtNCBMMjggMTIgTDE0IDQwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NjhlOTYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTciIGN5PSI0MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTS0xNCAwIEwtMTAgLTI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNhZGI1YmQiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTEwIC0yNiBMMTggLTEwIEwzNCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjM0IiBjeT0iOCIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9Ii02LjY1NDc0MTk0NjQxMzI5NiIgY3k9Ii00Ny43NDQxNzczNDgzMTM1OCIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTIxLjM1NDc0MTk0NjQxMzI5NSAtNTAuNzQ0MTc3MzQ4MzEzNTggQTE1IDE1IDAgMCAxIDguMDQ1MjU4MDUzNTg2NzA0IC01MC43NDQxNzczNDgzMTM1OCBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iLTcuNjU0NzQxOTQ2NDEzMjk2IiBjeT0iLTQ1Ljc0NDE3NzM0ODMxMzU4IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIyLjM0NTI1ODA1MzU4NjcwNDIiIGN5PSItNDUuNzQ0MTc3MzQ4MzEzNTgiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tNi42NTQ3NDE5NDY0MTMyOTYgLTQwLjc0NDE3NzM0ODMxMzU4IFEtMi42NTQ3NDE5NDY0MTMyOTU4IC0zNi43NDQxNzczNDgzMTM1OCAxLjM0NTI1ODA1MzU4NjcwNDIgLTQwLjc0NDE3NzM0ODMxMzU4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhMzMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjMwIDEyNSkgc2NhbGUoMC45NSAwLjk1KSI+PHBhdGggZD0iTTAgMCBMMjQgMjggTDUyIDUyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iNTUiIGN5PSI1NCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMLTYgMzQgTC0yNCA2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii0yMSIgY3k9IjYyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEw4IC00OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTg1OTBjIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTggLTQ4IEwzNiAtNTggTDYyIC02NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI2MiIgY3k9Ii02NiIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik04IC00OCBMLTIwIC0zNCBMLTM2IC0xNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMzYiIGN5PSItMTQiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIxMS42MTY3Nzc3MjA3MTc4NiIgY3k9Ii02OS43MDA2NjYzMjQzMDcxNiIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTMuMDgzMjIyMjc5MjgyMTM5OCAtNzIuNzAwNjY2MzI0MzA3MTYgQTE1IDE1IDAgMCAxIDI2LjMxNjc3NzcyMDcxNzg2IC03Mi43MDA2NjYzMjQzMDcxNiBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iMTEuNjE2Nzc3NzIwNzE3ODYiIGN5PSItNjcuNzAwNjY2MzI0MzA3MTYiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjIxLjYxNjc3NzcyMDcxNzg2IiBjeT0iLTY3LjcwMDY2NjMyNDMwNzE2IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMTIuNjE2Nzc3NzIwNzE3ODYgLTYyLjcwMDY2NjMyNDMwNzE2NCBRMTYuNjE2Nzc3NzIwNzE3ODYgLTU4LjcwMDY2NjMyNDMwNzE2NCAyMC42MTY3Nzc3MjA3MTc4NiAtNjIuNzAwNjY2MzI0MzA3MTY0IiBmaWxsPSJub25lIiBzdHJva2U9IiNhMzMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PC9zdmc+",
+          "imageAlt": "Anak jongkok lalu melompat ke depan melewati tanda garis di lantai"
+        },
+        {
+          "q": "Mengapa kita perlu berlatih keseimbangan tubuh?",
+          "options": [
+            "Agar tubuh tidak mudah jatuh saat bergerak",
+            "Agar bisa berlari tanpa napas",
+            "Agar bola menjadi besar"
+          ],
+          "answer": 0,
+          "hint": "A. Agar tubuh tidak mudah jatuh saat bergerak",
+          "explanation": "Jawaban yang tepat adalah Agar tubuh tidak mudah jatuh saat bergerak. Keseimbangan melatih tubuh agar tidak mudah jatuh saat bergerak."
+        },
+        {
+          "q": "Dalam permainan bola tangan, saat teman berada di posisi kosong, tindakan yang tepat adalah ....",
+          "options": [
+            "Mengoper bola ke teman tersebut",
+            "Melempar bola keluar lapangan",
+            "Duduk diam"
+          ],
+          "answer": 0,
+          "hint": "A. Mengoper bola ke teman tersebut",
+          "explanation": "Jawaban yang tepat adalah Mengoper bola ke teman tersebut. Mengoper bola ke teman yang bebas membantu tim mendapat peluang mencetak gol."
+        },
+        {
+          "q": "Latihan peregangan dan kelenturan membantu tubuh terhindar dari ....",
+          "options": [
+            "Cedera otot",
+            "Rasa haus",
+            "Kemenangan"
+          ],
+          "answer": 0,
+          "hint": "A. Cedera otot",
+          "explanation": "Jawaban yang tepat adalah Cedera otot. Otot yang lentur tidak mudah tegang sehingga terhindar dari cedera otot."
+        },
+        {
+          "q": "Perhatikan gambar! Permainan estafet memindahkan bola melatih ....",
+          "options": [
+            "Kecepatan dan kerja sama",
+            "Tidur telentang",
+            "Diam mematung"
+          ],
+          "answer": 0,
+          "hint": "A. Kecepatan dan kerja sama",
+          "explanation": "Jawaban yang tepat adalah Kecepatan dan kerja sama. Estafet memindahkan bola melatih kecepatan dan kerja sama dalam kelompok.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSI1MCIgcj0iMjYiIGZpbGw9IiNmZmQ0M2IiLz48ZWxsaXBzZSBjeD0iOTAiIGN5PSI1NSIgcng9IjQwIiByeT0iMTQiIGZpbGw9IiNmZmYiLz48ZWxsaXBzZSBjeD0iMTE1IiBjeT0iNDgiIHJ4PSIyOCIgcnk9IjEyIiBmaWxsPSIjZmZmIi8+PHJlY3QgeT0iMjAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzhlZDE2ZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwIDE0OCkgc2NhbGUoMC41NSAwLjU1KSI+PHBhdGggZD0iTTAgMCBMMTQgMzIgTDI2IDY4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMjkiIGN5PSI3MCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMLTEyIDM0IEwtMjQgNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItMjEiIGN5PSI2OCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMOCAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U4NTkwYyIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik04IC00OCBMMzAgLTQwIEw0MiAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iNDIiIGN5PSItMjIiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOCAtNDggTC0xNCAtMzAgTC0yNiAtMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTI2IiBjeT0iLTEyIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iMTEuNjE2Nzc3NzIwNzE3ODYiIGN5PSItNjkuNzAwNjY2MzI0MzA3MTYiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0zLjA4MzIyMjI3OTI4MjEzOTggLTcyLjcwMDY2NjMyNDMwNzE2IEExNSAxNSAwIDAgMSAyNi4zMTY3Nzc3MjA3MTc4NiAtNzIuNzAwNjY2MzI0MzA3MTYgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9IjEwLjYxNjc3NzcyMDcxNzg2IiBjeT0iLTY3LjcwMDY2NjMyNDMwNzE2IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIyMC42MTY3Nzc3MjA3MTc4NiIgY3k9Ii02Ny43MDA2NjYzMjQzMDcxNiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTExLjYxNjc3NzcyMDcxNzg2IC02Mi43MDA2NjYzMjQzMDcxNjQgUTE1LjYxNjc3NzcyMDcxNzg2IC01OC43MDA2NjYzMjQzMDcxNjQgMTkuNjE2Nzc3NzIwNzE3ODYgLTYyLjcwMDY2NjMyNDMwNzE2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkwIDE0OCkgc2NhbGUoMC41NSAwLjU1KSI+PHBhdGggZD0iTTAgMCBMMTQgMzIgTDI2IDY4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMjkiIGN5PSI3MCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMLTEyIDM0IEwtMjQgNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItMjEiIGN5PSI2OCIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMCBMOCAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U4NTkwYyIgc3Ryb2tlLXdpZHRoPSIyMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik04IC00OCBMMzAgLTQwIEw0MiAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iNDIiIGN5PSItMjIiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOCAtNDggTC0xNCAtMzAgTC0yNiAtMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTI2IiBjeT0iLTEyIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iMTEuNjE2Nzc3NzIwNzE3ODYiIGN5PSItNjkuNzAwNjY2MzI0MzA3MTYiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0zLjA4MzIyMjI3OTI4MjEzOTggLTcyLjcwMDY2NjMyNDMwNzE2IEExNSAxNSAwIDAgMSAyNi4zMTY3Nzc3MjA3MTc4NiAtNzIuNzAwNjY2MzI0MzA3MTYgWiIgZmlsbD0iIzRlMzQyZSIvPjxjaXJjbGUgY3g9IjEwLjYxNjc3NzcyMDcxNzg2IiBjeT0iLTY3LjcwMDY2NjMyNDMwNzE2IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIyMC42MTY3Nzc3MjA3MTc4NiIgY3k9Ii02Ny43MDA2NjYzMjQzMDcxNiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTTExLjYxNjc3NzcyMDcxNzg2IC02Mi43MDA2NjYzMjQzMDcxNjQgUTE1LjYxNjc3NzcyMDcxNzg2IC01OC43MDA2NjYzMjQzMDcxNjQgMTkuNjE2Nzc3NzIwNzE3ODYgLTYyLjcwMDY2NjMyNDMwNzE2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTMzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCAxNDgpIHNjYWxlKDAuNTUgMC41NSkiPjxwYXRoIGQ9Ik0wIDAgTDE0IDMyIEwyNiA2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjI5IiBjeT0iNzAiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTC0xMiAzNCBMLTI0IDY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTIxIiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDggLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiNlODU5MGMiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNOCAtNDggTDMwIC00MCBMNDIgLTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjQyIiBjeT0iLTIyIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTggLTQ4IEwtMTQgLTMwIEwtMjYgLTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0yNiIgY3k9Ii0xMiIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjExLjYxNjc3NzcyMDcxNzg2IiBjeT0iLTY5LjcwMDY2NjMyNDMwNzE2IiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMy4wODMyMjIyNzkyODIxMzk4IC03Mi43MDA2NjYzMjQzMDcxNiBBMTUgMTUgMCAwIDEgMjYuMzE2Nzc3NzIwNzE3ODYgLTcyLjcwMDY2NjMyNDMwNzE2IFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSIxMC42MTY3Nzc3MjA3MTc4NiIgY3k9Ii02Ny43MDA2NjYzMjQzMDcxNiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjAuNjE2Nzc3NzIwNzE3ODYiIGN5PSItNjcuNzAwNjY2MzI0MzA3MTYiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0xMS42MTY3Nzc3MjA3MTc4NiAtNjIuNzAwNjY2MzI0MzA3MTY0IFExNS42MTY3Nzc3MjA3MTc4NiAtNTguNzAwNjY2MzI0MzA3MTY0IDE5LjYxNjc3NzcyMDcxNzg2IC02Mi43MDA2NjYzMjQzMDcxNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MCAyMzgpIHNjYWxlKDAuNTUgMC41NSkiPjxwYXRoIGQ9Ik0wIDAgTDE0IDMyIEwyNiA2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjI5IiBjeT0iNzAiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTC0xMiAzNCBMLTI0IDY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTIxIiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDggLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTcxYzIiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNOCAtNDggTDMwIC00MCBMNDIgLTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjQyIiBjeT0iLTIyIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTggLTQ4IEwtMTQgLTMwIEwtMjYgLTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0yNiIgY3k9Ii0xMiIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjExLjYxNjc3NzcyMDcxNzg2IiBjeT0iLTY5LjcwMDY2NjMyNDMwNzE2IiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMy4wODMyMjIyNzkyODIxMzk4IC03Mi43MDA2NjYzMjQzMDcxNiBBMTUgMTUgMCAwIDEgMjYuMzE2Nzc3NzIwNzE3ODYgLTcyLjcwMDY2NjMyNDMwNzE2IFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSIxMC42MTY3Nzc3MjA3MTc4NiIgY3k9Ii02Ny43MDA2NjYzMjQzMDcxNiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjAuNjE2Nzc3NzIwNzE3ODYiIGN5PSItNjcuNzAwNjY2MzI0MzA3MTYiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0xMS42MTY3Nzc3MjA3MTc4NiAtNjIuNzAwNjY2MzI0MzA3MTY0IFExNS42MTY3Nzc3MjA3MTc4NiAtNTguNzAwNjY2MzI0MzA3MTY0IDE5LjYxNjc3NzcyMDcxNzg2IC02Mi43MDA2NjYzMjQzMDcxNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5MCAyMzgpIHNjYWxlKDAuNTUgMC41NSkiPjxwYXRoIGQ9Ik0wIDAgTDE0IDMyIEwyNiA2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjI5IiBjeT0iNzAiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTC0xMiAzNCBMLTI0IDY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzYjViZGIiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTIxIiBjeT0iNjgiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDAgTDggLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTcxYzIiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNOCAtNDggTDMwIC00MCBMNDIgLTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjQyIiBjeT0iLTIyIiByPSI1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTggLTQ4IEwtMTQgLTMwIEwtMjYgLTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0yNiIgY3k9Ii0xMiIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9IjExLjYxNjc3NzcyMDcxNzg2IiBjeT0iLTY5LjcwMDY2NjMyNDMwNzE2IiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMy4wODMyMjIyNzkyODIxMzk4IC03Mi43MDA2NjYzMjQzMDcxNiBBMTUgMTUgMCAwIDEgMjYuMzE2Nzc3NzIwNzE3ODYgLTcyLjcwMDY2NjMyNDMwNzE2IFoiIGZpbGw9IiM0ZTM0MmUiLz48Y2lyY2xlIGN4PSIxMC42MTY3Nzc3MjA3MTc4NiIgY3k9Ii02Ny43MDA2NjYzMjQzMDcxNiIgcj0iMS44IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjAuNjE2Nzc3NzIwNzE3ODYiIGN5PSItNjcuNzAwNjY2MzI0MzA3MTYiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0xMS42MTY3Nzc3MjA3MTc4NiAtNjIuNzAwNjY2MzI0MzA3MTY0IFExNS42MTY3Nzc3MjA3MTc4NiAtNTguNzAwNjY2MzI0MzA3MTY0IDE5LjYxNjc3NzcyMDcxNzg2IC02Mi43MDA2NjYzMjQzMDcxNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EzMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDAgMjM4KSBzY2FsZSgwLjU1IDAuNTUpIj48cGF0aCBkPSJNMCAwIEwxNCAzMiBMMjYgNjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWJkYiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSIyOSIgY3k9IjcwIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEwtMTIgMzQgTC0yNCA2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I1YmRiIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii0yMSIgY3k9IjY4IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAwIEw4IC00OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTk3MWMyIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTggLTQ4IEwzMCAtNDAgTDQyIC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI0MiIgY3k9Ii0yMiIgcj0iNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik04IC00OCBMLTE0IC0zMCBMLTI2IC0xMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMjYiIGN5PSItMTIiIHI9IjUiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSIxMS42MTY3Nzc3MjA3MTc4NiIgY3k9Ii02OS43MDA2NjYzMjQzMDcxNiIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTMuMDgzMjIyMjc5MjgyMTM5OCAtNzIuNzAwNjY2MzI0MzA3MTYgQTE1IDE1IDAgMCAxIDI2LjMxNjc3NzcyMDcxNzg2IC03Mi43MDA2NjYzMjQzMDcxNiBaIiBmaWxsPSIjNGUzNDJlIi8+PGNpcmNsZSBjeD0iMTAuNjE2Nzc3NzIwNzE3ODYiIGN5PSItNjcuNzAwNjY2MzI0MzA3MTYiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjIwLjYxNjc3NzcyMDcxNzg2IiBjeT0iLTY3LjcwMDY2NjMyNDMwNzE2IiByPSIxLjgiIGZpbGw9IiMyMjIiLz48cGF0aCBkPSJNMTEuNjE2Nzc3NzIwNzE3ODYgLTYyLjcwMDY2NjMyNDMwNzE2NCBRMTUuNjE2Nzc3NzIwNzE3ODYgLTU4LjcwMDY2NjMyNDMwNzE2NCAxOS42MTY3Nzc3MjA3MTc4NiAtNjIuNzAwNjY2MzI0MzA3MTY0IiBmaWxsPSJub25lIiBzdHJva2U9IiNhMzMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PHBhdGggZD0iTTI5NiAxNzIgTDM0NCAxNzIgTDMzNyAyMDIgTDMwMyAyMDIgWiIgZmlsbD0iI2U4NTkwYyIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMzAwIDE4MiBIMzQwIE0zMDIgMTkyIEgzMzgiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIzMTMiIGN5PSIxNjgiIHI9IjkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTMwNy42IDE2NS4zIEwzMTMgMTYxLjcgTDMxOC40IDE2NS4zIEwzMTYuMTUgMTcyLjk1IEwzMDkuODUgMTcyLjk1IFoiIGZpbGw9IiMzMzMiLz48Y2lyY2xlIGN4PSIzMjgiIGN5PSIxNjciIHI9IjkiIGZpbGw9IiNmZmUwNjYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTMyMi42IDE2NC4zIEwzMjggMTYwLjcgTDMzMy40IDE2NC4zIEwzMzEuMTUgMTcxLjk1IEwzMjQuODUgMTcxLjk1IFoiIGZpbGw9IiMzMzMiLz48cGF0aCBkPSJNMjk2IDI1OCBMMzQ0IDI1OCBMMzM3IDI4OCBMMzAzIDI4OCBaIiBmaWxsPSIjMTk3MWMyIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0zMDAgMjY4IEgzNDAgTTMwMiAyNzggSDMzOCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjMxMyIgY3k9IjI1NCIgcj0iOSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMzA3LjYgMjUxLjMgTDMxMyAyNDcuNyBMMzE4LjQgMjUxLjMgTDMxNi4xNSAyNTguOTUgTDMwOS44NSAyNTguOTUgWiIgZmlsbD0iIzMzMyIvPjxjaXJjbGUgY3g9IjMyOCIgY3k9IjI1MyIgcj0iOSIgZmlsbD0iI2ZmZTA2NiIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMzIyLjYgMjUwLjMgTDMyOCAyNDYuNyBMMzMzLjQgMjUwLjMgTDMzMS4xNSAyNTcuOTUgTDMyNC44NSAyNTcuOTUgWiIgZmlsbD0iIzMzMyIvPjxjaXJjbGUgY3g9IjIwIiBjeT0iMTg4IiByPSI4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNS4yIDE4NS42IEwyMCAxODIuNCBMMjQuOCAxODUuNiBMMjIuOCAxOTIuNCBMMTcuMiAxOTIuNCBaIiBmaWxsPSIjMzMzIi8+PGNpcmNsZSBjeD0iMjAiIGN5PSIyNzgiIHI9IjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE1LjIgMjc1LjYgTDIwIDI3Mi40IEwyNC44IDI3NS42IEwyMi44IDI4Mi40IEwxNy4yIDI4Mi40IFoiIGZpbGw9IiMzMzMiLz48cGF0aCBkPSJNMTk1IDE2MCBIMjY1IE0xOTUgMjQ1IEgyNjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI1IDUiIGZpbGw9Im5vbmUiLz48cG9seWdvbiBwb2ludHM9IjI2NSwxNTUgMjc3LDE2MCAyNjUsMTY1IiBmaWxsPSIjMzMzIi8+PHBvbHlnb24gcG9pbnRzPSIyNjUsMjQwIDI3NywyNDUgMjY1LDI1MCIgZmlsbD0iIzMzMyIvPjwvc3ZnPg==",
+          "imageAlt": "Dua kelompok anak bermain adu cepat memindahkan bola ke keranjang"
+        },
+        {
+          "q": "Sikap yang baik ketika teman satu tim melakukan kesalahan saat bermain adalah ....",
+          "options": [
+            "Menertawakannya",
+            "Memberi semangat dan memperbaiki bersama",
+            "Meninggalkannya"
+          ],
+          "answer": 1,
+          "hint": "B. Memberi semangat dan memperbaiki bersama",
+          "explanation": "Jawaban yang tepat adalah Memberi semangat dan memperbaiki bersama. Memberi semangat dan memperbaiki bersama menunjukkan sikap setia kawan."
+        },
+        {
+          "q": "Saat bermain mencari harta karun, aturan menyebutkan setiap anak hanya boleh mengambil satu bola. Jika ada pemain mengambil dua bola sekaligus, sikap tersebut ....",
+          "options": [
+            "Melanggar aturan permainan",
+            "Sangat tepat dilakukan",
+            "Tidak berpengaruh pada hasil"
+          ],
+          "answer": 0,
+          "hint": "A. Melanggar aturan permainan",
+          "explanation": "Jawaban yang tepat adalah Melanggar aturan permainan. Mengambil dua bola melanggar aturan bahwa setiap anak hanya boleh mengambil satu bola."
+        },
+        {
+          "q": "Ketika melewati jalur sempit pada permainan petualang cilik, cara bergerak yang aman adalah ....",
+          "options": [
+            "Berlari kencang tanpa melihat jalan",
+            "Berjalan pelan dengan menjaga keseimbangan",
+            "Melompat sembarangan"
+          ],
+          "answer": 1,
+          "hint": "B. Berjalan pelan dengan menjaga keseimbangan",
+          "explanation": "Jawaban yang tepat adalah Berjalan pelan dengan menjaga keseimbangan. Berjalan pelan sambil menjaga keseimbangan membuat kita aman melewati jalur sempit."
+        },
+        {
+          "q": "Saat bermain bola ajaib dan bola yang dilempar jatuh ke tanah sebelum ditangkap, yang dilakukan kelompok adalah ....",
+          "options": [
+            "Mengikuti aturan permainan dengan sportif",
+            "Langsung pulang meninggalkan lapangan",
+            "Menyalahkan teman dan berdebat"
+          ],
+          "answer": 0,
+          "hint": "A. Mengikuti aturan permainan dengan sportif",
+          "explanation": "Jawaban yang tepat adalah Mengikuti aturan permainan dengan sportif. Kelompok mengikuti aturan permainan dengan sportif dan tidak menyalahkan teman."
+        },
+        {
+          "q": "Ketika teman satu kelompok kesulitan menjangkau bola karena hampir kehilangan keseimbangan, sikap kita sebaiknya ....",
+          "options": [
+            "Mengejek temannya yang hampir jatuh",
+            "Membiarkannya sendirian",
+            "Membantu dan mengingatkan cara menjaga keseimbangan"
+          ],
+          "answer": 2,
+          "hint": "C. Membantu dan mengingatkan cara menjaga keseimbangan",
+          "explanation": "Jawaban yang tepat adalah Membantu dan mengingatkan cara menjaga keseimbangan. Membantu dan mengingatkan teman adalah sikap peduli dan setia kawan."
+        },
+        {
+          "q": "Saat melakukan latihan keseimbangan dengan menekuk satu kaki ke belakang, cara agar tubuh tetap stabil adalah ....",
+          "options": [
+            "Menoleh ke kiri dan kanan terus-menerus",
+            "Menjaga pandangan ke depan dan menumpu kuat dengan kaki yang berdiri",
+            "Mengangkat kedua kaki sekaligus dari lantai"
+          ],
+          "answer": 1,
+          "hint": "B. Menjaga pandangan ke depan dan menumpu kuat dengan kaki yang berdiri",
+          "explanation": "Jawaban yang tepat adalah Menjaga pandangan ke depan dan menumpu kuat dengan kaki yang berdiri. Pandangan ke depan dan tumpuan kuat pada kaki yang berdiri membuat tubuh tetap stabil."
+        }
+      ],
+      "fill": []
     },
     {
       "id": "arab",
