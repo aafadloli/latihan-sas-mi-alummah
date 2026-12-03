@@ -5771,11 +5771,583 @@
       "status": "unavailable"
     },
     {
-      "id": "akidah",
+      "id": "akidah-akhlak",
       "name": "Akidah Akhlak",
-      "short": "AKIDAH",
+      "short": "Akidah Akhlak",
       "duration": 60,
-      "status": "unavailable"
+      "questions": [
+        {
+          "q": "Sifat wajib bagi Allah Swt. adalah sifat yang ....",
+          "options": [
+            "pasti ada pada zat Allah Swt.",
+            "mustahil dimiliki oleh Allah Swt.",
+            "mungkin ada dan mungkin tidak ada"
+          ],
+          "answer": 0,
+          "hint": "A. pasti ada pada zat Allah Swt.",
+          "explanation": "Jawaban yang tepat adalah pasti ada pada zat Allah Swt.. Sifat wajib pasti ada pada zat Allah Swt. dan tidak mungkin tidak ada."
+        },
+        {
+          "q": "Allah Swt. ada dengan sendirinya tanpa ada yang menciptakan. Hal ini menunjukkan sifat wajib Allah ....",
+          "options": [
+            "Qidam",
+            "Wujud",
+            "Baqa'"
+          ],
+          "answer": 1,
+          "hint": "B. Wujud",
+          "explanation": "Jawaban yang tepat adalah Wujud. Wujud artinya ada. Allah Swt. ada dengan sendirinya tanpa diciptakan."
+        },
+        {
+          "q": "Perhatikan gambar! Melihat keindahan alam ciptaan Allah Swt. mendorong kita meyakini bahwa Allah memiliki sifat ....",
+          "options": [
+            "Qudrat dan Iradat",
+            "Sam'un dan Bashirun",
+            "Wujud dan Baqa'"
+          ],
+          "answer": 2,
+          "hint": "C. Wujud dan Baqa'",
+          "explanation": "Jawaban yang tepat adalah Wujud dan Baqa'. Alam yang indah pasti ada yang menciptakan. Allah Swt. ada (Wujud) dan kekal (Baqa').",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiMxMDI1NWMiLz48cmVjdCB5PSIxMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTgwIiBmaWxsPSIjMTczNTczIiBvcGFjaXR5PSIuNSIvPjxwYXRoIGQ9Ik00MCAzNiBMNDEuMiAzOC44IEw0NCA0MCBMNDEuMiA0MS4yIEw0MCA0NCBMMzguOCA0MS4yIEwzNiA0MCBMMzguOCAzOC44IFoiIGZpbGw9IiNmZGU2OGEiLz48cGF0aCBkPSJNOTAgODcgTDkwLjkgODkuMSBMOTMgOTAgTDkwLjkgOTAuOSBMOTAgOTMgTDg5LjEgOTAuOSBMODcgOTAgTDg5LjEgODkuMSBaIiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTE0MCAyNSBMMTQxLjUgMjguNSBMMTQ1IDMwIEwxNDEuNSAzMS41IEwxNDAgMzUgTDEzOC41IDMxLjUgTDEzNSAzMCBMMTM4LjUgMjguNSBaIiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTIwMCA2NyBMMjAwLjkgNjkuMSBMMjAzIDcwIEwyMDAuOSA3MC45IEwyMDAgNzMgTDE5OS4xIDcwLjkgTDE5NyA3MCBMMTk5LjEgNjkuMSBaIiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTI1MCAyMSBMMjUxLjIgMjMuOCBMMjU0IDI1IEwyNTEuMiAyNi4yIEwyNTAgMjkgTDI0OC44IDI2LjIgTDI0NiAyNSBMMjQ4LjggMjMuOCBaIiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTYwIDEzNyBMNjAuOSAxMzkuMSBMNjMgMTQwIEw2MC45IDE0MC45IEw2MCAxNDMgTDU5LjEgMTQwLjkgTDU3IDE0MCBMNTkuMSAxMzkuMSBaIiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTE4MCAxMTYgTDE4MS4yIDExOC44IEwxODQgMTIwIEwxODEuMiAxMjEuMiBMMTgwIDEyNCBMMTc4LjggMTIxLjIgTDE3NiAxMjAgTDE3OC44IDExOC44IFoiIGZpbGw9IiNmZGU2OGEiLz48cGF0aCBkPSJNMzcwIDEwNyBMMzcwLjkgMTA5LjEgTDM3MyAxMTAgTDM3MC45IDExMC45IEwzNzAgMTEzIEwzNjkuMSAxMTAuOSBMMzY3IDExMCBMMzY5LjEgMTA5LjEgWiIgZmlsbD0iI2ZkZTY4YSIvPjxwYXRoIGQ9Ik0zMDAgMTI2IEwzMDEuMiAxMjguOCBMMzA0IDEzMCBMMzAxLjIgMTMxLjIgTDMwMCAxMzQgTDI5OC44IDEzMS4yIEwyOTYgMTMwIEwyOTguOCAxMjguOCBaIiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTIzMCAxNTcgTDIzMC45IDE1OS4xIEwyMzMgMTYwIEwyMzAuOSAxNjAuOSBMMjMwIDE2MyBMMjI5LjEgMTYwLjkgTDIyNyAxNjAgTDIyOS4xIDE1OS4xIFoiIGZpbGw9IiNmZGU2OGEiLz48cGF0aCBkPSJNMTIwIDE3MiBMMTIwLjkgMTc0LjEgTDEyMyAxNzUgTDEyMC45IDE3NS45IEwxMjAgMTc4IEwxMTkuMSAxNzUuOSBMMTE3IDE3NSBMMTE5LjEgMTc0LjEgWiIgZmlsbD0iI2ZkZTY4YSIvPjxwYXRoIGQ9Ik0yMCA5NyBMMjAuOSA5OS4xIEwyMyAxMDAgTDIwLjkgMTAwLjkgTDIwIDEwMyBMMTkuMSAxMDAuOSBMMTcgMTAwIEwxOS4xIDk5LjEgWiIgZmlsbD0iI2ZkZTY4YSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjY1IiByPSIzNCIgZmlsbD0iI2ZkZTY4YSIvPjxjaXJjbGUgY3g9IjM1MCIgY3k9IjU1IiByPSIzMCIgZmlsbD0iIzEwMjU1YyIvPjxlbGxpcHNlIGN4PSIxMjAiIGN5PSIzMDAiIHJ4PSIyNjAiIHJ5PSI3MCIgZmlsbD0iIzE0NTMyZCIvPjxlbGxpcHNlIGN4PSIzNDAiIGN5PSIzMTAiIHJ4PSIxOTAiIHJ5PSI2MCIgZmlsbD0iIzE2NjUzNCIvPjxyZWN0IHg9IjI5MCIgeT0iMjA1IiB3aWR0aD0iOSIgaGVpZ2h0PSI0MCIgZmlsbD0iIzViM2EyMSIvPjxjaXJjbGUgY3g9IjI5NCIgY3k9IjE5NSIgcj0iMjYiIGZpbGw9IiMxNTgwM2QiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTAgMTYwKSBzY2FsZSgxLjAgMS4wKSI+PHBhdGggZD0iTS01IDAgTC02IDQwIEwtNyA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii00IiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik01IDAgTDYgNDAgTDcgNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSIxMCIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAyIEwwIC00OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTZhMzRhIiBzdHJva2Utd2lkdGg9IjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iMCIgY3k9Ii03MCIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTEzIC03OCBMLTEyIC05MiBMMTIgLTkyIEwxMyAtNzggWiIgZmlsbD0iIzFmMWYxZiIvPjxyZWN0IHg9Ii0xNCIgeT0iLTgwIiB3aWR0aD0iMjgiIGhlaWdodD0iNCIgZmlsbD0iIzExMSIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTc0IiByPSIyLjQiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTc0IiByPSIyLjQiIGZpbGw9IiMyMjIiLz48ZWxsaXBzZSBjeD0iMCIgY3k9Ii02MyIgcng9IjMuMiIgcnk9IjQiIGZpbGw9IiM3YTJlMmUiLz48Y2lyY2xlIGN4PSItOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItNjYiIHI9IjIuNiIgZmlsbD0iI2Y1OWU5ZSIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNLTkgLTQ0IEwtMjAgLTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTIwIC0zMCBMLTI2IC00NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMjYiIGN5PSItNDYiIHI9IjQuMiIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik05IC00NCBMMjAgLTYyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMjAgLTYyIEwzMCAtODYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iMzAiIGN5PSItODYiIHI9IjQuMiIgZmlsbD0iI2YxYzI3ZCIvPjwvZz48L3N2Zz4=",
+          "imageAlt": "Anak muslim memandang langit malam yang penuh bintang dan bulan dengan takjub"
+        },
+        {
+          "q": "Sifat wajib Qidam artinya ....",
+          "options": [
+            "kekal",
+            "terdahulu",
+            "Maha Mendengar"
+          ],
+          "answer": 1,
+          "hint": "B. terdahulu",
+          "explanation": "Jawaban yang tepat adalah terdahulu. Qidam artinya terdahulu, yaitu Allah Swt. ada tanpa permulaan."
+        },
+        {
+          "q": "Lawannya dari sifat wajib Baqa' (kekal) adalah sifat mustahil Fana' yang artinya ....",
+          "options": [
+            "binasa atau rusak",
+            "tidak berkehendak",
+            "lemah"
+          ],
+          "answer": 0,
+          "hint": "A. binasa atau rusak",
+          "explanation": "Jawaban yang tepat adalah binasa atau rusak. Fana' artinya binasa atau rusak. Sifat ini mustahil bagi Allah Swt."
+        },
+        {
+          "q": "Allah Swt. Maha Berkehendak atas segala sesuatu. Sifat wajib Allah yang sesuai adalah ....",
+          "options": [
+            "Ilmun",
+            "Iradat",
+            "Hayatun"
+          ],
+          "answer": 1,
+          "hint": "B. Iradat",
+          "explanation": "Jawaban yang tepat adalah Iradat. Iradat artinya Maha Berkehendak."
+        },
+        {
+          "q": "Sifat wajib Qudrat menunjukkan bahwa Allah Swt. Maha ....",
+          "options": [
+            "Berkuasa",
+            "Melihat",
+            "Berbicara"
+          ],
+          "answer": 0,
+          "hint": "A. Berkuasa",
+          "explanation": "Jawaban yang tepat adalah Berkuasa. Qudrat artinya Maha Berkuasa atas segala sesuatu."
+        },
+        {
+          "q": "Allah Swt. mengetahui segala sesuatu, baik yang tampak maupun yang tersembunyi di dalam hati. Sifat wajib Allah tersebut adalah ....",
+          "options": [
+            "Kalamun",
+            "Ilmun",
+            "Qiyamuhu binafsihi"
+          ],
+          "answer": 1,
+          "hint": "B. Ilmun",
+          "explanation": "Jawaban yang tepat adalah Ilmun. Ilmun artinya Maha Mengetahui, termasuk yang tersembunyi di dalam hati."
+        },
+        {
+          "q": "Sifat wajib Hayatun bagi Allah Swt. artinya ....",
+          "options": [
+            "Maha Hidup",
+            "Maha Esa",
+            "Maha Berfirman"
+          ],
+          "answer": 0,
+          "hint": "A. Maha Hidup",
+          "explanation": "Jawaban yang tepat adalah Maha Hidup. Hayatun artinya Maha Hidup."
+        },
+        {
+          "q": "Perhatikan gambar! Walaupun diucapkan dengan suara pelan, Allah tetap mendengarnya karena Allah memiliki sifat wajib ....",
+          "options": [
+            "Kalamun",
+            "Sam'un",
+            "Qidam"
+          ],
+          "answer": 1,
+          "hint": "B. Sam'un",
+          "explanation": "Jawaban yang tepat adalah Sam'un. Sam'un artinya Maha Mendengar, bahkan doa yang diucapkan pelan.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmZWYzYzciLz48cmVjdCB5PSIyMjgiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzIiIGZpbGw9IiNiOTgxNGYiLz48bGluZSB4MT0iMCIgeTE9IjIyOCIgeDI9Ii0yMCIgeTI9IjMwMCIgc3Ryb2tlPSIjYTA2ZDNmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iNTAiIHkxPSIyMjgiIHgyPSIzMCIgeTI9IjMwMCIgc3Ryb2tlPSIjYTA2ZDNmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTAwIiB5MT0iMjI4IiB4Mj0iODAiIHkyPSIzMDAiIHN0cm9rZT0iI2EwNmQzZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE1MCIgeTE9IjIyOCIgeDI9IjEzMCIgeTI9IjMwMCIgc3Ryb2tlPSIjYTA2ZDNmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjAwIiB5MT0iMjI4IiB4Mj0iMTgwIiB5Mj0iMzAwIiBzdHJva2U9IiNhMDZkM2YiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyNTAiIHkxPSIyMjgiIHgyPSIyMzAiIHkyPSIzMDAiIHN0cm9rZT0iI2EwNmQzZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjMwMCIgeTE9IjIyOCIgeDI9IjI4MCIgeTI9IjMwMCIgc3Ryb2tlPSIjYTA2ZDNmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMzUwIiB5MT0iMjI4IiB4Mj0iMzMwIiB5Mj0iMzAwIiBzdHJva2U9IiNhMDZkM2YiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjI2MiIgeT0iNDAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTEwIiByeD0iNCIgZmlsbD0iIzFlM2E4YSIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjciLz48bGluZSB4MT0iMzEyIiB5MT0iNDAiIHgyPSIzMTIiIHkyPSIxNTAiIHN0cm9rZT0iIzkyNDAwZSIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGxpbmUgeDE9IjI2MiIgeTE9Ijk1IiB4Mj0iMzYyIiB5Mj0iOTUiIHN0cm9rZT0iIzkyNDAwZSIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTI4NSA1OCBMMjg2LjIgNjAuOCBMMjg5IDYyIEwyODYuMiA2My4yIEwyODUgNjYgTDI4My44IDYzLjIgTDI4MSA2MiBMMjgzLjggNjAuOCBaIiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTM0MCA2NyBMMzQwLjkgNjkuMSBMMzQzIDcwIEwzNDAuOSA3MC45IEwzNDAgNzMgTDMzOS4xIDcwLjkgTDMzNyA3MCBMMzM5LjEgNjkuMSBaIiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTI5MCAxMTcgTDI5MC45IDExOS4xIEwyOTMgMTIwIEwyOTAuOSAxMjAuOSBMMjkwIDEyMyBMMjg5LjEgMTIwLjkgTDI4NyAxMjAgTDI4OS4xIDExOS4xIFoiIGZpbGw9IiNmZGU2OGEiLz48Y2lyY2xlIGN4PSIzMzgiIGN5PSIxMjUiIHI9IjkiIGZpbGw9IiNmZGU2OGEiLz48cmVjdCB4PSIzMCIgeT0iMTkwIiB3aWR0aD0iNzAiIGhlaWdodD0iOCIgZmlsbD0iIzkyNDAwZSIvPjxyZWN0IHg9IjQwIiB5PSIxOTgiIHdpZHRoPSI4IiBoZWlnaHQ9IjQwIiBmaWxsPSIjOTI0MDBlIi8+PHJlY3QgeD0iODIiIHk9IjE5OCIgd2lkdGg9IjgiIGhlaWdodD0iNDAiIGZpbGw9IiM5MjQwMGUiLz48cmVjdCB4PSI2MiIgeT0iMTcwIiB3aWR0aD0iNiIgaGVpZ2h0PSIyMCIgZmlsbD0iIzQ3NTU2OSIvPjxwYXRoIGQ9Ik00OCAxNzIgTDgyIDE3MiBMNzQgMTQ4IEw1NiAxNDggWiIgZmlsbD0iI2ZiYmYyNCIvPjxlbGxpcHNlIGN4PSI2NSIgY3k9IjE3MiIgcng9IjYwIiByeT0iMTQiIGZpbGw9IiNmZGU2OGEiIG9wYWNpdHk9Ii4zNSIvPjxwYXRoIGQ9Ik0xMTggMjkwIEwyNjIgMjkwIEwyNTAgMjMyIEwxMzAgMjMyIFoiIGZpbGw9IiMxNTgwM2QiLz48cGF0aCBkPSJNMTMwIDI4MCBMMjUwIDI4MCBMMjQyIDI0MiBMMTM4IDI0MiBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNiYmY3ZDAiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0xOTAgMjc2IEwxOTAgMjQ2IE0xNzggMjYyIEwyMDIgMjYyIiBzdHJva2U9IiNiYmY3ZDAiIHN0cm9rZS13aWR0aD0iMyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5MCAxNjgpIHNjYWxlKDEuMCAxLjApIj48cGF0aCBkPSJNLTUgMCBMLTYgNDAgTC03IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTQiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTUgMCBMNiA0MCBMNyA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ0ZWQ4IiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjEwIiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDIgTDAgLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTcwIiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMTMgLTc4IEwtMTIgLTkyIEwxMiAtOTIgTDEzIC03OCBaIiBmaWxsPSIjMWYxZjFmIi8+PHJlY3QgeD0iLTE0IiB5PSItODAiIHdpZHRoPSIyOCIgaGVpZ2h0PSI0IiBmaWxsPSIjMTExIi8+PHBhdGggZD0iTS04IC03MiBRLTUgLTY5IC0yIC03MiBNMiAtNzIgUTUgLTY5IDggLTcyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSItOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItNjYiIHI9IjIuNiIgZmlsbD0iI2Y1OWU5ZSIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNLTMgLTY0IFEwIC02MSAzIC02NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2EyZTJlIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTS05IC00NCBMLTIyIC0zMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTS0yMiAtMzAgTC0xMiAtNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTEyIiBjeT0iLTUyIiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOSAtNDQgTDIyIC0zMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTIyIC0zMCBMMTIgLTUyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjEyIiBjeT0iLTUyIiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48L2c+PGVsbGlwc2UgY3g9IjEyMCIgY3k9Ijg4IiByeD0iMzQiIHJ5PSIyMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxNjUiIGN5PSIxMDgiIHI9IjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTc1IiBjeT0iMTE4IiByPSIzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjEwNSIgY3k9Ijg4IiByPSIzIiBmaWxsPSIjNjQ3NDhiIi8+PGNpcmNsZSBjeD0iMTIwIiBjeT0iODgiIHI9IjMiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSIxMzUiIGN5PSI4OCIgcj0iMyIgZmlsbD0iIzY0NzQ4YiIvPjwvc3ZnPg==",
+          "imageAlt": "Seorang anak berdoa pelan di atas sajadah di dalam kamar sendirian"
+        },
+        {
+          "q": "Sifat Bashirun artinya Allah Swt. Maha ....",
+          "options": [
+            "Melihat",
+            "Berkehendak",
+            "Berkuasa"
+          ],
+          "answer": 0,
+          "hint": "A. Melihat",
+          "explanation": "Jawaban yang tepat adalah Melihat. Bashirun artinya Maha Melihat."
+        },
+        {
+          "q": "Allah Swt. tidak membutuhkan bantuan makhluk-Nya untuk tetap ada. Ini menunjukkan sifat ....",
+          "options": [
+            "Wahdaniyat",
+            "Baqa'",
+            "Qiyamuhu binafsihi"
+          ],
+          "answer": 2,
+          "hint": "C. Qiyamuhu binafsihi",
+          "explanation": "Jawaban yang tepat adalah Qiyamuhu binafsihi. Qiyamuhu binafsihi artinya Allah berdiri sendiri dan tidak membutuhkan makhluk-Nya."
+        },
+        {
+          "q": "Sikap malas adalah enggan atau tidak mau ....",
+          "options": [
+            "bekerja atau berusaha",
+            "beristirahat setelah belajar",
+            "makan saat lapar"
+          ],
+          "answer": 0,
+          "hint": "A. bekerja atau berusaha",
+          "explanation": "Jawaban yang tepat adalah bekerja atau berusaha. Malas adalah enggan bekerja atau berusaha. Sifat ini tidak baik."
+        },
+        {
+          "q": "Perhatikan gambar! Perilaku pada gambar merupakan akibat dari sikap ....",
+          "options": [
+            "rajin dan disiplin",
+            "malas dan kurang disiplin",
+            "jujur dan pemberani"
+          ],
+          "answer": 1,
+          "hint": "B. malas dan kurang disiplin",
+          "explanation": "Jawaban yang tepat adalah malas dan kurang disiplin. Tidur larut malam karena bermain gawai membuat bangun kesiangan. Ini akibat sikap malas dan kurang disiplin.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjIwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiMxZTI5M2IiLz48cmVjdCB5PSIyMTUiIHdpZHRoPSIyMDAiIGhlaWdodD0iODUiIGZpbGw9IiMzYjJmMmYiLz48cmVjdCB4PSIxMzAiIHk9IjMwIiB3aWR0aD0iNTUiIGhlaWdodD0iNzAiIHJ4PSIzIiBmaWxsPSIjMGYxNzJhIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iNCIvPjxjaXJjbGUgY3g9IjE2NSIgY3k9IjU1IiByPSI5IiBmaWxsPSIjZmRlNjhhIi8+PHBhdGggZD0iTTE0MiA3NyBMMTQyLjkgNzkuMSBMMTQ1IDgwIEwxNDIuOSA4MC45IEwxNDIgODMgTDE0MS4xIDgwLjkgTDEzOSA4MCBMMTQxLjEgNzkuMSBaIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iMjgiIGZpbGw9IiNlMmU4ZjAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9Ijg0LjAiIHkxPSI2MC4wIiB4Mj0iODYuNSIgeTI9IjYwLjAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iODAuOCIgeTE9IjcyLjAiIHgyPSI4Mi45IiB5Mj0iNzMuMiIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSI3Mi4wIiB5MT0iODAuOCIgeDI9IjczLjIiIHkyPSI4Mi45IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjYwLjAiIHkxPSI4NC4wIiB4Mj0iNjAuMCIgeTI9Ijg2LjUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iNDguMCIgeTE9IjgwLjgiIHgyPSI0Ni44IiB5Mj0iODIuOSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSIzOS4yIiB5MT0iNzIuMCIgeDI9IjM3LjEiIHkyPSI3My4yIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjM2LjAiIHkxPSI2MC4wIiB4Mj0iMzMuNSIgeTI9IjYwLjAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iMzkuMiIgeTE9IjQ4LjAiIHgyPSIzNy4xIiB5Mj0iNDYuOCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSI0OC4wIiB5MT0iMzkuMiIgeDI9IjQ2LjciIHkyPSIzNy4xIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjYwLjAiIHkxPSIzNi4wIiB4Mj0iNjAuMCIgeTI9IjMzLjUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iNzIuMCIgeTE9IjM5LjIiIHgyPSI3My4yIiB5Mj0iMzcuMSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSI4MC44IiB5MT0iNDguMCIgeDI9IjgyLjkiIHkyPSI0Ni43IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjYwIiB5MT0iNjAiIHgyPSI1OC4yIiB5Mj0iNDYuMSIgc3Ryb2tlPSIjMTExIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSI2MCIgeTE9IjYwIiB4Mj0iMzkuMCIgeTI9IjYwLjAiIHN0cm9rZT0iIzExMSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSIyLjUiIGZpbGw9IiNkYzI2MjYiLz48cmVjdCB4PSIxNSIgeT0iMTcwIiB3aWR0aD0iMTcwIiBoZWlnaHQ9Ijc1IiByeD0iOCIgZmlsbD0iIzQ3NTU2OSIvPjxyZWN0IHg9IjE1IiB5PSIxNTAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxMTAiIHJ4PSI1IiBmaWxsPSIjMzM0MTU1Ii8+PHJlY3QgeD0iMTcxIiB5PSIxOTAiIHdpZHRoPSIxNCIgaGVpZ2h0PSI3MCIgcng9IjUiIGZpbGw9IiMzMzQxNTUiLz48cmVjdCB4PSIzMCIgeT0iMTYwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiNjYmQ1ZTEiLz48ZWxsaXBzZSBjeD0iNTUiIGN5PSIxNjAiIHJ4PSIyNiIgcnk9IjExIiBmaWxsPSIjZTJlOGYwIi8+PGNpcmNsZSBjeD0iNjIiIGN5PSIxNDYiIHI9IjE3IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTQ1IDE0MiBBMTcgMTcgMCAwIDEgNzkgMTQyIFE2NCAxMzIgNDUgMTQyIFoiIGZpbGw9IiMzYjJhMjAiLz48Y2lyY2xlIGN4PSI2MiIgY3k9IjE0OCIgcj0iMC4xIi8+PGVsbGlwc2UgY3g9IjczIiBjeT0iMTQ5IiByeD0iMy41IiByeT0iMi41IiBmaWxsPSIjMjIyIi8+PGVsbGlwc2UgY3g9Ijg1IiBjeT0iMTQ5IiByeD0iMCIgcnk9IjAiLz48cGF0aCBkPSJNNjYgMTU2IFE3MSAxNjAgNzYgMTU2IiBzdHJva2U9IiM3YTJlMmUiIHN0cm9rZS13aWR0aD0iMS44IiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTg1IDE3MiBRMTIwIDE1MCAxNzAgMTcyIEwxNzAgMjEwIEw4NSAyMTAgWiIgZmlsbD0iIzI1NjNlYiIvPjxwYXRoIGQ9Ik03MCAxNjggTDEwMCAxNjAiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI5MiIgeT0iMTI1IiB3aWR0aD0iMzQiIGhlaWdodD0iNDYiIHJ4PSI1IiBmaWxsPSIjMTExODI3IiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iMiIgdHJhbnNmb3JtPSJyb3RhdGUoMTQgMTA5IDE0OCkiLz48cmVjdCB4PSI5NiIgeT0iMTMwIiB3aWR0aD0iMjYiIGhlaWdodD0iMzYiIHJ4PSIzIiBmaWxsPSIjN2RkM2ZjIiB0cmFuc2Zvcm09InJvdGF0ZSgxNCAxMDkgMTQ4KSIvPjxwYXRoIGQ9Ik03NSAxMjggTDEyNSAxMTggTDEzNSAxNzUgTDg4IDE3NSBaIiBmaWxsPSIjN2RkM2ZjIiBvcGFjaXR5PSIuMTgiLz48dGV4dCB4PSIxMjUiIHk9IjIwNSIgZmlsbD0iIzkzYzVmZCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj5aeno8L3RleHQ+PHJlY3QgeD0iMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0iI2ZmZjdkNiIvPjxyZWN0IHg9IjIwMCIgeT0iMjI1IiB3aWR0aD0iMjAwIiBoZWlnaHQ9Ijc1IiBmaWxsPSIjYzlhNjZiIi8+PHJlY3QgeD0iMjE1IiB5PSIzMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjcwIiByeD0iMyIgZmlsbD0iI2JhZTZmZCIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSIyNTUiIGN5PSI1MiIgcj0iMTIiIGZpbGw9IiNmYmJmMjQiLz48Y2lyY2xlIGN4PSIzNDAiIGN5PSI2MCIgcj0iMjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjM2NC4wIiB5MT0iNjAuMCIgeDI9IjM2Ni41IiB5Mj0iNjAuMCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSIzNjAuOCIgeTE9IjcyLjAiIHgyPSIzNjIuOSIgeTI9IjczLjIiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iMzUyLjAiIHkxPSI4MC44IiB4Mj0iMzUzLjIiIHkyPSI4Mi45IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjM0MC4wIiB5MT0iODQuMCIgeDI9IjM0MC4wIiB5Mj0iODYuNSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSIzMjguMCIgeTE9IjgwLjgiIHgyPSIzMjYuOCIgeTI9IjgyLjkiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iMzE5LjIiIHkxPSI3Mi4wIiB4Mj0iMzE3LjEiIHkyPSI3My4yIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjMxNi4wIiB5MT0iNjAuMCIgeDI9IjMxMy41IiB5Mj0iNjAuMCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSIzMTkuMiIgeTE9IjQ4LjAiIHgyPSIzMTcuMSIgeTI9IjQ2LjgiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iMzI4LjAiIHkxPSIzOS4yIiB4Mj0iMzI2LjgiIHkyPSIzNy4xIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjM0MC4wIiB5MT0iMzYuMCIgeDI9IjM0MC4wIiB5Mj0iMzMuNSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxsaW5lIHgxPSIzNTIuMCIgeTE9IjM5LjIiIHgyPSIzNTMuMiIgeTI9IjM3LjEiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iMzYwLjgiIHkxPSI0OC4wIiB4Mj0iMzYyLjkiIHkyPSI0Ni43IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9IjM0MCIgeTE9IjYwIiB4Mj0iMzMxLjAiIHkyPSI3MC43IiBzdHJva2U9IiMxMTEiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjM0MCIgeTE9IjYwIiB4Mj0iMzU4LjIiIHkyPSI3MC41IiBzdHJva2U9IiMxMTEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMzQwIiBjeT0iNjAiIHI9IjIuNSIgZmlsbD0iI2RjMjYyNiIvPjxwYXRoIGQ9Ik0zMTggMzAgTDMyNiA0MCBNMzYyIDMwIEwzNTQgNDAiIHN0cm9rZT0iI2VmNDQ0NCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjQwIDE5MCBMMjcwIDE5MCBNMjMyIDIwNSBMMjcwIDIwNSBNMjQwIDIyMCBMMjcwIDIyMCIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCAxNjApIHNjYWxlKC0wLjk1IDAuOTUpIj48cmVjdCB4PSItMjQiIHk9Ii01MiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjMwIiByeD0iNSIgZmlsbD0iIzI1NjNlYiIvPjxwYXRoIGQ9Ik0tNCAwIEwtMjAgMzYgTC0zNCA3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGMyNjI2IiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9Ii0zMSIgY3k9Ijc0IiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNNCAwIEwxNiA0MCBMMjIgNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSIyNSIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAyIEwwIC00OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iMCIgY3k9Ii03MCIgcj0iMTUiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNLTE1IC03MiBBMTUgMTUgMCAwIDEgMTUgLTcyIFE2IC04MCAtMTUgLTcyIFoiIGZpbGw9IiMzYjJhMjAiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii03MiIgcj0iMS45IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii03MiIgcj0iMS45IiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS05IC03NyBMLTMgLTc1IE05IC03NyBMMyAtNzUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tNCAtNjIgUTAgLTY2IDQgLTYyIiBmaWxsPSJub25lIiBzdHJva2U9IiM3YTJlMmUiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNLTkgLTQ0IEwtMjYgLTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTI2IC0zMCBMLTM0IC00OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMzQiIGN5PSItNDgiIHI9IjQuMiIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik05IC00NCBMMjYgLTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMjYgLTUwIEwzNiAtMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iMzYiIGN5PSItMzYiIHI9IjQuMiIgZmlsbD0iI2YxYzI3ZCIvPjwvZz48cGF0aCBkPSJNMjk4IDEwNSBxLTMgNSAwIDggcTMgLTMgMCAtOCBaIiBmaWxsPSIjMzhiZGY4Ii8+PHBhdGggZD0iTTM0NSAxMTAgcS0zIDUgMCA4IHEzIC0zIDAgLTggWiIgZmlsbD0iIzM4YmRmOCIvPjxwYXRoIGQ9Ik0zNzUgMTQwIEwzOTggMTQwIE0zNzggMTU4IEwzOTggMTU4IE0zNzIgMTc2IEwzOTggMTc2IiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTAgMCkiLz48bGluZSB4MT0iMjAwIiB5MT0iMCIgeDI9IjIwMCIgeTI9IjMwMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4=",
+          "imageAlt": "Anak laki-laki bermain gawai larut malam, lalu bangun kesiangan dan terburu-buru ke sekolah"
+        },
+        {
+          "q": "Contoh sikap malas di rumah adalah ....",
+          "options": [
+            "merapikan tempat tidur setelah bangun",
+            "membantu ibu menyapu halaman yang kotor",
+            "menunda-nunda merapikan mainan hingga berserakan"
+          ],
+          "answer": 2,
+          "hint": "C. menunda-nunda merapikan mainan hingga berserakan",
+          "explanation": "Jawaban yang tepat adalah menunda-nunda merapikan mainan hingga berserakan. Menunda-nunda pekerjaan sampai berserakan adalah contoh sikap malas."
+        },
+        {
+          "q": "Cara yang paling tepat untuk menghindari sikap malas belajar adalah ....",
+          "options": [
+            "membuat jadwal belajar teratur dan berdoa memohon semangat",
+            "menyalin tugas teman tanpa membaca buku",
+            "belajar hanya saat dimarahi orang tua"
+          ],
+          "answer": 0,
+          "hint": "A. membuat jadwal belajar teratur dan berdoa memohon semangat",
+          "explanation": "Jawaban yang tepat adalah membuat jadwal belajar teratur dan berdoa memohon semangat. Jadwal belajar yang teratur dan doa membantu kita rajin belajar."
+        },
+        {
+          "q": "Berkata kasar termasuk perbuatan ....",
+          "options": [
+            "terpuji",
+            "tercela",
+            "sunnah"
+          ],
+          "answer": 1,
+          "hint": "B. tercela",
+          "explanation": "Jawaban yang tepat adalah tercela. Berkata kasar termasuk akhlak tercela yang harus dijauhi."
+        },
+        {
+          "q": "Perhatikan gambar! Sikap yang sebaiknya kita lakukan saat sedang marah agar tidak berkata kasar adalah ....",
+          "options": [
+            "membalas berteriak lebih keras",
+            "menarik napas, beristighfar, dan diam sejenak",
+            "mengejek balik lawan bicara"
+          ],
+          "answer": 1,
+          "hint": "B. menarik napas, beristighfar, dan diam sejenak",
+          "explanation": "Jawaban yang tepat adalah menarik napas, beristighfar, dan diam sejenak. Saat marah, kita menarik napas, beristighfar, dan diam sejenak agar tenang.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSI0NSIgcj0iMjQiIGZpbGw9IiNmZmQ0M2IiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4MCA1MCkgc2NhbGUoMSkiIGZpbGw9IiNmZmYiPjxlbGxpcHNlIGN4PSIwIiBjeT0iMCIgcng9IjQwIiByeT0iMTQiLz48ZWxsaXBzZSBjeD0iMjYiIGN5PSItNyIgcng9IjI4IiByeT0iMTIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjMwIDM1KSBzY2FsZSgwLjgpIiBmaWxsPSIjZmZmIj48ZWxsaXBzZSBjeD0iMCIgY3k9IjAiIHJ4PSI0MCIgcnk9IjE0Ii8+PGVsbGlwc2UgY3g9IjI2IiBjeT0iLTciIHJ4PSIyOCIgcnk9IjEyIi8+PC9nPjxyZWN0IHk9IjIzNSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI2NSIgZmlsbD0iIzhlZDE2ZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyNSAxNjApIHNjYWxlKDEuMCAxLjApIj48cGF0aCBkPSJNLTUgMCBMLTYgNDAgTC03IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTNhOGEiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTQiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTUgMCBMNiA0MCBMNyA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUzYThhIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjEwIiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDIgTDAgLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTcwIiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMTUgLTcyIEExNSAxNSAwIDAgMSAxNSAtNzIgUTYgLTgwIC0xNSAtNzIgWiIgZmlsbD0iIzNiMmEyMCIvPjxwYXRoIGQ9Ik0tOSAtNzggTC0yIC03NCBNOSAtNzggTDIgLTc0IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iLTYyIiByeD0iNSIgcnk9IjQuNSIgZmlsbD0iIzdhMmUyZSIvPjxyZWN0IHg9Ii0zLjUiIHk9Ii02NSIgd2lkdGg9IjciIGhlaWdodD0iMiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0tOSAtNDQgTC0xNiAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0tMTYgLTIyIEwtMTIgLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTEyIiBjeT0iLTYiIHI9IjQuMiIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik05IC00NCBMMzAgLTM4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNMzAgLTM4IEw1NCAtMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iNTQiIGN5PSItMzYiIHI9IjQuMiIgZmlsbD0iI2YxYzI3ZCIvPjwvZz48cGF0aCBkPSJNMTQ4IDkwIFExNjAgOTcgMTQ4IDEwNSBNMTU2IDg0IFExNzQgOTcgMTU2IDExMiBNMTY0IDc4IFExODggOTcgMTY0IDExOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZWY0NDQ0IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxnIHN0cm9rZT0iI2VmNDQ0NCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xMDAgNjIgTDEwOCA3MCBNMTA4IDYyIEwxMDAgNzAiLz48cGF0aCBkPSJNMTQ0IDYwIEwxMzYgNjgiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjgwIDE2MCkgc2NhbGUoLTEuMCAxLjApIj48cGF0aCBkPSJNLTUgMCBMLTYgNDAgTC03IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQxNTEiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTQiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTUgMCBMNiA0MCBMNyA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzc0MTUxIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjEwIiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDIgTDAgLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTcwIiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMTMgLTc4IEwtMTIgLTkyIEwxMiAtOTIgTDEzIC03OCBaIiBmaWxsPSIjMWYxZjFmIi8+PHJlY3QgeD0iLTE0IiB5PSItODAiIHdpZHRoPSIyOCIgaGVpZ2h0PSI0IiBmaWxsPSIjMTExIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tOSAtNzcgTC0zIC03NSBNOSAtNzcgTDMgLTc1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNLTQgLTYxIFEwIC02NiA0IC02MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2EyZTJlIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTS04IC02NiBxLTEgNCAwIDYiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNLTkgLTQ0IEwtMTUgLTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTE1IC0yMiBMLTEzIC02IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0xMyIgY3k9Ii02IiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOSAtNDQgTDE1IC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTZhMzRhIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTE1IC0yMiBMMTMgLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iMTMiIGN5PSItNiIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PC9nPjwvc3ZnPg==",
+          "imageAlt": "Dua anak berdebat, satu anak menunjuk dengan wajah marah dan berteriak"
+        },
+        {
+          "q": "Lisan atau mulut yang kita miliki sebaiknya digunakan untuk ....",
+          "options": [
+            "mencela teman",
+            "menyebarkan kabar bohong",
+            "berkata baik dan mengaji"
+          ],
+          "answer": 2,
+          "hint": "C. berkata baik dan mengaji",
+          "explanation": "Jawaban yang tepat adalah berkata baik dan mengaji. Lisan digunakan untuk hal baik seperti berkata baik dan mengaji."
+        },
+        {
+          "q": "Berbohong artinya mengatakan sesuatu yang ....",
+          "options": [
+            "tidak sesuai dengan kenyataan",
+            "sesuai kenyataan",
+            "sudah direncanakan"
+          ],
+          "answer": 0,
+          "hint": "A. tidak sesuai dengan kenyataan",
+          "explanation": "Jawaban yang tepat adalah tidak sesuai dengan kenyataan. Berbohong adalah mengatakan hal yang tidak sesuai dengan kenyataan."
+        },
+        {
+          "q": "Perhatikan gambar! Sikap anak pada gambar termasuk perbuatan ....",
+          "options": [
+            "jujur dan bertanggung jawab",
+            "berbohong dan melempar kesalahan",
+            "pemaaf dan rendah hati"
+          ],
+          "answer": 1,
+          "hint": "B. berbohong dan melempar kesalahan",
+          "explanation": "Jawaban yang tepat adalah berbohong dan melempar kesalahan. Anak itu menyalahkan kucing padahal ia sendiri yang memecahkan vas. Itu berbohong dan melempar kesalahan.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNmZmYxZGUiLz48cmVjdCB5PSIyMTUiIHdpZHRoPSI0MDAiIGhlaWdodD0iODUiIGZpbGw9IiNjNjhiNTkiLz48bGluZSB4MT0iMCIgeTE9IjIxNSIgeDI9Ii0yNSIgeTI9IjMwMCIgc3Ryb2tlPSIjYTk3MzNmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iNjAiIHkxPSIyMTUiIHgyPSIzNSIgeTI9IjMwMCIgc3Ryb2tlPSIjYTk3MzNmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTIwIiB5MT0iMjE1IiB4Mj0iOTUiIHkyPSIzMDAiIHN0cm9rZT0iI2E5NzMzZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjE4MCIgeTE9IjIxNSIgeDI9IjE1NSIgeTI9IjMwMCIgc3Ryb2tlPSIjYTk3MzNmIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMjQwIiB5MT0iMjE1IiB4Mj0iMjE1IiB5Mj0iMzAwIiBzdHJva2U9IiNhOTczM2YiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIzMDAiIHkxPSIyMTUiIHgyPSIyNzUiIHkyPSIzMDAiIHN0cm9rZT0iI2E5NzMzZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjM2MCIgeTE9IjIxNSIgeDI9IjMzNSIgeTI9IjMwMCIgc3Ryb2tlPSIjYTk3MzNmIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIyMTUiIHk9IjQwIiB3aWR0aD0iOTAiIGhlaWdodD0iODAiIHJ4PSIzIiBmaWxsPSIjYmFlNmZkIiBzdHJva2U9IiM5MjQwMGUiIHN0cm9rZS13aWR0aD0iNSIvPjxsaW5lIHgxPSIyNjAiIHkxPSI0MCIgeDI9IjI2MCIgeTI9IjEyMCIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIzMCIgeT0iNTAiIHdpZHRoPSI3MCIgaGVpZ2h0PSI1NSIgZmlsbD0iI2ZkZTY4YSIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI2NSIgY3k9Ijc4IiByPSIxMiIgZmlsbD0iIzg2ZWZhYyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk1IDE2MCkgc2NhbGUoMC44IDAuOCkiPjxwYXRoIGQ9Ik0tNSAwIEwtNiA0MCBMLTcgNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDE1MSIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItNCIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNNSAwIEw2IDQwIEw3IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQxNTEiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTAiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMiBMMCAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSIyNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjAiIGN5PSItNzAiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0xNSAtNzIgQTE1IDE1IDAgMCAxIDE1IC03MiBRNiAtODAgLTE1IC03MiBaIiBmaWxsPSIjM2IyYTIwIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxwYXRoIGQ9Ik0tOSAtNzcgTC0zIC03NSBNOSAtNzcgTDMgLTc1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNLTQgLTYyIFEwIC02NiA0IC02MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2EyZTJlIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTS05IC00NCBMLTE1IC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjU5ZTBiIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTS0xNSAtMjIgTC0xMyAtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMTMiIGN5PSItNiIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTkgLTQ0IEwxNSAtMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0xNSAtMjIgTDEzIC02IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjEzIiBjeT0iLTYiIHI9IjQuMiIgZmlsbD0iI2YxYzI3ZCIvPjwvZz48cmVjdCB4PSIyMCIgeT0iMTcwIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjcwIiByeD0iMTAiIGZpbGw9IiM3YzNhZWQiLz48cmVjdCB4PSIxMCIgeT0iMTkwIiB3aWR0aD0iMjgiIGhlaWdodD0iNTUiIHJ4PSI4IiBmaWxsPSIjNmQyOGQ5Ii8+PHJlY3QgeD0iMTUyIiB5PSIxOTAiIHdpZHRoPSIyOCIgaGVpZ2h0PSI1NSIgcng9IjgiIGZpbGw9IiM2ZDI4ZDkiLz48cmVjdCB4PSIzMCIgeT0iMjA1IiB3aWR0aD0iMTMwIiBoZWlnaHQ9IjM1IiByeD0iNiIgZmlsbD0iIzhiNWNmNiIvPjxjaXJjbGUgY3g9IjE3MiIgY3k9IjI2OCIgcj0iMTMiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzExMSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTE3MiAyNjAgTDE3OCAyNjUgTDE3NiAyNzIgTDE2OCAyNzIgTDE2NiAyNjUgWiIgZmlsbD0iIzExMSIvPjxwYXRoIGQ9Ik0yMjUgMjYyIEwyNDUgMjUyIEwyNTIgMjY2IEwyMzIgMjcyIFoiIGZpbGw9IiMzOGJkZjgiIHN0cm9rZT0iIzAzNjlhMSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTI1NSAyNzAgTDI3NSAyNjIgTDI4MCAyNzYgTDI2MiAyODAgWiIgZmlsbD0iIzdkZDNmYyIgc3Ryb2tlPSIjMDM2OWExIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjQwIDI3NiBMMjUyIDI3NCBMMjUwIDI4NCBMMjM4IDI4NCBaIiBmaWxsPSIjMzhiZGY4IiBzdHJva2U9IiMwMzY5YTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0yMTUgMjc1IEwyMjggMjcyIEwyMjYgMjgxIFoiIGZpbGw9IiM3ZGQzZmMiIHN0cm9rZT0iIzAzNjlhMSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGVsbGlwc2UgY3g9IjI0OCIgY3k9IjI4NiIgcng9IjMwIiByeT0iNSIgZmlsbD0iIzYwYTVmYSIgb3BhY2l0eT0iLjQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDUgMjMyKSI+PGVsbGlwc2UgY3g9IjAiIGN5PSIyMiIgcng9IjE3IiByeT0iMTUiIGZpbGw9IiNmOTczMTYiLz48Y2lyY2xlIGN4PSIwIiBjeT0iMiIgcj0iMTMiIGZpbGw9IiNmOTczMTYiLz48cGF0aCBkPSJNLTEyIC02IEwtMTAgLTIwIEwtMiAtMTAgWiBNMTIgLTYgTDEwIC0yMCBMMiAtMTAgWiIgZmlsbD0iI2Y5NzMxNiIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iMSIgcj0iMiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSIxIiByPSIyIiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS0yIDYgUTAgOCAyIDYiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNMTYgMjggUTM0IDI0IDMwIDgiIHN0cm9rZT0iI2Y5NzMxNiIgc3Ryb2tlLXdpZHRoPSI2IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzQwIDE2OCkgc2NhbGUoLTAuOTUgMC45NSkiPjxwYXRoIGQ9Ik0tMTMgLTYgTDEzIC02IEwxOSA2NiBMLTE5IDY2IFoiIGZpbGw9IiMxNGI4YTYiLz48cmVjdCB4PSItOSIgeT0iNjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiBmaWxsPSIjZjFjMjdkIi8+PHJlY3QgeD0iMyIgeT0iNjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiBmaWxsPSIjZjFjMjdkIi8+PGVsbGlwc2UgY3g9Ii03IiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxlbGxpcHNlIGN4PSI5IiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDIgTDAgLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNGI4YTYiIHN0cm9rZS13aWR0aD0iMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTIxIC02NiBRLTIyIC05MiAwIC05MiBRMjIgLTkyIDIxIC02NiBMMjQgLTM2IEwtMjQgLTM2IFoiIGZpbGw9IiMwZDk0ODgiLz48ZWxsaXBzZSBjeD0iMCIgY3k9Ii02OSIgcng9IjEzIiByeT0iMTQiIGZpbGw9IiNmMWMyN2QiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii03MiIgcj0iMi40IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii03MiIgcj0iMi40IiBmaWxsPSIjMjIyIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItNjMiIHJ4PSIzLjIiIHJ5PSI0IiBmaWxsPSIjN2EyZTJlIi8+PGNpcmNsZSBjeD0iLTkiIGN5PSItNjYiIHI9IjIuNiIgZmlsbD0iI2Y1OWU5ZSIgb3BhY2l0eT0iLjYiLz48Y2lyY2xlIGN4PSI5IiBjeT0iLTY2IiByPSIyLjYiIGZpbGw9IiNmNTllOWUiIG9wYWNpdHk9Ii42Ii8+PHBhdGggZD0iTS05IC00NCBMLTIwIC0yNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTRiOGE2IiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTS0yMCAtMjYgTC0xNCAtNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTY0IiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOSAtNDQgTDE4IC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTRiOGE2IiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTE4IC0yMiBMMTQgLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxYzI3ZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGNpcmNsZSBjeD0iMTQiIGN5PSItNiIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PC9nPjxlbGxpcHNlIGN4PSIxMzUiIGN5PSI3MCIgcng9IjM4IiByeT0iMjYiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTExMiA5MCBMMTAwIDEwOCBMMTI4IDk0IFoiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTExNCA4OSBMMTI4IDk0IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzNSA3Mikgc2NhbGUoLjkpIj48Y2lyY2xlIHI9IjE0IiBmaWxsPSIjZjk3MzE2Ii8+PHBhdGggZD0iTS0xMiAtNiBMLTEwIC0yMiBMLTIgLTExIFogTTEyIC02IEwxMCAtMjIgTDIgLTExIFoiIGZpbGw9IiNmOTczMTYiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii0yIiByPSIyIiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0yIiByPSIyIiBmaWxsPSIjMjIyIi8+PHBhdGggZD0iTS0zIDQgUTAgNyAzIDQiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48L2c+PC9zdmc+",
+          "imageAlt": "Vas bunga pecah di ruang tamu, anak bersembunyi di balik sofa dan menyalahkan kucing"
+        },
+        {
+          "q": "Jika kita melakukan kesalahan, sikap yang benar adalah ....",
+          "options": [
+            "mengarang cerita palsu",
+            "menyalahkan adik atau teman",
+            "mengakui kesalahan dan meminta maaf"
+          ],
+          "answer": 2,
+          "hint": "C. mengakui kesalahan dan meminta maaf",
+          "explanation": "Jawaban yang tepat adalah mengakui kesalahan dan meminta maaf. Jika bersalah, kita harus jujur mengakui kesalahan dan meminta maaf."
+        },
+        {
+          "q": "Perhatikan gambar! Sikap yang menunjukkan adab terhadap orang tua sebelum berangkat sekolah adalah ....",
+          "options": [
+            "mencium tangan dan berpamitan",
+            "berteriak meminta uang jajan",
+            "pergi langsung tanpa salam"
+          ],
+          "answer": 0,
+          "hint": "A. mencium tangan dan berpamitan",
+          "explanation": "Jawaban yang tepat adalah mencium tangan dan berpamitan. Mencium tangan dan berpamitan menunjukkan adab dan hormat kepada orang tua.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjQ1IiByPSIyNCIgZmlsbD0iI2ZmZDQzYiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1MCA0NSkgc2NhbGUoMSkiIGZpbGw9IiNmZmYiPjxlbGxpcHNlIGN4PSIwIiBjeT0iMCIgcng9IjQwIiByeT0iMTQiLz48ZWxsaXBzZSBjeD0iMjYiIGN5PSItNyIgcng9IjI4IiByeT0iMTIiLz48L2c+PHJlY3QgeT0iMjM4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjYyIiBmaWxsPSIjOGVkMTZmIi8+PHJlY3QgeT0iMjM4IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjNmRiNDUxIi8+PHJlY3QgeD0iMjAiIHk9Ijk1IiB3aWR0aD0iMzYwIiBoZWlnaHQ9IjE0NSIgZmlsbD0iI2ZkZTdjMyIvPjxwYXRoIGQ9Ik01IDEwMCBMMjAwIDI4IEwzOTUgMTAwIFoiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSIxNzAiIHk9IjE1MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjkwIiByeD0iNCIgZmlsbD0iIzkyNDAwZSIvPjxjaXJjbGUgY3g9IjIyMCIgY3k9IjE5OCIgcj0iMyIgZmlsbD0iI2ZkZTY4YSIvPjxyZWN0IHg9IjQ1IiB5PSIxMzAiIHdpZHRoPSI1NSIgaGVpZ2h0PSI1MCIgZmlsbD0iI2JhZTZmZCIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIzMDAiIHk9IjEzMCIgd2lkdGg9IjU1IiBoZWlnaHQ9IjUwIiBmaWxsPSIjYmFlNmZkIiBzdHJva2U9IiM5MjQwMGUiIHN0cm9rZS13aWR0aD0iNCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCAxNjYpIHNjYWxlKDEuMCAxLjApIj48cGF0aCBkPSJNLTUgMCBMLTYgNDAgTC03IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzciIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iLTQiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTUgMCBMNiA0MCBMNyA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWYyOTM3IiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGVsbGlwc2UgY3g9IjEwIiBjeT0iODIiIHJ4PSI5IiByeT0iNSIgZmlsbD0iIzM3NDc0ZiIvPjxwYXRoIGQ9Ik0wIDIgTDAgLTQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTcwIiByPSIxNSIgZmlsbD0iI2YxYzI3ZCIvPjxwYXRoIGQ9Ik0tMTMgLTc4IEwtMTIgLTkyIEwxMiAtOTIgTDEzIC03OCBaIiBmaWxsPSIjMWYxZjFmIi8+PHJlY3QgeD0iLTE0IiB5PSItODAiIHdpZHRoPSIyOCIgaGVpZ2h0PSI0IiBmaWxsPSIjMTExIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9Ii05IiBjeT0iLTY2IiByPSIyLjYiIGZpbGw9IiNmNTllOWUiIG9wYWNpdHk9Ii42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxwYXRoIGQ9Ik0tNSAtNjUgUTAgLTU5IDUgLTY1IiBmaWxsPSJub25lIiBzdHJva2U9IiM3YTJlMmUiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNLTkgLTQ0IEwtMTUgLTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTE1IC0yMiBMLTEzIC02IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0xMyIgY3k9Ii02IiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOSAtNDQgTDMyIC0zMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTMyIC0zMCBMNTYgLTI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjU2IiBjeT0iLTI0IiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDE4Nikgc2NhbGUoLTAuNyAwLjcpIj48cmVjdCB4PSItMjQiIHk9Ii01MiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjMwIiByeD0iNSIgZmlsbD0iI2Y1OWUwYiIvPjxwYXRoIGQ9Ik0tNSAwIEwtNiA0MCBMLTcgNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItNCIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNNSAwIEw2IDQwIEw3IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTAiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMiBMMCAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjAiIGN5PSItNzAiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0xNSAtNzIgQTE1IDE1IDAgMCAxIDE1IC03MiBRNiAtODAgLTE1IC03MiBaIiBmaWxsPSIjM2IyYTIwIi8+PHBhdGggZD0iTS04IC03MiBRLTUgLTc2IC0yIC03MiBNMiAtNzIgUTUgLTc2IDggLTcyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSItOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItNjYiIHI9IjIuNiIgZmlsbD0iI2Y1OWU5ZSIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNLTYgLTY2IFEwIC01NyA2IC02NiBaIiBmaWxsPSIjN2EyZTJlIi8+PHBhdGggZD0iTS05IC00NCBMLTE1IC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTS0xNSAtMjIgTC0xMyAtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMTMiIGN5PSItNiIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTkgLTQ0IEwzMCAtNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0zMCAtNTggTDUyIC02MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI1MiIgY3k9Ii02MiIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3NSAxNjYpIHNjYWxlKC0xLjAgMS4wKSI+PHBhdGggZD0iTS0xMyAtNiBMMTMgLTYgTDE5IDY2IEwtMTkgNjYgWiIgZmlsbD0iI2VjNDg5OSIvPjxyZWN0IHg9Ii05IiB5PSI2NCIgd2lkdGg9IjYiIGhlaWdodD0iMTYiIGZpbGw9IiNmMWMyN2QiLz48cmVjdCB4PSIzIiB5PSI2NCIgd2lkdGg9IjYiIGhlaWdodD0iMTYiIGZpbGw9IiNmMWMyN2QiLz48ZWxsaXBzZSBjeD0iLTciIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PGVsbGlwc2UgY3g9IjkiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMiBMMCAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2VjNDg5OSIgc3Ryb2tlLXdpZHRoPSIyNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0tMjEgLTY2IFEtMjIgLTkyIDAgLTkyIFEyMiAtOTIgMjEgLTY2IEwyNCAtMzYgTC0yNCAtMzYgWiIgZmlsbD0iI2RiMjc3NyIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iLTY5IiByeD0iMTMiIHJ5PSIxNCIgZmlsbD0iI2YxYzI3ZCIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTcyIiByPSIxLjkiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTcyIiByPSIxLjkiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSItOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItNjYiIHI9IjIuNiIgZmlsbD0iI2Y1OWU5ZSIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNLTUgLTY1IFEwIC01OSA1IC02NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2EyZTJlIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTS05IC00NCBMLTE1IC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZWM0ODk5IiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTS0xNSAtMjIgTC0xMyAtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMTMiIGN5PSItNiIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTkgLTQ0IEw0MCAtNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2VjNDg5OSIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik00MCAtNDAgTDY2IC0zNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI2NiIgY3k9Ii0zNiIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PC9nPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCA5NSkgc2NhbGUoMS4xKSIgZD0iTTAgNiBDLTE0IC00IC04IC0xNCAwIC03IEM4IC0xNCAxNCAtNCAwIDYgWiIgZmlsbD0iI2VmNDQ0NCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIzNSA4NSkgc2NhbGUoMC45KSIgZD0iTTAgNiBDLTE0IC00IC04IC0xNCAwIC03IEM4IC0xNCAxNCAtNCAwIDYgWiIgZmlsbD0iI2Y0NzJiNiIvPjwvc3ZnPg==",
+          "imageAlt": "Anak mencium tangan ayah dan ibunya sebelum berangkat sekolah sambil tersenyum"
+        },
+        {
+          "q": "Allah Swt. sangat sayang kepada anak yang .... kepada orang tua.",
+          "options": [
+            "durhaka",
+            "berbakti",
+            "membantah"
+          ],
+          "answer": 1,
+          "hint": "B. berbakti",
+          "explanation": "Jawaban yang tepat adalah berbakti. Anak yang berbakti kepada orang tua disayang oleh Allah Swt."
+        },
+        {
+          "q": "Perhatikan potongan Surah Al-Isra' ayat 23 berikut:\nوَبِالْوَالِدَيْنِ إِحْسَانًا\nPotongan ayat tersebut memerintahkan kita untuk berbuat baik kepada ....",
+          "options": [
+            "kedua orang tua",
+            "tetangga dekat",
+            "pedagang di pasar"
+          ],
+          "answer": 0,
+          "hint": "A. kedua orang tua",
+          "explanation": "Jawaban yang tepat adalah kedua orang tua. Kata Al-Walidain berarti kedua orang tua. Kita diperintahkan berbuat baik kepada keduanya."
+        },
+        {
+          "q": "Perhatikan gambar! Saat bertemu guru di sekolah atau di jalan, adab yang tepat adalah ....",
+          "options": [
+            "membuang muka dan sembunyi",
+            "berlari mendahului guru",
+            "mengucapkan salam dan bersalaman"
+          ],
+          "answer": 2,
+          "hint": "C. mengucapkan salam dan bersalaman",
+          "explanation": "Jawaban yang tepat adalah mengucapkan salam dan bersalaman. Bertemu guru, kita mengucapkan salam dan bersalaman sebagai tanda hormat.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNiZmU2ZmYiLz48Y2lyY2xlIGN4PSIzNTUiIGN5PSI0MiIgcj0iMjQiIGZpbGw9IiNmZmQ0M2IiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MCA0MCkgc2NhbGUoMC45KSIgZmlsbD0iI2ZmZiI+PGVsbGlwc2UgY3g9IjAiIGN5PSIwIiByeD0iNDAiIHJ5PSIxNCIvPjxlbGxpcHNlIGN4PSIyNiIgY3k9Ii03IiByeD0iMjgiIHJ5PSIxMiIvPjwvZz48cmVjdCB5PSIyNDAiIHdpZHRoPSI0MDAiIGhlaWdodD0iNjAiIGZpbGw9IiM4ZWQxNmYiLz48cmVjdCB5PSIyNDAiIHdpZHRoPSI0MDAiIGhlaWdodD0iOSIgZmlsbD0iI2NiZDVlMSIvPjxyZWN0IHg9IjIwIiB5PSI5NSIgd2lkdGg9IjIzMCIgaGVpZ2h0PSIxNDUiIGZpbGw9IiNmZWNhY2EiLz48cmVjdCB4PSIyMCIgeT0iODUiIHdpZHRoPSIyMzAiIGhlaWdodD0iMTQiIGZpbGw9IiNiOTFjMWMiLz48cmVjdCB4PSI0MCIgeT0iMTIwIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIGZpbGw9IiNiYWU2ZmQiIHN0cm9rZT0iIzdmMWQxZCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMTAwIiB5PSIxMjAiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgZmlsbD0iI2JhZTZmZCIgc3Ryb2tlPSIjN2YxZDFkIiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIxNjAiIHk9IjEyMCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjYmFlNmZkIiBzdHJva2U9IiM3ZjFkMWQiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjE5OCIgeT0iMTcwIiB3aWR0aD0iMzQiIGhlaWdodD0iNzAiIGZpbGw9IiM5MjQwMGUiLz48cmVjdCB4PSIxMzIiIHk9IjQwIiB3aWR0aD0iMyIgaGVpZ2h0PSI0OCIgZmlsbD0iIzQ3NTU2OSIvPjxyZWN0IHg9IjEzNSIgeT0iNDIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iI2RjMjYyNiIvPjxyZWN0IHg9IjEzNSIgeT0iNTIiIHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZTVlN2ViIi8+PHJlY3QgeD0iMzQ4IiB5PSIxNzAiIHdpZHRoPSIxMiIgaGVpZ2h0PSI3MCIgZmlsbD0iIzViM2EyMSIvPjxjaXJjbGUgY3g9IjM1NCIgY3k9IjE1MCIgcj0iMzgiIGZpbGw9IiMxNTgwM2QiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjAgMTg4KSBzY2FsZSgwLjg1IDAuODUpIj48cmVjdCB4PSItMjQiIHk9Ii01MiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjMwIiByeD0iNSIgZmlsbD0iIzI1NjNlYiIvPjxwYXRoIGQ9Ik0tNSAwIEwtNiA0MCBMLTcgNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItNCIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNNSAwIEw2IDQwIEw3IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiNkYzI2MjYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTAiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMiBMMCAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjAiIGN5PSItNzAiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0xNSAtNzIgQTE1IDE1IDAgMCAxIDE1IC03MiBRNiAtODAgLTE1IC03MiBaIiBmaWxsPSIjM2IyYTIwIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9Ii05IiBjeT0iLTY2IiByPSIyLjYiIGZpbGw9IiNmNTllOWUiIG9wYWNpdHk9Ii42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxwYXRoIGQ9Ik0tNSAtNjUgUTAgLTU5IDUgLTY1IiBmaWxsPSJub25lIiBzdHJva2U9IiM3YTJlMmUiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNLTkgLTQ0IEwtMTUgLTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTE1IC0yMiBMLTEzIC02IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0xMyIgY3k9Ii02IiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOSAtNDQgTDMyIC01MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTMyIC01MiBMNTcgLTUyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjU3IiBjeT0iLTUyIiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjcyIDE3Nikgc2NhbGUoLTEuMCAxLjApIj48cGF0aCBkPSJNLTEzIC02IEwxMyAtNiBMMTkgNjYgTC0xOSA2NiBaIiBmaWxsPSIjMjJjNTVlIi8+PHJlY3QgeD0iLTkiIHk9IjY0IiB3aWR0aD0iNiIgaGVpZ2h0PSIxNiIgZmlsbD0iI2YxYzI3ZCIvPjxyZWN0IHg9IjMiIHk9IjY0IiB3aWR0aD0iNiIgaGVpZ2h0PSIxNiIgZmlsbD0iI2YxYzI3ZCIvPjxlbGxpcHNlIGN4PSItNyIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48ZWxsaXBzZSBjeD0iOSIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAyIEwwIC00OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJjNTVlIiBzdHJva2Utd2lkdGg9IjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTS0yMSAtNjYgUS0yMiAtOTIgMCAtOTIgUTIyIC05MiAyMSAtNjYgTDI0IC0zNiBMLTI0IC0zNiBaIiBmaWxsPSIjMTU4MDNkIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItNjkiIHJ4PSIxMyIgcnk9IjE0IiBmaWxsPSIjZjFjMjdkIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSItNzIiIHI9IjEuOSIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9Ii05IiBjeT0iLTY2IiByPSIyLjYiIGZpbGw9IiNmNTllOWUiIG9wYWNpdHk9Ii42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxwYXRoIGQ9Ik0tNSAtNjUgUTAgLTU5IDUgLTY1IiBmaWxsPSJub25lIiBzdHJva2U9IiM3YTJlMmUiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNLTkgLTQ0IEwtMTUgLTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMmM1NWUiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTE1IC0yMiBMLTEzIC02IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0xMyIgY3k9Ii02IiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOSAtNDQgTDI2IC01MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJjNTVlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTI2IC01MCBMNDQgLTQ0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjQ0IiBjeT0iLTQ0IiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48L2c+PHJlY3QgeD0iMTA4IiB5PSI2MiIgd2lkdGg9IjExMiIgaGVpZ2h0PSIyOCIgcng9IjE0IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNDAgOTAgTDE0OCAxMDQgTDE1OCA5MCBaIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNDIgOTAgTDE1NiA5MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSIxNjQiIHk9IjgxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwZjE3MmEiPkFzc2FsYW11J2FsYWlrdW08L3RleHQ+PC9zdmc+",
+          "imageAlt": "Seorang siswa menyapa dan bersalaman dengan bu guru di halaman sekolah"
+        },
+        {
+          "q": "Guru bertanya kepada Lala di kelas. Lala menjawab pertanyaan guru dengan bahasa yang ....",
+          "options": [
+            "keras",
+            "sopan",
+            "berteriak"
+          ],
+          "answer": 1,
+          "hint": "B. sopan",
+          "explanation": "Jawaban yang tepat adalah sopan. Kepada guru, kita menjawab dengan bahasa yang sopan."
+        },
+        {
+          "q": "Agar ilmu yang kita pelajari menjadi berkah dan bermanfaat, kita harus menjaga adab terhadap ....",
+          "options": [
+            "guru",
+            "mainan",
+            "hewan peliharaan"
+          ],
+          "answer": 0,
+          "hint": "A. guru",
+          "explanation": "Jawaban yang tepat adalah guru. Menghormati guru membuat ilmu menjadi berkah dan bermanfaat."
+        },
+        {
+          "q": "Perhatikan gambar! Perilaku pada gambar mencerminkan akhlak .... terhadap teman.",
+          "options": [
+            "terpuji",
+            "tercela",
+            "buruk"
+          ],
+          "answer": 0,
+          "hint": "A. terpuji",
+          "explanation": "Jawaban yang tepat adalah terpuji. Berbagi bekal dan bermain rukun adalah akhlak terpuji terhadap teman.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNjN2YwZmYiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjQ1IiByPSIyNCIgZmlsbD0iI2ZmZDQzYiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1MCA0NSkgc2NhbGUoMC45KSIgZmlsbD0iI2ZmZiI+PGVsbGlwc2UgY3g9IjAiIGN5PSIwIiByeD0iNDAiIHJ5PSIxNCIvPjxlbGxpcHNlIGN4PSIyNiIgY3k9Ii03IiByeD0iMjgiIHJ5PSIxMiIvPjwvZz48cmVjdCB5PSIyMzUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNjUiIGZpbGw9IiM4NmQzNmIiLz48cmVjdCB4PSIzMzAiIHk9IjE1MCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjkwIiBmaWxsPSIjNWIzYTIxIi8+PGNpcmNsZSBjeD0iMzM2IiBjeT0iMTMwIiByPSI0MCIgZmlsbD0iIzE2YTM0YSIvPjxjaXJjbGUgY3g9IjMwIiBjeT0iMjY1IiByPSI1IiBmaWxsPSIjZjQ3MmI2Ii8+PGxpbmUgeDE9IjMwIiB5MT0iMjcwIiB4Mj0iMzAiIHkyPSIyNzkiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSIyODAiIHI9IjUiIGZpbGw9IiNmYmJmMjQiLz48bGluZSB4MT0iNjAiIHkxPSIyODUiIHgyPSI2MCIgeTI9IjI5NCIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzNzAiIGN5PSIyNzUiIHI9IjUiIGZpbGw9IiNmNDcyYjYiLz48bGluZSB4MT0iMzcwIiB5MT0iMjgwIiB4Mj0iMzcwIiB5Mj0iMjg5IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjM0NSIgY3k9IjI4NSIgcj0iNSIgZmlsbD0iI2ZiYmYyNCIvPjxsaW5lIHgxPSIzNDUiIHkxPSIyOTAiIHgyPSIzNDUiIHkyPSIyOTkiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIwIDE2OCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGQ9Ik0tNSAwIEwtNiA0MCBMLTcgNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxlbGxpcHNlIGN4PSItNCIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNNSAwIEw2IDQwIEw3IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48ZWxsaXBzZSBjeD0iMTAiIGN5PSI4MiIgcng9IjkiIHJ5PSI1IiBmaWxsPSIjMzc0NzRmIi8+PHBhdGggZD0iTTAgMiBMMCAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBlYTVlOSIgc3Ryb2tlLXdpZHRoPSIyNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjAiIGN5PSItNzAiIHI9IjE1IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS0xMyAtNzggTC0xMiAtOTIgTDEyIC05MiBMMTMgLTc4IFoiIGZpbGw9IiMxZjFmMWYiLz48cmVjdCB4PSItMTQiIHk9Ii04MCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjQiIGZpbGw9IiMxMTEiLz48cGF0aCBkPSJNLTggLTcyIFEtNSAtNzYgLTIgLTcyIE0yIC03MiBRNSAtNzYgOCAtNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii05IiBjeT0iLTY2IiByPSIyLjYiIGZpbGw9IiNmNTllOWUiIG9wYWNpdHk9Ii42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxwYXRoIGQ9Ik0tNiAtNjYgUTAgLTU3IDYgLTY2IFoiIGZpbGw9IiM3YTJlMmUiLz48cGF0aCBkPSJNLTkgLTQ0IEwtMTUgLTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZWE1ZTkiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48cGF0aCBkPSJNLTE1IC0yMiBMLTEzIC02IiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9Ii0xMyIgY3k9Ii02IiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48cGF0aCBkPSJNOSAtNDQgTDI4IC0zMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGVhNWU5IiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTTI4IC0zMCBMNDQgLTQwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmMWMyN2QiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxjaXJjbGUgY3g9IjQ0IiBjeT0iLTQwIiByPSI0LjIiIGZpbGw9IiNmMWMyN2QiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjg1IDE2OCkgc2NhbGUoLTEuMCAxLjApIj48cGF0aCBkPSJNLTEzIC02IEwxMyAtNiBMMTkgNjYgTC0xOSA2NiBaIiBmaWxsPSIjZmI5MjNjIi8+PHJlY3QgeD0iLTkiIHk9IjY0IiB3aWR0aD0iNiIgaGVpZ2h0PSIxNiIgZmlsbD0iI2YxYzI3ZCIvPjxyZWN0IHg9IjMiIHk9IjY0IiB3aWR0aD0iNiIgaGVpZ2h0PSIxNiIgZmlsbD0iI2YxYzI3ZCIvPjxlbGxpcHNlIGN4PSItNyIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48ZWxsaXBzZSBjeD0iOSIgY3k9IjgyIiByeD0iOSIgcnk9IjUiIGZpbGw9IiMzNzQ3NGYiLz48cGF0aCBkPSJNMCAyIEwwIC00OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmI5MjNjIiBzdHJva2Utd2lkdGg9IjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTS0yMSAtNjYgUS0yMiAtOTIgMCAtOTIgUTIyIC05MiAyMSAtNjYgTDI0IC0zNiBMLTI0IC0zNiBaIiBmaWxsPSIjZjU5ZTBiIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItNjkiIHJ4PSIxMyIgcnk9IjE0IiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTS04IC03MiBRLTUgLTc2IC0yIC03MiBNMiAtNzIgUTUgLTc2IDggLTcyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSItOSIgY3k9Ii02NiIgcj0iMi42IiBmaWxsPSIjZjU5ZTllIiBvcGFjaXR5PSIuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItNjYiIHI9IjIuNiIgZmlsbD0iI2Y1OWU5ZSIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNLTYgLTY2IFEwIC01NyA2IC02NiBaIiBmaWxsPSIjN2EyZTJlIi8+PHBhdGggZD0iTS05IC00NCBMLTE1IC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmI5MjNjIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PHBhdGggZD0iTS0xNSAtMjIgTC0xMyAtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSItMTMiIGN5PSItNiIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PHBhdGggZD0iTTkgLTQ0IEwyOCAtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZiOTIzYyIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0yOCAtMzAgTDQ0IC00MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjMjdkIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48Y2lyY2xlIGN4PSI0NCIgY3k9Ii00MCIgcj0iNC4yIiBmaWxsPSIjZjFjMjdkIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxMjgpIj48cmVjdCB4PSItMzIiIHk9IjAiIHdpZHRoPSI2NCIgaGVpZ2h0PSIzMCIgcng9IjYiIGZpbGw9IiNlZjQ0NDQiLz48cmVjdCB4PSItMjgiIHk9Ii02IiB3aWR0aD0iNTYiIGhlaWdodD0iMTQiIHJ4PSI1IiBmaWxsPSIjZmVmOWMzIi8+PGNpcmNsZSBjeD0iLTE0IiBjeT0iLTYiIHI9IjciIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2UyZThmMCIvPjxjaXJjbGUgY3g9IjIiIGN5PSItOCIgcj0iNiIgZmlsbD0iI2ZiYmYyNCIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iLTYiIHI9IjYiIGZpbGw9IiNkYzI2MjYiLz48cmVjdCB4PSItNCIgeT0iLTE2IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjMjJjNTVlIi8+PC9nPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2NSA4NSkgc2NhbGUoMS4yKSIgZD0iTTAgNiBDLTE0IC00IC04IC0xNCAwIC03IEM4IC0xNCAxNCAtNCAwIDYgWiIgZmlsbD0iI2VmNDQ0NCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIzNSA4MCkgc2NhbGUoMSkiIGQ9Ik0wIDYgQy0xNCAtNCAtOCAtMTQgMCAtNyBDOCAtMTQgMTQgLTQgMCA2IFoiIGZpbGw9IiNmNDcyYjYiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgNjIpIHNjYWxlKDAuOCkiIGQ9Ik0wIDYgQy0xNCAtNCAtOCAtMTQgMCAtNyBDOCAtMTQgMTQgLTQgMCA2IFoiIGZpbGw9IiNmYjcxODUiLz48L3N2Zz4=",
+          "imageAlt": "Dua anak saling tersenyum dan berbagi bekal makanan bersama"
+        },
+        {
+          "q": "Ucapan salam saat bertemu teman dapat mendatangkan rasa .... antarteman.",
+          "options": [
+            "benci",
+            "sayang",
+            "iri"
+          ],
+          "answer": 1,
+          "hint": "B. sayang",
+          "explanation": "Jawaban yang tepat adalah sayang. Salam adalah doa yang menumbuhkan rasa sayang antarteman."
+        },
+        {
+          "q": "Berteman ada adabnya. Jika teman melakukan kesalahan, sikap kita sebaiknya ....",
+          "options": [
+            "menasihati dan mengingatkan dengan baik",
+            "memarahinya di depan umum",
+            "memusuhinya selamanya"
+          ],
+          "answer": 0,
+          "hint": "A. menasihati dan mengingatkan dengan baik",
+          "explanation": "Jawaban yang tepat adalah menasihati dan mengingatkan dengan baik. Teman yang salah dinasihati dengan cara yang baik, bukan dimarahi atau dimusuhi."
+        },
+        {
+          "q": "Allah Swt. mengutus Nabi Nuh a.s. untuk mengajarkan ....",
+          "options": [
+            "ajaran Tauhid (mengesakan Allah)",
+            "cara menyembah berhala",
+            "cara membuat patung"
+          ],
+          "answer": 0,
+          "hint": "A. ajaran Tauhid (mengesakan Allah)",
+          "explanation": "Jawaban yang tepat adalah ajaran Tauhid (mengesakan Allah). Nabi Nuh a.s. mengajak kaumnya mengesakan Allah (Tauhid)."
+        },
+        {
+          "q": "Nabi Nuh a.s. diutus untuk berdakwah kepada penduduk ....",
+          "options": [
+            "Mekah",
+            "Armenia",
+            "Mesir"
+          ],
+          "answer": 1,
+          "hint": "B. Armenia",
+          "explanation": "Jawaban yang tepat adalah Armenia. Nabi Nuh a.s. berdakwah kepada penduduk Armenia."
+        },
+        {
+          "q": "Perhatikan gambar! Allah Swt. menghukum penduduk Armenia yang ingkar terhadap dakwah Nabi Nuh a.s. dengan azab berupa ....",
+          "options": [
+            "gempa bumi",
+            "angin topan",
+            "banjir besar"
+          ],
+          "answer": 2,
+          "hint": "C. banjir besar",
+          "explanation": "Jawaban yang tepat adalah banjir besar. Kaum yang ingkar diazab dengan banjir besar, sedangkan Nabi Nuh a.s. dan orang beriman selamat di dalam kapal.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiM4ZmEzYjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MCA0MCkgc2NhbGUoMS40KSIgZmlsbD0iIzY0NzQ4YiI+PGVsbGlwc2UgY3g9IjAiIGN5PSIwIiByeD0iNDAiIHJ5PSIxNCIvPjxlbGxpcHNlIGN4PSIyNiIgY3k9Ii03IiByeD0iMjgiIHJ5PSIxMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMzApIHNjYWxlKDEuNikiIGZpbGw9IiM1YjZiN2UiPjxlbGxpcHNlIGN4PSIwIiBjeT0iMCIgcng9IjQwIiByeT0iMTQiLz48ZWxsaXBzZSBjeD0iMjYiIGN5PSItNyIgcng9IjI4IiByeT0iMTIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzQwIDUwKSBzY2FsZSgxLjMpIiBmaWxsPSIjNjQ3NDhiIj48ZWxsaXBzZSBjeD0iMCIgY3k9IjAiIHJ4PSI0MCIgcnk9IjE0Ii8+PGVsbGlwc2UgY3g9IjI2IiBjeT0iLTciIHJ4PSIyOCIgcnk9IjEyIi8+PC9nPjxsaW5lIHgxPSIwIiB5MT0iNzUiIHgyPSItMTAiIHkyPSIxMDUiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjxsaW5lIHgxPSIxMSIgeTE9IjEyMCIgeDI9IjEiIHkyPSIxNTAiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNiIvPjxsaW5lIHgxPSIyMiIgeTE9Ijc1IiB4Mj0iMTIiIHkyPSIxMDUiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjxsaW5lIHgxPSIzMyIgeTE9IjEyMCIgeDI9IjIzIiB5Mj0iMTUwIiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjYiLz48bGluZSB4MT0iNDQiIHkxPSI3NSIgeDI9IjM0IiB5Mj0iMTA1IiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjciLz48bGluZSB4MT0iNTUiIHkxPSIxMjAiIHgyPSI0NSIgeTI9IjE1MCIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii42Ii8+PGxpbmUgeDE9IjY2IiB5MT0iNzUiIHgyPSI1NiIgeTI9IjEwNSIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii43Ii8+PGxpbmUgeDE9Ijc3IiB5MT0iMTIwIiB4Mj0iNjciIHkyPSIxNTAiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNiIvPjxsaW5lIHgxPSI4OCIgeTE9Ijc1IiB4Mj0iNzgiIHkyPSIxMDUiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjxsaW5lIHgxPSI5OSIgeTE9IjEyMCIgeDI9Ijg5IiB5Mj0iMTUwIiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjYiLz48bGluZSB4MT0iMTEwIiB5MT0iNzUiIHgyPSIxMDAiIHkyPSIxMDUiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjxsaW5lIHgxPSIxMjEiIHkxPSIxMjAiIHgyPSIxMTEiIHkyPSIxNTAiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNiIvPjxsaW5lIHgxPSIxMzIiIHkxPSI3NSIgeDI9IjEyMiIgeTI9IjEwNSIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii43Ii8+PGxpbmUgeDE9IjE0MyIgeTE9IjEyMCIgeDI9IjEzMyIgeTI9IjE1MCIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii42Ii8+PGxpbmUgeDE9IjE1NCIgeTE9Ijc1IiB4Mj0iMTQ0IiB5Mj0iMTA1IiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjciLz48bGluZSB4MT0iMTY1IiB5MT0iMTIwIiB4Mj0iMTU1IiB5Mj0iMTUwIiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjYiLz48bGluZSB4MT0iMTc2IiB5MT0iNzUiIHgyPSIxNjYiIHkyPSIxMDUiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjxsaW5lIHgxPSIxODciIHkxPSIxMjAiIHgyPSIxNzciIHkyPSIxNTAiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNiIvPjxsaW5lIHgxPSIxOTgiIHkxPSI3NSIgeDI9IjE4OCIgeTI9IjEwNSIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii43Ii8+PGxpbmUgeDE9IjIwOSIgeTE9IjEyMCIgeDI9IjE5OSIgeTI9IjE1MCIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii42Ii8+PGxpbmUgeDE9IjIyMCIgeTE9Ijc1IiB4Mj0iMjEwIiB5Mj0iMTA1IiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjciLz48bGluZSB4MT0iMjMxIiB5MT0iMTIwIiB4Mj0iMjIxIiB5Mj0iMTUwIiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjYiLz48bGluZSB4MT0iMjQyIiB5MT0iNzUiIHgyPSIyMzIiIHkyPSIxMDUiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjxsaW5lIHgxPSIyNTMiIHkxPSIxMjAiIHgyPSIyNDMiIHkyPSIxNTAiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNiIvPjxsaW5lIHgxPSIyNjQiIHkxPSI3NSIgeDI9IjI1NCIgeTI9IjEwNSIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii43Ii8+PGxpbmUgeDE9IjI3NSIgeTE9IjEyMCIgeDI9IjI2NSIgeTI9IjE1MCIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii42Ii8+PGxpbmUgeDE9IjI4NiIgeTE9Ijc1IiB4Mj0iMjc2IiB5Mj0iMTA1IiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjciLz48bGluZSB4MT0iMjk3IiB5MT0iMTIwIiB4Mj0iMjg3IiB5Mj0iMTUwIiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjYiLz48bGluZSB4MT0iMzA4IiB5MT0iNzUiIHgyPSIyOTgiIHkyPSIxMDUiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjxsaW5lIHgxPSIzMTkiIHkxPSIxMjAiIHgyPSIzMDkiIHkyPSIxNTAiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNiIvPjxsaW5lIHgxPSIzMzAiIHkxPSI3NSIgeDI9IjMyMCIgeTI9IjEwNSIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii43Ii8+PGxpbmUgeDE9IjM0MSIgeTE9IjEyMCIgeDI9IjMzMSIgeTI9IjE1MCIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii42Ii8+PGxpbmUgeDE9IjM1MiIgeTE9Ijc1IiB4Mj0iMzQyIiB5Mj0iMTA1IiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjciLz48bGluZSB4MT0iMzYzIiB5MT0iMTIwIiB4Mj0iMzUzIiB5Mj0iMTUwIiBzdHJva2U9IiNkYmVhZmUiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iLjYiLz48bGluZSB4MT0iMzc0IiB5MT0iNzUiIHgyPSIzNjQiIHkyPSIxMDUiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNyIvPjxsaW5lIHgxPSIzODUiIHkxPSIxMjAiIHgyPSIzNzUiIHkyPSIxNTAiIHN0cm9rZT0iI2RiZWFmZSIgc3Ryb2tlLXdpZHRoPSIyIiBvcGFjaXR5PSIuNiIvPjxsaW5lIHgxPSIzOTYiIHkxPSI3NSIgeDI9IjM4NiIgeTI9IjEwNSIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii43Ii8+PGxpbmUgeDE9IjQwNyIgeTE9IjEyMCIgeDI9IjM5NyIgeTI9IjE1MCIgc3Ryb2tlPSIjZGJlYWZlIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9Ii42Ii8+PHBhdGggZD0iTTAgMTkwIFE1MCAxNjUgMTAwIDE5MCBUMjAwIDE5MCBUMzAwIDE5MCBUNDAwIDE5MCBMNDAwIDMwMCBMMCAzMDAgWiIgZmlsbD0iIzNiODJmNiIvPjxwYXRoIGQ9Ik03MCAxNjggTDMzMCAxNjggUTMxMCAyMzggMjUwIDI0MCBMMTUwIDI0MCBROTAgMjM4IDcwIDE2OCBaIiBmaWxsPSIjOTI0MDBlIi8+PHBhdGggZD0iTTcwIDE2OCBMMzMwIDE2OCBMMzIyIDE4NCBMNzggMTg0IFoiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSIxMzAiIHk9IjExMiIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI1OCIgZmlsbD0iI2Q5NzcwNiIvPjxwYXRoIGQ9Ik0xMjAgMTE0IEwyMDAgNzAgTDI4MCAxMTQgWiIgZmlsbD0iIzdjMmQxMiIvPjxyZWN0IHg9IjE0NSIgeT0iMTI4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjQiIHJ4PSIzIiBmaWxsPSIjZmRlNjhhIiBzdHJva2U9IiM3YzJkMTIiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjE4OCIgeT0iMTI4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjQiIHJ4PSIzIiBmaWxsPSIjZmRlNjhhIiBzdHJva2U9IiM3YzJkMTIiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjIzMSIgeT0iMTI4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjQiIHJ4PSIzIiBmaWxsPSIjZmRlNjhhIiBzdHJva2U9IiM3YzJkMTIiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSIyMDAiIHkxPSI3MCIgeDI9IjIwMCIgeTI9IjQ4IiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0yMDAgNDggTDIyNCA1NSBMMjAwIDYyIFoiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIyMDUiIHI9IjYiIGZpbGw9IiNmZGU2OGEiIHN0cm9rZT0iIzdjMmQxMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTQwIiBjeT0iMjA1IiByPSI2IiBmaWxsPSIjZmRlNjhhIiBzdHJva2U9IiM3YzJkMTIiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjE4MCIgY3k9IjIwNSIgcj0iNiIgZmlsbD0iI2ZkZTY4YSIgc3Ryb2tlPSIjN2MyZDEyIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIyMjAiIGN5PSIyMDUiIHI9IjYiIGZpbGw9IiNmZGU2OGEiIHN0cm9rZT0iIzdjMmQxMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMjYwIiBjeT0iMjA1IiByPSI2IiBmaWxsPSIjZmRlNjhhIiBzdHJva2U9IiM3YzJkMTIiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjIwNSIgcj0iNiIgZmlsbD0iI2ZkZTY4YSIgc3Ryb2tlPSIjN2MyZDEyIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMCAyMzUgUTQwIDIxNSA4MCAyMzUgVDE2MCAyMzUgVDI0MCAyMzUgVDMyMCAyMzUgVDQwMCAyMzUgTDQwMCAzMDAgTDAgMzAwIFoiIGZpbGw9IiMyNTYzZWIiLz48cGF0aCBkPSJNMCAyNjIgUTQwIDI0NiA4MCAyNjIgVDE2MCAyNjIgVDI0MCAyNjIgVDMyMCAyNjIgVDQwMCAyNjIgTDQwMCAzMDAgTDAgMzAwIFoiIGZpbGw9IiMxZDRlZDgiLz48L3N2Zz4=",
+          "imageAlt": "Bahtera kayu besar berlayar dengan selamat di tengah banjir besar"
+        },
+        {
+          "q": "Meskipun mendapat penolakan dan ejekan dari kaumnya, Nabi Nuh a.s. selalu bersikap ....",
+          "options": [
+            "gembira",
+            "tabah dan sabar",
+            "marah"
+          ],
+          "answer": 1,
+          "hint": "B. tabah dan sabar",
+          "explanation": "Jawaban yang tepat adalah tabah dan sabar. Nabi Nuh a.s. tabah dan sabar menghadapi ejekan kaumnya."
+        },
+        {
+          "q": "Nama putra Nabi Nuh a.s. yang ingkar dan tidak mau mengikuti ajaran ayahnya adalah ....",
+          "options": [
+            "Kan'an",
+            "Syam",
+            "Yafits"
+          ],
+          "answer": 0,
+          "hint": "A. Kan'an",
+          "explanation": "Jawaban yang tepat adalah Kan'an. Kan'an adalah putra Nabi Nuh a.s. yang ingkar. Syam dan Yafits termasuk putra yang beriman."
+        },
+        {
+          "q": "Nabi Nuh a.s. termasuk salah satu nabi yang mendapat gelar Ulul Azmi, sebab beliau memiliki ....",
+          "options": [
+            "harta yang melimpah ruah",
+            "keteguhan hati dan kesabaran yang luar biasa",
+            "istana yang sangat megah"
+          ],
+          "answer": 1,
+          "hint": "B. keteguhan hati dan kesabaran yang luar biasa",
+          "explanation": "Jawaban yang tepat adalah keteguhan hati dan kesabaran yang luar biasa. Ulul Azmi adalah gelar bagi nabi yang sangat teguh dan sabar."
+        },
+        {
+          "q": "Nabi Nuh a.s. khawatir kaumnya ditimpa azab yang pedih karena beliau memiliki hati yang ....",
+          "options": [
+            "penakut",
+            "sombong",
+            "lembut"
+          ],
+          "answer": 2,
+          "hint": "C. lembut",
+          "explanation": "Jawaban yang tepat adalah lembut. Nabi Nuh a.s. berhati lembut dan sayang kepada kaumnya sehingga takut mereka diazab."
+        },
+        {
+          "q": "Keteladanan Nabi Nuh a.s. yang dapat kita tiru dalam kehidupan sehari-hari adalah ....",
+          "options": [
+            "mudah menyerah saat tugas terasa sulit",
+            "gigih dalam bekerja dan taat pada perintah Allah Swt.",
+            "membalas ejekan teman dengan kemarahan"
+          ],
+          "answer": 1,
+          "hint": "B. gigih dalam bekerja dan taat pada perintah Allah Swt.",
+          "explanation": "Jawaban yang tepat adalah gigih dalam bekerja dan taat pada perintah Allah Swt.. Kita meneladani Nabi Nuh a.s. yang gigih bekerja dan taat kepada Allah Swt."
+        },
+        {
+          "q": "Nama ayah dari Nabi Nuh a.s. adalah ....",
+          "options": [
+            "Lamik",
+            "Ibrahim",
+            "Ismail"
+          ],
+          "answer": 0,
+          "hint": "A. Lamik",
+          "explanation": "Jawaban yang tepat adalah Lamik. Ayah Nabi Nuh a.s. bernama Lamik."
+        },
+        {
+          "q": "Perhatikan gambar! Alam semesta beserta isinya diciptakan oleh Allah Swt. karena Allah memiliki sifat ....",
+          "options": [
+            "Qudrat (Maha Kuasa)",
+            "Jahlun",
+            "Fana'"
+          ],
+          "answer": 0,
+          "hint": "A. Qudrat (Maha Kuasa)",
+          "explanation": "Jawaban yang tepat adalah Qudrat (Maha Kuasa). Qudrat artinya Maha Kuasa. Allah mampu menciptakan alam semesta. Jahlun dan Fana' adalah sifat mustahil bagi Allah.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJzayIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzYwYzVmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2RmZjRmZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSJ1cmwoI3NrKSIvPjxnIHN0cm9rZT0iI2ZiYmYyNCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxsaW5lIHgxPSIzNjIuMCIgeTE9IjYyLjAiIHgyPSIzNzguMCIgeTI9IjYyLjAiLz48bGluZSB4MT0iMzU2LjQiIHkxPSI4My4wIiB4Mj0iMzcwLjIiIHkyPSI5MS4wIi8+PGxpbmUgeDE9IjM0MS4wIiB5MT0iOTguNCIgeDI9IjM0OS4wIiB5Mj0iMTEyLjIiLz48bGluZSB4MT0iMzIwLjAiIHkxPSIxMDQuMCIgeDI9IjMyMC4wIiB5Mj0iMTIwLjAiLz48bGluZSB4MT0iMjk5LjAiIHkxPSI5OC40IiB4Mj0iMjkxLjAiIHkyPSIxMTIuMiIvPjxsaW5lIHgxPSIyODMuNiIgeTE9IjgzLjAiIHgyPSIyNjkuOCIgeTI9IjkxLjAiLz48bGluZSB4MT0iMjc4LjAiIHkxPSI2Mi4wIiB4Mj0iMjYyLjAiIHkyPSI2Mi4wIi8+PGxpbmUgeDE9IjI4My42IiB5MT0iNDEuMCIgeDI9IjI2OS44IiB5Mj0iMzMuMCIvPjxsaW5lIHgxPSIyOTkuMCIgeTE9IjI1LjYiIHgyPSIyOTEuMCIgeTI9IjExLjgiLz48bGluZSB4MT0iMzIwLjAiIHkxPSIyMC4wIiB4Mj0iMzIwLjAiIHkyPSI0LjAiLz48bGluZSB4MT0iMzQxLjAiIHkxPSIyNS42IiB4Mj0iMzQ5LjAiIHkyPSIxMS44Ii8+PGxpbmUgeDE9IjM1Ni40IiB5MT0iNDEuMCIgeDI9IjM3MC4yIiB5Mj0iMzMuMCIvPjwvZz48Y2lyY2xlIGN4PSIzMjAiIGN5PSI2MiIgcj0iMzQiIGZpbGw9IiNmZGUwNDciLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4MCA1NSkgc2NhbGUoMSkiIGZpbGw9IiNmZmYiPjxlbGxpcHNlIGN4PSIwIiBjeT0iMCIgcng9IjQwIiByeT0iMTQiLz48ZWxsaXBzZSBjeD0iMjYiIGN5PSItNyIgcng9IjI4IiByeT0iMTIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDkwKSBzY2FsZSgwLjgpIiBmaWxsPSIjZmZmIj48ZWxsaXBzZSBjeD0iMCIgY3k9IjAiIHJ4PSI0MCIgcnk9IjE0Ii8+PGVsbGlwc2UgY3g9IjI2IiBjeT0iLTciIHJ4PSIyOCIgcnk9IjEyIi8+PC9nPjxwYXRoIGQ9Ik0tMjAgMjAwIEw3MCA5MCBMMTYwIDIwMCBaIiBmaWxsPSIjNGFkZTgwIi8+PHBhdGggZD0iTTcwIDkwIEw1MCAxMTggTDcwIDExMiBMODggMTIwIFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii44Ii8+PHBhdGggZD0iTTEwMCAyMDAgTDIxMCA3MCBMMzMwIDIwMCBaIiBmaWxsPSIjMjJjNTVlIi8+PHBhdGggZD0iTTIxMCA3MCBMMTg2IDEwNCBMMjEwIDk2IEwyMzIgMTA2IFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii44Ii8+PHBhdGggZD0iTTI2MCAyMDAgTDM1MCAxMjAgTDQzMCAyMDAgWiIgZmlsbD0iIzE2YTM0YSIvPjxyZWN0IHk9IjE5NSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIxMDUiIGZpbGw9IiMzYjgyZjYiLz48cGF0aCBkPSJNMCAyMjAgUTI1IDIxMCA1MCAyMjAgVDEwMCAyMjAgVDE1MCAyMjAgVDIwMCAyMjAgVDI1MCAyMjAgVDMwMCAyMjAgVDM1MCAyMjAgVDQwMCAyMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JmZGJmZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTAgMjU1IFEyNSAyNDUgNTAgMjU1IFQxMDAgMjU1IFQxNTAgMjU1IFQyMDAgMjU1IFQyNTAgMjU1IFQzMDAgMjU1IFQzNTAgMjU1IFQ0MDAgMjU1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5M2M1ZmQiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0wIDI4NSBRNjAgMjYyIDEzMCAyODUgTDEzMCAzMDAgTDAgMzAwIFoiIGZpbGw9IiM2NWEzMGQiLz48cGF0aCBkPSJNMzAwIDMwMCBRMzUwIDI2OCA0MDAgMjgwIEw0MDAgMzAwIFoiIGZpbGw9IiM2NWEzMGQiLz48cmVjdCB4PSI0MiIgeT0iMjUwIiB3aWR0aD0iOCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzViM2EyMSIvPjxjaXJjbGUgY3g9IjQ2IiBjeT0iMjQyIiByPSIyMCIgZmlsbD0iIzE1ODAzZCIvPjxwYXRoIGQ9Ik0xMzAgNDAgcTggLTggMTYgMCBxOCAtOCAxNiAwIE0xNjUgNjIgcTYgLTYgMTIgMCBxNiAtNiAxMiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+          "imageAlt": "Matahari bersinar terang di atas pegunungan hijau dan lautan yang luas"
+        },
+        {
+          "q": "Contoh sikap yang mencerminkan keyakinan kita bahwa Allah Swt. bersifat Bashirun (Maha Melihat) adalah ....",
+          "options": [
+            "berbuat baik hanya jika ada orang yang melihat",
+            "selalu berbuat baik dan menjauhi larangan Allah meskipun sendirian",
+            "menyembunyikan kesalahan agar tidak ketahuan teman"
+          ],
+          "answer": 1,
+          "hint": "B. selalu berbuat baik dan menjauhi larangan Allah meskipun sendirian",
+          "explanation": "Jawaban yang tepat adalah selalu berbuat baik dan menjauhi larangan Allah meskipun sendirian. Allah Maha Melihat, jadi kita tetap berbuat baik walaupun sedang sendirian."
+        },
+        {
+          "q": "Tumpukan buku pelajaran dan alat tulis dibiarkan berserakan karena enggan merapikannya. Perbuatan tersebut mencerminkan sifat ....",
+          "options": [
+            "rajin",
+            "malas",
+            "amanah"
+          ],
+          "answer": 1,
+          "hint": "B. malas",
+          "explanation": "Jawaban yang tepat adalah malas. Enggan merapikan barang adalah ciri sifat malas."
+        },
+        {
+          "q": "Kita tidak boleh bersikap malas dalam menuntut ilmu karena ....",
+          "options": [
+            "menuntut ilmu adalah kewajiban yang membuat kita berilmu dan bermanfaat",
+            "bermain lebih penting daripada belajar",
+            "ilmu akan datang sendiri tanpa usaha"
+          ],
+          "answer": 0,
+          "hint": "A. menuntut ilmu adalah kewajiban yang membuat kita berilmu dan bermanfaat",
+          "explanation": "Jawaban yang tepat adalah menuntut ilmu adalah kewajiban yang membuat kita berilmu dan bermanfaat. Menuntut ilmu adalah kewajiban dan membuat kita berilmu serta bermanfaat."
+        },
+        {
+          "q": "Jika kita terlanjur berkata kasar atau berbohong kepada teman, sikap yang harus segera kita lakukan adalah ....",
+          "options": [
+            "pura-pura lupa",
+            "meminta maaf dan berjanji tidak mengulanginya",
+            "menantang teman berkelahi"
+          ],
+          "answer": 1,
+          "hint": "B. meminta maaf dan berjanji tidak mengulanginya",
+          "explanation": "Jawaban yang tepat adalah meminta maaf dan berjanji tidak mengulanginya. Jika bersalah, segera minta maaf dan berjanji tidak mengulanginya."
+        },
+        {
+          "q": "Adab kita jika melihat ibu membawa banyak barang belanjaan atau ayah kelelahan setelah bekerja adalah ....",
+          "options": [
+            "segera membantu membawakan barang dan bersikap hormat",
+            "mengabaikan dan terus bermain",
+            "meminta dibelikan mainan baru"
+          ],
+          "answer": 0,
+          "hint": "A. segera membantu membawakan barang dan bersikap hormat",
+          "explanation": "Jawaban yang tepat adalah segera membantu membawakan barang dan bersikap hormat. Anak yang berbakti segera membantu orang tua dan bersikap hormat."
+        },
+        {
+          "q": "Kita harus mengucapkan .... kepada guru karena beliau telah mendidik dan mengajarkan ilmu kepada kita.",
+          "options": [
+            "terima kasih",
+            "keluhan",
+            "ejekan"
+          ],
+          "answer": 0,
+          "hint": "A. terima kasih",
+          "explanation": "Jawaban yang tepat adalah terima kasih. Kita berterima kasih kepada guru yang telah mendidik dan mengajar kita."
+        },
+        {
+          "q": "Contoh adab yang baik dalam berteman sehari-hari adalah ....",
+          "options": [
+            "saling menolong dalam kebaikan dan tidak mengejek",
+            "memilih teman yang mau memberi jajan saja",
+            "menyebarkan rahasia teman"
+          ],
+          "answer": 0,
+          "hint": "A. saling menolong dalam kebaikan dan tidak mengejek",
+          "explanation": "Jawaban yang tepat adalah saling menolong dalam kebaikan dan tidak mengejek. Adab berteman antara lain saling menolong dalam kebaikan dan tidak mengejek."
+        },
+        {
+          "q": "Saat banjir besar melanda, Nabi Nuh a.s. membawa masuk ke dalam kapal besar ....",
+          "options": [
+            "orang-orang yang beriman dan hewan berpasang-pasangan",
+            "seluruh penduduk yang menolak dakwahnya",
+            "patung-patung berhala kaumnya"
+          ],
+          "answer": 0,
+          "hint": "A. orang-orang yang beriman dan hewan berpasang-pasangan",
+          "explanation": "Jawaban yang tepat adalah orang-orang yang beriman dan hewan berpasang-pasangan. Di dalam kapal ada orang-orang beriman dan hewan berpasang-pasangan."
+        },
+        {
+          "q": "Kan'an tidak selamat dari bencana banjir besar pada masa Nabi Nuh a.s. karena ....",
+          "options": [
+            "ia durhaka dan menolak ajakan Nabi Nuh a.s. untuk naik ke kapal",
+            "ia tertidur lelap di dalam rumah",
+            "kapal Nabi Nuh a.s. terlalu kecil"
+          ],
+          "answer": 0,
+          "hint": "A. ia durhaka dan menolak ajakan Nabi Nuh a.s. untuk naik ke kapal",
+          "explanation": "Jawaban yang tepat adalah ia durhaka dan menolak ajakan Nabi Nuh a.s. untuk naik ke kapal. Kan'an durhaka dan menolak naik ke kapal, sehingga tidak selamat."
+        }
+      ],
+      "fill": []
     }
   ]
 }
