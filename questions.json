@@ -4577,8 +4577,6 @@
       ],
       "fill": []
     },
-{
- "subjects": [
   {
    "id": "indonesia",
    "name": "Bahasa Indonesia",
@@ -5173,9 +5171,7 @@
     }
    ],
    "fill": []
-  }
- ]
-},
+  },
     {
       "id": "pjok",
       "name": "PJOK",
