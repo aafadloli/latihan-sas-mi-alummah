@@ -4577,13 +4577,605 @@
       ],
       "fill": []
     },
+{
+ "subjects": [
+  {
+   "id": "indonesia",
+   "name": "Bahasa Indonesia",
+   "short": "INDONESIA",
+   "duration": 60,
+   "questions": [
     {
-      "id": "indonesia",
-      "name": "Bahasa Indonesia",
-      "short": "INDONESIA",
-      "duration": 60,
-      "status": "unavailable"
+     "q": "Perhatikan gambar! Mimik perasaan anak tersebut adalah ....",
+     "options": [
+      "Senang dan gembira",
+      "Sedih dan kesakitan",
+      "Terkejut dan tertawa"
+     ],
+     "answer": 1,
+     "hint": "B. Sedih dan kesakitan",
+     "explanation": "Jawaban yang tepat adalah Sedih dan kesakitan. Anak menangis tersedu dan memegang lutut yang lecet, tanda ia merasa sedih dan kesakitan.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxwYXRoIGQ9Ik0wIDIyOCBINDAwIFYyODQgUTQwMCAzMDAgMzg0IDMwMCBIMTYgUTAgMzAwIDAgMjg0WiIgZmlsbD0iI0U4RDlCNSIvPjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIyMjgiIHJ4PSI0NiIgcnk9IjciIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4xMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCw2MCkgc2NhbGUoMSkiPjxyZWN0IHg9Ii0xOSIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iNiIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PGVsbGlwc2UgY3g9Ii0xNCIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIxMyIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxyZWN0IHg9Ii0yNyIgeT0iODgiIHdpZHRoPSI1NCIgaGVpZ2h0PSIzMCIgcng9IjYiIGZpbGw9IiNFNTM5MzUiLz48cmVjdCB4PSItNiIgeT0iMjYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9Ii0yNyIgeT0iMzQiIHdpZHRoPSI1NCIgaGVpZ2h0PSI2MiIgcng9IjEyIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgcj0iMzQiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNLTMzIC02IEEzNCAzNCAwIDAgMSAzMyAtNiBRMjIgLTI2IDAgLTIyIFEtMjIgLTI2IC0zMyAtNloiIGZpbGw9IiMzRTI3MjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDApIj48cGF0aCBkPSJNLTIwIC05IEwtNiAtMTUiIHN0cm9rZT0iIzNFMjcyMyIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02IC0xNSBMMjAgLTkiIHN0cm9rZT0iIzNFMjcyMyIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMTcgLTUgTC04IDAgTC0xNyA1IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE3IC01IEw4IDAgTDE3IDUiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTEyIDYgcS0zIDEyIDEgMjYiIHN0cm9rZT0iIzRGQzNGNyIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTIgNiBxMyAxMiAtMSAyNiIgc3Ryb2tlPSIjNEZDM0Y3IiBzdHJva2Utd2lkdGg9IjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iMjEiIHJ4PSIxMCIgcnk9IjgiIGZpbGw9IiM3QjFGMUYiLz48ZWxsaXBzZSBjeD0iMCIgY3k9IjI1IiByeD0iNiIgcnk9IjMuNSIgZmlsbD0iI0VGOUE5QSIvPjxjaXJjbGUgY3g9Ii0yMyIgY3k9IjE0IiByPSI2IiBmaWxsPSIjRUY1MzUwIiBvcGFjaXR5PSIwLjM1Ii8+PGNpcmNsZSBjeD0iMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0VGNTM1MCIgb3BhY2l0eT0iMC4zNSIvPjwvZz48cGF0aCBkPSJNLTI2IDQ0IEwtMzYgOTAgTC0zNCAxMTQiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0yNiA0NCBMLTMyLjAgNzEuNiIgc3Ryb2tlPSIjQ0ZEOERDIiBzdHJva2Utd2lkdGg9IjE3IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ0IEwtMzIuMCA3MS42IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0zNCIgY3k9IjExNCIgcj0iNi41IiBmaWxsPSIjRjJCODgwIi8+PHBhdGggZD0iTTI2IDQ0IEwzOCA5NiBMMjcgMTM2IiBzdHJva2U9IiNGMkI4ODAiIHN0cm9rZS13aWR0aD0iMTEiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0NCBMMzMuMiA3NS4yIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0NCBMMzMuMiA3NS4yIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjI3IiBjeT0iMTM2IiByPSI2LjUiIGZpbGw9IiNGMkI4ODAiLz48ZWxsaXBzZSBjeD0iMTIuNSIgY3k9IjE0MCIgcng9IjgiIHJ5PSI2IiBmaWxsPSIjRTUzOTM1Ii8+PHJlY3QgeD0iNSIgeT0iMTM2IiB3aWR0aD0iMTUiIGhlaWdodD0iOCIgcng9IjMiIGZpbGw9IiNGRkUwQjIiIHN0cm9rZT0iI0Q3QTg2RSIgc3Ryb2tlLXdpZHRoPSIxIiB0cmFuc2Zvcm09InJvdGF0ZSgtMjAgMTIuNSAxNDApIi8+PC9nPjwvc3ZnPg==",
+     "imageAlt": "Anak menangis sambil memegang lutut yang lecet"
     },
+    {
+     "q": "Perhatikan gambar! Mimik wajah anak tersebut menunjukkan perasaan ....",
+     "options": [
+      "Takut",
+      "Senang",
+      "Marah"
+     ],
+     "answer": 1,
+     "hint": "B. Senang",
+     "explanation": "Jawaban yang tepat adalah Senang. Anak tersenyum lebar dan melompat menerima hadiah, tanda ia merasa senang.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxwYXRoIGQ9Ik0wIDIyOCBINDAwIFYyODQgUTQwMCAzMDAgMzg0IDMwMCBIMTYgUTAgMzAwIDAgMjg0WiIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjYwIiB5PSI1MCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNFQzQwN0EiIHRyYW5zZm9ybT0icm90YXRlKDIwIDYwIDUwKSIvPjxyZWN0IHg9IjExMCIgeT0iOTAiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjNDJBNUY1IiB0cmFuc2Zvcm09InJvdGF0ZSg0MCAxMTAgOTApIi8+PHJlY3QgeD0iMzEwIiB5PSI2MCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNGREQ4MzUiIHRyYW5zZm9ybT0icm90YXRlKDEwIDMxMCA2MCkiLz48cmVjdCB4PSIzNDAiIHk9IjEzMCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiM2NkJCNkEiIHRyYW5zZm9ybT0icm90YXRlKDYwIDM0MCAxMzApIi8+PHJlY3QgeD0iODAiIHk9IjE1MCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNGQjhDMDAiIHRyYW5zZm9ybT0icm90YXRlKDMwIDgwIDE1MCkiLz48cmVjdCB4PSIzMDAiIHk9IjE3MCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNFQzQwN0EiIHRyYW5zZm9ybT0icm90YXRlKDE1IDMwMCAxNzApIi8+PHBhdGggZD0iTTcwIDk4IFE3NSAxNTAgMTAwIDE5MCIgc3Ryb2tlPSIjOTBBNEFFIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiLz48ZWxsaXBzZSBjeD0iNzAiIGN5PSI3MCIgcng9IjI0IiByeT0iMzAiIGZpbGw9IiNFNTM5MzUiLz48ZWxsaXBzZSBjeD0iNjIiIGN5PSI2MCIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuNCIvPjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIyMzAiIHJ4PSI0MCIgcnk9IjYiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4xMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCwzOCkgc2NhbGUoMSkiPjxyZWN0IHg9Ii0xOSIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iNiIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PGVsbGlwc2UgY3g9Ii0xNCIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIxMyIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxyZWN0IHg9Ii0yNyIgeT0iODgiIHdpZHRoPSI1NCIgaGVpZ2h0PSIzMCIgcng9IjYiIGZpbGw9IiNFNTM5MzUiLz48cmVjdCB4PSItNiIgeT0iMjYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9Ii0yNyIgeT0iMzQiIHdpZHRoPSI1NCIgaGVpZ2h0PSI2MiIgcng9IjEyIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgcj0iMzQiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNLTMzIC02IEEzNCAzNCAwIDAgMSAzMyAtNiBRMjIgLTI2IDAgLTIyIFEtMjIgLTI2IC0zMyAtNloiIGZpbGw9IiMzRTI3MjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDApIj48cGF0aCBkPSJNLTE4IDMgUS0xMiAtNyAtNiAzIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTYgMyBRMTIgLTcgMTggMyIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMTUgMTQgUTAgNDMgMTUgMTRaIiBmaWxsPSIjQjcxQzFDIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSIyNSIgcng9IjYiIHJ5PSIzLjUiIGZpbGw9IiNFRjlBOUEiLz48Y2lyY2xlIGN4PSItMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0Y0OEZCMSIgb3BhY2l0eT0iMC42Ii8+PGNpcmNsZSBjeD0iMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0Y0OEZCMSIgb3BhY2l0eT0iMC42Ii8+PC9nPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zNiA2OCBMLTIyIDcyIiBzdHJva2U9IiNGMkI4ODAiIHN0cm9rZS13aWR0aD0iMTEiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zMi4wIDU4LjQiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0yNiA0NCBMLTMyLjAgNTguNCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSItMjIiIGN5PSI3MiIgcj0iNi41IiBmaWxsPSIjRjJCODgwIi8+PHBhdGggZD0iTTI2IDQ0IEwzNiA2OCBMMjIgNzIiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEwzMi4wIDU4LjQiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEwzMi4wIDU4LjQiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjIiIGN5PSI3MiIgcj0iNi41IiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iLTI0IiB5PSI1NiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjM0IiByeD0iMyIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9Ii00IiB5PSI1NiIgd2lkdGg9IjgiIGhlaWdodD0iMzQiIGZpbGw9IiNGREQ4MzUiLz48cmVjdCB4PSItMjQiIHk9IjY5IiB3aWR0aD0iNDgiIGhlaWdodD0iNyIgZmlsbD0iI0ZERDgzNSIvPjxjaXJjbGUgY3g9Ii02IiBjeT0iNTIiIHI9IjciIGZpbGw9IiNGREQ4MzUiLz48Y2lyY2xlIGN4PSI2IiBjeT0iNTIiIHI9IjciIGZpbGw9IiNGREQ4MzUiLz48L2c+PC9zdmc+",
+     "imageAlt": "Anak tersenyum lebar melompat sambil memegang hadiah ulang tahun"
+    },
+    {
+     "q": "Perhatikan gambar! Mimik yang tampak pada gambar adalah ....",
+     "options": [
+      "Malu-malu",
+      "Mengantuk",
+      "Kesal atau marah"
+     ],
+     "answer": 2,
+     "hint": "C. Kesal atau marah",
+     "explanation": "Jawaban yang tepat adalah Kesal atau marah. Dahi berkerut dan tangan bersedekap karena mainannya direbut menunjukkan perasaan kesal atau marah.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxwYXRoIGQ9Ik0wIDIyOCBINDAwIFYyODQgUTQwMCAzMDAgMzg0IDMwMCBIMTYgUTAgMzAwIDAgMjg0WiIgZmlsbD0iI0U4RDlCNSIvPjxlbGxpcHNlIGN4PSIxNDAiIGN5PSIyMzAiIHJ4PSI0NiIgcnk9IjciIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4xMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCw2MCkgc2NhbGUoMSkiPjxyZWN0IHg9Ii0xOSIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iNiIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PGVsbGlwc2UgY3g9Ii0xNCIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIxMyIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxyZWN0IHg9Ii0yNyIgeT0iODgiIHdpZHRoPSI1NCIgaGVpZ2h0PSIzMCIgcng9IjYiIGZpbGw9IiNFNTM5MzUiLz48cmVjdCB4PSItNiIgeT0iMjYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9Ii0yNyIgeT0iMzQiIHdpZHRoPSI1NCIgaGVpZ2h0PSI2MiIgcng9IjEyIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgcj0iMzQiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNLTMzIC02IEEzNCAzNCAwIDAgMSAzMyAtNiBRMjIgLTI2IDAgLTIyIFEtMjIgLTI2IC0zMyAtNloiIGZpbGw9IiMzRTI3MjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDApIj48cGF0aCBkPSJNLTIyIC0xNCBMLTQgLTgiIHN0cm9rZT0iIzNFMjcyMyIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00IC04IEwyMiAtMTQiIHN0cm9rZT0iIzNFMjcyMyIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0xMiIgY3k9IjAiIHI9IjMuOCIgZmlsbD0iIzM3NDc0RiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMCIgcj0iMy44IiBmaWxsPSIjMzc0NzRGIi8+PHBhdGggZD0iTS0xMSAyNCBRMCAxMyAxMSAyNCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iLTIzIiBjeT0iMTQiIHI9IjYiIGZpbGw9IiNFRjUzNTAiIG9wYWNpdHk9IjAuNSIvPjxjaXJjbGUgY3g9IjIzIiBjeT0iMTQiIHI9IjYiIGZpbGw9IiNFRjUzNTAiIG9wYWNpdHk9IjAuNSIvPjwvZz48cGF0aCBkPSJNLTI2IDQ2IEwtNiA3NiBMMjQgNjIiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0yNiA0NiBMLTE0LjAgNjQuMCIgc3Ryb2tlPSIjQ0ZEOERDIiBzdHJva2Utd2lkdGg9IjE3IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ2IEwtMTQuMCA2NC4wIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iNjIiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjxwYXRoIGQ9Ik0yNiA0NiBMNiA3OCBMLTI0IDY0IiBzdHJva2U9IiNGMkI4ODAiIHN0cm9rZS13aWR0aD0iMTEiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0NiBMMTQuMCA2NS4yIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0NiBMMTQuMCA2NS4yIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0yNCIgY3k9IjY0IiByPSI2LjUiIGZpbGw9IiNGMkI4ODAiLz48L2c+PHJlY3QgeD0iMjYyIiB5PSIxNDAiIHdpZHRoPSI3MiIgaGVpZ2h0PSIyMiIgcng9IjciIGZpbGw9IiMxRTg4RTUiLz48cmVjdCB4PSIyNzgiIHk9IjEyNiIgd2lkdGg9IjQwIiBoZWlnaHQ9IjE4IiByeD0iNiIgZmlsbD0iIzFFODhFNSIvPjxyZWN0IHg9IjI4NCIgeT0iMTMwIiB3aWR0aD0iMTIiIGhlaWdodD0iMTEiIHJ4PSIyIiBmaWxsPSIjQkJERUZCIi8+PHJlY3QgeD0iMzAwIiB5PSIxMzAiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMSIgcng9IjIiIGZpbGw9IiNCQkRFRkIiLz48Y2lyY2xlIGN4PSIyODIiIGN5PSIxNjQiIHI9IjgiIGZpbGw9IiMyNjMyMzgiLz48Y2lyY2xlIGN4PSIzMTYiIGN5PSIxNjQiIHI9IjgiIGZpbGw9IiMyNjMyMzgiLz48cGF0aCBkPSJNNDAyIDE1MCBMMzM2IDE1MCIgc3Ryb2tlPSIjRjJCODgwIiBzdHJva2Utd2lkdGg9IjEzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIzMzIiIGN5PSIxNTAiIHI9IjEwIiBmaWxsPSIjRjJCODgwIi8+PHBhdGggZD0iTTI1MCAxMzAgbC0xNCAtOCIgc3Ryb2tlPSIjRTUzOTM1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNDYgMTUwIGwtMTQgLTgiIHN0cm9rZT0iI0U1MzkzNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjUwIDE3MCBsLTE0IC04IiBzdHJva2U9IiNFNTM5MzUiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+",
+     "imageAlt": "Anak berdahi berkerut dan bersedekap karena mainannya direbut"
+    },
+    {
+     "q": "Penulisan huruf kapital yang tepat pada awal kalimat adalah ....",
+     "options": [
+      "adik membaca buku cerita di teras.",
+      "Adik Membaca Buku Cerita di Teras.",
+      "Adik membaca buku cerita di teras."
+     ],
+     "answer": 2,
+     "hint": "C. Adik membaca buku cerita di teras.",
+     "explanation": "Jawaban yang tepat adalah Adik membaca buku cerita di teras. Huruf kapital dipakai pada huruf pertama di awal kalimat saja. Kata lainnya ditulis dengan huruf kecil."
+    },
+    {
+     "q": "Kalimat yang menggunakan huruf kapital dengan benar untuk nama orang dan nama kota adalah ....",
+     "options": [
+      "Budi dan Rina berlibur ke Bandung.",
+      "budi dan rina berlibur ke bandung.",
+      "Budi dan rina berlibur ke Bandung."
+     ],
+     "answer": 0,
+     "hint": "A. Budi dan Rina berlibur ke Bandung.",
+     "explanation": "Jawaban yang tepat adalah Budi dan Rina berlibur ke Bandung. Huruf kapital dipakai pada awal nama orang (Budi, Rina) dan nama kota (Bandung)."
+    },
+    {
+     "q": "Kalimat berikut yang salah menggunakan huruf kapital adalah ....",
+     "options": [
+      "Setiap hari Minggu, Edo membantu Ayah.",
+      "Rina dan Siti belajar kelompok di rumah.",
+      "Pada hari Senin, Ibu pergi ke Pasar."
+     ],
+     "answer": 2,
+     "hint": "C. Pada hari Senin, Ibu pergi ke Pasar.",
+     "explanation": "Jawaban yang tepat adalah Pada hari Senin, Ibu pergi ke Pasar. Kata pasar bukan nama tempat tertentu, jadi ditulis dengan huruf kecil: Pada hari Senin, Ibu pergi ke pasar."
+    },
+    {
+     "q": "Perhatikan gambar! Cara menenangkan perasaan yang dilakukan anak tersebut adalah ....",
+     "options": [
+      "Menarik napas dalam-dalam",
+      "Berteriak sekuat tenaga",
+      "Menangis sambil berlari"
+     ],
+     "answer": 0,
+     "hint": "A. Menarik napas dalam-dalam",
+     "explanation": "Jawaban yang tepat adalah Menarik napas dalam-dalam. Menarik napas dalam-dalam membantu tubuh dan perasaan menjadi lebih tenang.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxwYXRoIGQ9Ik0wIDIyOCBINDAwIFYyODQgUTQwMCAzMDAgMzg0IDMwMCBIMTYgUTAgMzAwIDAgMjg0WiIgZmlsbD0iI0U4RDlCNSIvPjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIyMzAiIHJ4PSI2MCIgcnk9IjciIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4xMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCw2MCkgc2NhbGUoMSkiPjxyZWN0IHg9Ii0zMCIgeT0iNDQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MiIgcng9IjgiIGZpbGw9IiNCQ0FBQTQiLz48cmVjdCB4PSItMTkiIHk9IjExMiIgd2lkdGg9IjEzIiBoZWlnaHQ9IjUwIiByeD0iNSIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9IjYiIHk9IjExMiIgd2lkdGg9IjEzIiBoZWlnaHQ9IjUwIiByeD0iNSIgZmlsbD0iI0YyQjg4MCIvPjxlbGxpcHNlIGN4PSItMTQiIGN5PSIxNjQiIHJ4PSIxMiIgcnk9IjYiIGZpbGw9IiMyNjMyMzgiLz48ZWxsaXBzZSBjeD0iMTMiIGN5PSIxNjQiIHJ4PSIxMiIgcnk9IjYiIGZpbGw9IiMyNjMyMzgiLz48cmVjdCB4PSItMjciIHk9Ijg4IiB3aWR0aD0iNTQiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjRTUzOTM1Ii8+PHJlY3QgeD0iLTYiIHk9IjI2IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIGZpbGw9IiNGMkI4ODAiLz48cmVjdCB4PSItMjciIHk9IjM0IiB3aWR0aD0iNTQiIGhlaWdodD0iNjIiIHJ4PSIxMiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjQ0ZEOERDIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIHI9IjM0IiBmaWxsPSIjRjJCODgwIi8+PHBhdGggZD0iTS0zMyAtNiBBMzQgMzQgMCAwIDEgMzMgLTYgUTIyIC0yNiAwIC0yMiBRLTIyIC0yNiAtMzMgLTZaIiBmaWxsPSIjM0UyNzIzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwwKSI+PHBhdGggZD0iTS0xOCAwIFEtMTIgNiAtNiAwIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTYgMCBRMTIgNiAxOCAwIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTS05IDE3IFEwIDI2IDkgMTciIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSItMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0Y0OEZCMSIgb3BhY2l0eT0iMC41Ii8+PGNpcmNsZSBjeD0iMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0Y0OEZCMSIgb3BhY2l0eT0iMC41Ii8+PC9nPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zOCA2OCBMLTkgNjIiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0yNiA0NCBMLTMzLjIgNTguNCIgc3Ryb2tlPSIjQ0ZEOERDIiBzdHJva2Utd2lkdGg9IjE3IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ0IEwtMzMuMiA1OC40IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii05IiBjeT0iNjIiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjxwYXRoIGQ9Ik0yNiA0NCBMMzggNjggTDkgNjIiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEwzMy4yIDU4LjQiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEwzMy4yIDU4LjQiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iOSIgY3k9IjYyIiByPSI2LjUiIGZpbGw9IiNGMkI4ODAiLz48cmVjdCB4PSItNDIiIHk9Ijk4IiB3aWR0aD0iODQiIGhlaWdodD0iMTAiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iLTM4IiB5PSIxMDgiIHdpZHRoPSI3IiBoZWlnaHQ9IjYwIiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iMzEiIHk9IjEwOCIgd2lkdGg9IjciIGhlaWdodD0iNjAiIGZpbGw9IiM2RDRDNDEiLz48cGF0aCBkPSJNOTIgLTQgUTcwIDQgNDggMTQiIHN0cm9rZT0iIzRGQzNGNyIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDQgMTQgTDU2IDYgTDU4IDIwWiIgZmlsbD0iIzRGQzNGNyIvPjxwYXRoIGQ9Ik05NiAyNCBRNzQgMjggNTAgMjQiIHN0cm9rZT0iIzRGQzNGNyIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDYgMjQgTDU4IDE3IEw1OCAzMVoiIGZpbGw9IiM0RkMzRjciLz48L2c+PC9zdmc+",
+     "imageAlt": "Anak duduk tenang di kursi sambil menarik napas dalam"
+    },
+    {
+     "q": "Saat merasa sangat gugup sebelum maju membacakan puisi, sikap yang paling tepat untuk menenangkan diri adalah ....",
+     "options": [
+      "Segera pulang meninggalkan kelas",
+      "Marah kepada teman sebangku",
+      "Menarik napas pelan dan berdoa"
+     ],
+     "answer": 2,
+     "hint": "C. Menarik napas pelan dan berdoa",
+     "explanation": "Jawaban yang tepat adalah Menarik napas pelan dan berdoa. Menarik napas pelan dan berdoa membantu kita tenang saat gugup."
+    },
+    {
+     "q": "Ketika marah karena gambarmu tertumpah air, langkah terbaik untuk menenangkan perasaan sebelum bertindak adalah ....",
+     "options": [
+      "Merobek kertas gambar milik teman di sebelahmu",
+      "Menjauh sejenak, tarik napas, lalu bercerita kepada guru",
+      "Melempar botol air ke lantai kelas"
+     ],
+     "answer": 1,
+     "hint": "B. Menjauh sejenak, tarik napas, lalu bercerita kepada guru",
+     "explanation": "Jawaban yang tepat adalah Menjauh sejenak, tarik napas, lalu bercerita kepada guru. Saat marah, kita perlu menjauh sebentar, menarik napas, lalu bercerita kepada guru. Merobek atau melempar barang justru merugikan."
+    },
+    {
+     "q": "Kata tanya yang tepat untuk menanyakan alasan atau sebab suatu peristiwa adalah ....",
+     "options": [
+      "Siapa",
+      "Berapa",
+      "Mengapa"
+     ],
+     "answer": 2,
+     "hint": "C. Mengapa",
+     "explanation": "Jawaban yang tepat adalah Mengapa. Mengapa dipakai untuk menanyakan sebab atau alasan. Siapa menanyakan orang dan berapa menanyakan jumlah."
+    },
+    {
+     "q": "Kalimat tanya yang tepat untuk menanyakan cara membuat layang-layang adalah ....",
+     "options": [
+      "Mengapa layang-layang itu berwarna biru?",
+      "Bagaimana cara membuat layang-layang?",
+      "Kapan kita bermain layang-layang?"
+     ],
+     "answer": 1,
+     "hint": "B. Bagaimana cara membuat layang-layang?",
+     "explanation": "Jawaban yang tepat adalah Bagaimana cara membuat layang-layang. Bagaimana dipakai untuk menanyakan cara. Mengapa menanyakan sebab dan kapan menanyakan waktu."
+    },
+    {
+     "q": "Jawaban yang sesuai untuk pertanyaan “Mengapa pohon mangga itu berbuah lebat?” adalah ....",
+     "options": [
+      "Di halaman belakang rumah kakek",
+      "Pada musim kemarau tahun lalu",
+      "Karena disiram dan diberi pupuk secara teratur"
+     ],
+     "answer": 2,
+     "hint": "C. Karena disiram dan diberi pupuk secara teratur",
+     "explanation": "Jawaban yang tepat adalah Karena disiram dan diberi pupuk secara teratur. Pertanyaan mengapa dijawab dengan alasan yang diawali kata karena. Pilihan lain menjawab tempat dan waktu."
+    },
+    {
+     "q": "Pada kalimat “Rani menyapu halaman”, kata yang menunjukkan pelaku (subjek) adalah ....",
+     "options": [
+      "Rani",
+      "menyapu",
+      "halaman"
+     ],
+     "answer": 0,
+     "hint": "A. Rani",
+     "explanation": "Jawaban yang tepat adalah Rani. Subjek adalah pelaku kegiatan. Yang menyapu halaman adalah Rani."
+    },
+    {
+     "q": "Pada kalimat “Kakak membaca komik”, kata yang menjadi objek adalah ....",
+     "options": [
+      "membaca",
+      "komik",
+      "Kakak"
+     ],
+     "answer": 1,
+     "hint": "B. komik",
+     "explanation": "Jawaban yang tepat adalah komik. Objek adalah sasaran kegiatan. Yang dibaca Kakak adalah komik."
+    },
+    {
+     "q": "Susunan kalimat berpola Subjek - Predikat - Objek yang tepat adalah ....",
+     "options": [
+      "Mencuci mobil Ayah.",
+      "Ayah mencuci mobil.",
+      "Mobil Ayah mencuci."
+     ],
+     "answer": 1,
+     "hint": "B. Ayah mencuci mobil.",
+     "explanation": "Jawaban yang tepat adalah Ayah mencuci mobil. Pola S-P-O: Ayah (subjek), mencuci (predikat), mobil (objek)."
+    },
+    {
+     "q": "Perhatikan diagram jumlah buku cerita pada gambar! Siswa yang memiliki buku cerita paling banyak adalah ....",
+     "options": [
+      "Sinta",
+      "Toni",
+      "Lia"
+     ],
+     "answer": 0,
+     "hint": "A. Sinta",
+     "explanation": "Jawaban yang tepat adalah Sinta. Batang Sinta paling tinggi, yaitu 8 buku, sehingga Sinta memiliki buku cerita paling banyak.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjx0ZXh0IHg9IjIwMCIgeT0iMjgiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPkp1bWxhaCBCdWt1IENlcml0YSBTaXN3YSBLZWxhcyAyPC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjIzNi4wIiB4Mj0iMzcyIiB5Mj0iMjM2LjAiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjI0MC4wIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjA8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iMTk5LjIiIHgyPSIzNzIiIHkyPSIxOTkuMiIgc3Ryb2tlPSIjRDdDQ0M4IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI1NCIgeT0iMjAzLjIiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzM3NDc0RiI+MjwvdGV4dD48bGluZSB4MT0iNjIiIHkxPSIxNjIuNCIgeDI9IjM3MiIgeTI9IjE2Mi40IiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjU0IiB5PSIxNjYuNCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMzc0NzRGIj40PC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjEyNS42IiB4Mj0iMzcyIiB5Mj0iMTI1LjYiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjEyOS42IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjY8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iODguOCIgeDI9IjM3MiIgeTI9Ijg4LjgiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjkyLjgwMDAwMDAwMDAwMDAxIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjg8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iNTIuMCIgeDI9IjM3MiIgeTI9IjUyLjAiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjU2LjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzM3NDc0RiI+MTA8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iNTIiIHgyPSI2MiIgeTI9IjIzNiIgc3Ryb2tlPSIjOEQ2RTYzIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iNjIiIHkxPSIyMzYiIHgyPSIzNzIiIHkyPSIyMzYiIHN0cm9rZT0iIzhENkU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iNzcuOCIgeT0iMTQ0LjAiIHdpZHRoPSI0NiIgaGVpZ2h0PSI5Mi4wIiByeD0iNCIgZmlsbD0iIzQyQTVGNSIvPjx0ZXh0IHg9IjEwMC44IiB5PSIxMzguMCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIiBmb250LXdlaWdodD0iYm9sZCI+NTwvdGV4dD48dGV4dCB4PSIxMDAuOCIgeT0iMjU2IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzNzQ3NEYiPlRvbmk8L3RleHQ+PHJlY3QgeD0iMTU1LjIiIHk9Ijg4LjgiIHdpZHRoPSI0NiIgaGVpZ2h0PSIxNDcuMiIgcng9IjQiIGZpbGw9IiNFQzQwN0EiLz48dGV4dCB4PSIxNzguMiIgeT0iODIuOCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIiBmb250LXdlaWdodD0iYm9sZCI+ODwvdGV4dD48dGV4dCB4PSIxNzguMiIgeT0iMjU2IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzNzQ3NEYiPlNpbnRhPC90ZXh0PjxyZWN0IHg9IjIzMi44IiB5PSIxNjIuNCIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjczLjYiIHJ4PSI0IiBmaWxsPSIjNjZCQjZBIi8+PHRleHQgeD0iMjU1LjgiIHk9IjE1Ni40IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzNzQ3NEYiIGZvbnQtd2VpZ2h0PSJib2xkIj40PC90ZXh0Pjx0ZXh0IHg9IjI1NS44IiB5PSIyNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiI+RG9uaTwvdGV4dD48cmVjdCB4PSIzMTAuMiIgeT0iMTI1LjYiIHdpZHRoPSI0NiIgaGVpZ2h0PSIxMTAuNCIgcng9IjQiIGZpbGw9IiNGRkE3MjYiLz48dGV4dCB4PSIzMzMuMiIgeT0iMTE5LjYiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPjY8L3RleHQ+PHRleHQgeD0iMzMzLjIiIHk9IjI1NiIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj5MaWE8L3RleHQ+PC9zdmc+",
+     "imageAlt": "Diagram batang jumlah buku cerita siswa kelas 2: Toni 5, Sinta 8, Doni 4, Lia 6"
+    },
+    {
+     "q": "Perhatikan diagram jumlah buku cerita pada gambar! Jumlah buku cerita yang dimiliki Doni adalah ....",
+     "options": [
+      "4 buku",
+      "5 buku",
+      "6 buku"
+     ],
+     "answer": 0,
+     "hint": "A. 4 buku",
+     "explanation": "Jawaban yang tepat adalah 4 buku. Batang Doni menunjukkan angka 4, jadi Doni memiliki 4 buku.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjx0ZXh0IHg9IjIwMCIgeT0iMjgiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPkp1bWxhaCBCdWt1IENlcml0YSBTaXN3YSBLZWxhcyAyPC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjIzNi4wIiB4Mj0iMzcyIiB5Mj0iMjM2LjAiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjI0MC4wIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjA8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iMTk5LjIiIHgyPSIzNzIiIHkyPSIxOTkuMiIgc3Ryb2tlPSIjRDdDQ0M4IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI1NCIgeT0iMjAzLjIiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzM3NDc0RiI+MjwvdGV4dD48bGluZSB4MT0iNjIiIHkxPSIxNjIuNCIgeDI9IjM3MiIgeTI9IjE2Mi40IiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjU0IiB5PSIxNjYuNCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMzc0NzRGIj40PC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjEyNS42IiB4Mj0iMzcyIiB5Mj0iMTI1LjYiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjEyOS42IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjY8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iODguOCIgeDI9IjM3MiIgeTI9Ijg4LjgiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjkyLjgwMDAwMDAwMDAwMDAxIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjg8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iNTIuMCIgeDI9IjM3MiIgeTI9IjUyLjAiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjU2LjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzM3NDc0RiI+MTA8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iNTIiIHgyPSI2MiIgeTI9IjIzNiIgc3Ryb2tlPSIjOEQ2RTYzIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iNjIiIHkxPSIyMzYiIHgyPSIzNzIiIHkyPSIyMzYiIHN0cm9rZT0iIzhENkU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iNzcuOCIgeT0iMTQ0LjAiIHdpZHRoPSI0NiIgaGVpZ2h0PSI5Mi4wIiByeD0iNCIgZmlsbD0iIzQyQTVGNSIvPjx0ZXh0IHg9IjEwMC44IiB5PSIxMzguMCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIiBmb250LXdlaWdodD0iYm9sZCI+NTwvdGV4dD48dGV4dCB4PSIxMDAuOCIgeT0iMjU2IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzNzQ3NEYiPlRvbmk8L3RleHQ+PHJlY3QgeD0iMTU1LjIiIHk9Ijg4LjgiIHdpZHRoPSI0NiIgaGVpZ2h0PSIxNDcuMiIgcng9IjQiIGZpbGw9IiNFQzQwN0EiLz48dGV4dCB4PSIxNzguMiIgeT0iODIuOCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIiBmb250LXdlaWdodD0iYm9sZCI+ODwvdGV4dD48dGV4dCB4PSIxNzguMiIgeT0iMjU2IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzNzQ3NEYiPlNpbnRhPC90ZXh0PjxyZWN0IHg9IjIzMi44IiB5PSIxNjIuNCIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjczLjYiIHJ4PSI0IiBmaWxsPSIjNjZCQjZBIi8+PHRleHQgeD0iMjU1LjgiIHk9IjE1Ni40IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzNzQ3NEYiIGZvbnQtd2VpZ2h0PSJib2xkIj40PC90ZXh0Pjx0ZXh0IHg9IjI1NS44IiB5PSIyNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiI+RG9uaTwvdGV4dD48cmVjdCB4PSIzMTAuMiIgeT0iMTI1LjYiIHdpZHRoPSI0NiIgaGVpZ2h0PSIxMTAuNCIgcng9IjQiIGZpbGw9IiNGRkE3MjYiLz48dGV4dCB4PSIzMzMuMiIgeT0iMTE5LjYiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPjY8L3RleHQ+PHRleHQgeD0iMzMzLjIiIHk9IjI1NiIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj5MaWE8L3RleHQ+PC9zdmc+",
+     "imageAlt": "Diagram batang jumlah buku cerita siswa kelas 2: Toni 5, Sinta 8, Doni 4, Lia 6"
+    },
+    {
+     "q": "Perhatikan grafik buah kesukaan siswa pada gambar! Selisih banyak anak yang menyukai apel dan mangga adalah ....",
+     "options": [
+      "2 anak",
+      "3 anak",
+      "4 anak"
+     ],
+     "answer": 2,
+     "hint": "C. 4 anak",
+     "explanation": "Jawaban yang tepat adalah 4 anak. Apel disukai 10 anak dan mangga 6 anak. Selisihnya 10 − 6 = 4 anak.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjx0ZXh0IHg9IjIwMCIgeT0iMjgiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPkJ1YWggS2VzdWthYW4gU2lzd2EgKGp1bWxhaCBhbmFrKTwvdGV4dD48bGluZSB4MT0iNjIiIHkxPSIyMzYuMCIgeDI9IjM3MiIgeTI9IjIzNi4wIiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjU0IiB5PSIyNDAuMCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMzc0NzRGIj4wPC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjIwNS4zIiB4Mj0iMzcyIiB5Mj0iMjA1LjMiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjIwOS4zMzMzMzMzMzMzMzMzNCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMzc0NzRGIj4yPC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjE3NC43IiB4Mj0iMzcyIiB5Mj0iMTc0LjciIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjE3OC42NjY2NjY2NjY2NjY2NiIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMzc0NzRGIj40PC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjE0NC4wIiB4Mj0iMzcyIiB5Mj0iMTQ0LjAiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9IjE0OC4wIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjY8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iMTEzLjMiIHgyPSIzNzIiIHkyPSIxMTMuMyIgc3Ryb2tlPSIjRDdDQ0M4IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSI1NCIgeT0iMTE3LjMzMzMzMzMzMzMzMzMzIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjg8L3RleHQ+PGxpbmUgeDE9IjYyIiB5MT0iODIuNyIgeDI9IjM3MiIgeTI9IjgyLjciIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iNTQiIHk9Ijg2LjY2NjY2NjY2NjY2NjY2IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjEwPC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjUyLjAiIHgyPSIzNzIiIHkyPSI1Mi4wIiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjU0IiB5PSI1Ni4wIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPjEyPC90ZXh0PjxsaW5lIHgxPSI2MiIgeTE9IjUyIiB4Mj0iNjIiIHkyPSIyMzYiIHN0cm9rZT0iIzhENkU2MyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjYyIiB5MT0iMjM2IiB4Mj0iMzcyIiB5Mj0iMjM2IiBzdHJva2U9IiM4RDZFNjMiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9Ijc3LjgiIHk9IjgyLjciIHdpZHRoPSI0NiIgaGVpZ2h0PSIxNTMuMyIgcng9IjQiIGZpbGw9IiNFNTM5MzUiLz48dGV4dCB4PSIxMDAuOCIgeT0iNzYuNyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIiBmb250LXdlaWdodD0iYm9sZCI+MTA8L3RleHQ+PHRleHQgeD0iMTAwLjgiIHk9IjI1NiIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj5BcGVsPC90ZXh0PjxyZWN0IHg9IjE1NS4yIiB5PSIxMjguNyIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjEwNy4zIiByeD0iNCIgZmlsbD0iI0ZCOEMwMCIvPjx0ZXh0IHg9IjE3OC4yIiB5PSIxMjIuNyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIiBmb250LXdlaWdodD0iYm9sZCI+NzwvdGV4dD48dGV4dCB4PSIxNzguMiIgeT0iMjU2IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzNzQ3NEYiPkplcnVrPC90ZXh0PjxyZWN0IHg9IjIzMi44IiB5PSI5OC4wIiB3aWR0aD0iNDYiIGhlaWdodD0iMTM4LjAiIHJ4PSI0IiBmaWxsPSIjRkREODM1Ii8+PHRleHQgeD0iMjU1LjgiIHk9IjkyLjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPjk8L3RleHQ+PHRleHQgeD0iMjU1LjgiIHk9IjI1NiIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj5QaXNhbmc8L3RleHQ+PHJlY3QgeD0iMzEwLjIiIHk9IjE0NC4wIiB3aWR0aD0iNDYiIGhlaWdodD0iOTIuMCIgcng9IjQiIGZpbGw9IiM5Q0NDNjUiLz48dGV4dCB4PSIzMzMuMiIgeT0iMTM4LjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPjY8L3RleHQ+PHRleHQgeD0iMzMzLjIiIHk9IjI1NiIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj5NYW5nZ2E8L3RleHQ+PC9zdmc+",
+     "imageAlt": "Grafik batang buah kesukaan siswa kelas 2: Apel 10, Jeruk 7, Pisang 9, Mangga 6"
+    },
+    {
+     "q": "Urutan kejadian mencuci tangan yang benar adalah ....",
+     "options": [
+      "Menggosok sela jari, membilas air bersih, lalu membasahi tangan dengan sabun",
+      "Membasahi tangan, memberi sabun, menggosok sela jari, lalu membilas air bersih",
+      "Memberi sabun, mengeringkan dengan handuk, lalu membasahi tangan"
+     ],
+     "answer": 1,
+     "hint": "B. Membasahi tangan, memberi sabun, menggosok sela jari, lalu membilas air bersih",
+     "explanation": "Jawaban yang tepat adalah Membasahi tangan, memberi sabun, menggosok sela jari, lalu membilas air bersih. Urutan yang benar: membasahi tangan, memberi sabun, menggosok sela jari, lalu membilas dengan air bersih."
+    },
+    {
+     "q": "Perhatikan gambar! Urutan kejadian dari awal hingga akhir adalah ....",
+     "options": [
+      "1 - 2 - 3",
+      "2 - 1 - 3",
+      "3 - 2 - 1"
+     ],
+     "answer": 0,
+     "hint": "A. 1 - 2 - 3",
+     "explanation": "Jawaban yang tepat adalah 1 - 2 - 3. Biji ditanam lebih dulu (1), lalu muncul tunas kecil (2), kemudian tumbuh tanaman berbunga (3).",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjx0ZXh0IHg9IjIwMCIgeT0iMzAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPlBlcnR1bWJ1aGFuIFRhbmFtYW48L3RleHQ+PHJlY3QgeD0iMTQiIHk9IjQ1IiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjE5MCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNCAxNzIgSDEyMiBWMjIzIFExMjIgMjM1IDExMCAyMzUgSDI2IFExNCAyMzUgMTQgMjIzWiIgZmlsbD0iIzhENkU2MyIvPjxjaXJjbGUgY3g9IjM2IiBjeT0iNjciIHI9IjE0IiBmaWxsPSIjRkI4QzAwIi8+PHRleHQgeD0iMzYiIHk9IjczIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxlbGxpcHNlIGN4PSI2OCIgY3k9IjE3OCIgcng9IjE2IiByeT0iOCIgZmlsbD0iIzVENDAzNyIvPjxlbGxpcHNlIGN4PSI2OCIgY3k9IjE3NiIgcng9IjYiIHJ5PSI4IiBmaWxsPSIjRDdBODZFIi8+PGVsbGlwc2UgY3g9IjY4IiBjeT0iMTA4IiByeD0iNiIgcnk9IjkiIGZpbGw9IiNEN0E4NkUiLz48cGF0aCBkPSJNNjggMTIyIEw2OCAxNTAiIHN0cm9rZT0iI0ZCOEMwMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI1IDQiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJNNjEgMTQ4IEw2OCAxNjAgTDc1IDE0OFoiIGZpbGw9IiNGQjhDMDAiLz48cmVjdCB4PSIxNDYiIHk9IjQ1IiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjE5MCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNDYgMTcyIEgyNTQgVjIyMyBRMjU0IDIzNSAyNDIgMjM1IEgxNTggUTE0NiAyMzUgMTQ2IDIyM1oiIGZpbGw9IiM4RDZFNjMiLz48Y2lyY2xlIGN4PSIxNjgiIGN5PSI2NyIgcj0iMTQiIGZpbGw9IiNGQjhDMDAiLz48dGV4dCB4PSIxNjgiIHk9IjczIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxwYXRoIGQ9Ik0yMDAgMTcyIEwyMDAgMTQwIiBzdHJva2U9IiM0M0EwNDciIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIwMCAxNTAgUTE3NCAxMjggMTcwIDE0MiBRMTg2IDE1OCAyMDAgMTUwWiIgZmlsbD0iIzY2QkI2QSIvPjxwYXRoIGQ9Ik0yMDAgMTUwIFEyMjYgMTI4IDIzMCAxNDIgUTIxNCAxNTggMjAwIDE1MFoiIGZpbGw9IiM2NkJCNkEiLz48cmVjdCB4PSIyNzgiIHk9IjQ1IiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjE5MCIgcng9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0yNzggMTcyIEgzODYgVjIyMyBRMzg2IDIzNSAzNzQgMjM1IEgyOTAgUTI3OCAyMzUgMjc4IDIyM1oiIGZpbGw9IiM4RDZFNjMiLz48Y2lyY2xlIGN4PSIzMDAiIGN5PSI2NyIgcj0iMTQiIGZpbGw9IiNGQjhDMDAiLz48dGV4dCB4PSIzMDAiIHk9IjczIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PjxwYXRoIGQ9Ik0zMzIgMTcyIEwzMzIgMTAwIiBzdHJva2U9IiM0M0EwNDciIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMzMiAxNTAgUTMwMiAxMjggMjk2IDE0NCBRMzE2IDE2MCAzMzIgMTUwWiIgZmlsbD0iIzY2QkI2QSIvPjxwYXRoIGQ9Ik0zMzIgMTMyIFEzNjIgMTEwIDM2OCAxMjYgUTM0OCAxNDIgMzMyIDEzMloiIGZpbGw9IiM2NkJCNkEiLz48Y2lyY2xlIGN4PSIzNDguMCIgY3k9Ijg4LjAiIHI9IjExIiBmaWxsPSIjRjQ4RkIxIi8+PGNpcmNsZSBjeD0iMzQwLjAiIGN5PSIxMDEuOSIgcj0iMTEiIGZpbGw9IiNGNDhGQjEiLz48Y2lyY2xlIGN4PSIzMjQuMCIgY3k9IjEwMS45IiByPSIxMSIgZmlsbD0iI0Y0OEZCMSIvPjxjaXJjbGUgY3g9IjMxNi4wIiBjeT0iODguMCIgcj0iMTEiIGZpbGw9IiNGNDhGQjEiLz48Y2lyY2xlIGN4PSIzMjQuMCIgY3k9Ijc0LjEiIHI9IjExIiBmaWxsPSIjRjQ4RkIxIi8+PGNpcmNsZSBjeD0iMzQwLjAiIGN5PSI3NC4xIiByPSIxMSIgZmlsbD0iI0Y0OEZCMSIvPjxjaXJjbGUgY3g9IjMzMiIgY3k9Ijg4IiByPSI5IiBmaWxsPSIjRkREODM1Ii8+PHBhdGggZD0iTTEyOCAxMzUgTDE0MiAxNDIgTDEyOCAxNDlaIiBmaWxsPSIjRkI4QzAwIi8+PHBhdGggZD0iTTI2MCAxMzUgTDI3NCAxNDIgTDI2MCAxNDlaIiBmaWxsPSIjRkI4QzAwIi8+PC9zdmc+",
+     "imageAlt": "Tiga gambar urutan tumbuhnya tanaman: biji ditanam, tunas muncul, tanaman berbunga"
+    },
+    {
+     "q": "Perhatikan kalimat acak berikut!\n(A) Sinta merapikan tempat tidur.\n(B) Sinta bangun pagi pukul lima.\n(C) Sinta sarapan bersama keluarga.\nUrutan kejadian yang paling logis pada pagi hari adalah ....",
+     "options": [
+      "A - B - C",
+      "B - A - C",
+      "C - B - A"
+     ],
+     "answer": 1,
+     "hint": "B. B - A - C",
+     "explanation": "Jawaban yang tepat adalah B - A - C. Sinta bangun pagi dulu (B), lalu merapikan tempat tidur (A), kemudian sarapan (C)."
+    },
+    {
+     "q": "Kalimat berikut yang termasuk kalimat perintah adalah ....",
+     "options": [
+      "Buanglah sampah pada tempatnya!",
+      "Siapa yang membuang sampah di selokan?",
+      "Beni membuang sampah di tempat sampah."
+     ],
+     "answer": 0,
+     "hint": "A. Buanglah sampah pada tempatnya!",
+     "explanation": "Jawaban yang tepat adalah Buanglah sampah pada tempatnya. Kalimat perintah berisi suruhan atau larangan dan biasanya diakhiri tanda seru. Pilihan lain berupa kalimat tanya dan kalimat berita."
+    },
+    {
+     "q": "Perhatikan gambar! Kalimat perintah yang sesuai dengan gambar adalah ....",
+     "options": [
+      "Bukalah halaman pertama buku ini!",
+      "Mengapa buku catatan kalian kotor?",
+      "Tutuplah buku catatan kalian!"
+     ],
+     "answer": 2,
+     "hint": "C. Tutuplah buku catatan kalian!",
+     "explanation": "Jawaban yang tepat adalah Tutuplah buku catatan kalian. Gambar menunjukkan murid menutup buku catatan, jadi perintah yang sesuai adalah menutup buku catatan.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxwYXRoIGQ9Ik0wIDIzOCBINDAwIFYyODQgUTQwMCAzMDAgMzg0IDMwMCBIMTYgUTAgMzAwIDAgMjg0WiIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjE1MCIgeT0iMjIiIHdpZHRoPSIyMzIiIGhlaWdodD0iMTEyIiByeD0iNiIgZmlsbD0iIzJFN0QzMiIgc3Ryb2tlPSIjOEQ2RTYzIiBzdHJva2Utd2lkdGg9IjYiLz48cGF0aCBkPSJNMTcwIDUyIEgzMDAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBvcGFjaXR5PSIuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTE3MCA3NCBIMzQwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMyIgb3BhY2l0eT0iLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0xNzAgOTYgSDI4MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIG9wYWNpdHk9Ii44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJNMTcwIDExNiBIMzIwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMyIgb3BhY2l0eT0iLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjE1MCIgeT0iMTM0IiB3aWR0aD0iMjMyIiBoZWlnaHQ9IjYiIGZpbGw9IiM4RDZFNjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3OCw2Mikgc2NhbGUoMSkiPjxyZWN0IHg9Ii0xOSIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iNiIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PGVsbGlwc2UgY3g9Ii0xNCIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIxMyIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxwYXRoIGQ9Ik0tMjcgOTAgTDI3IDkwIEwzMyAxMjQgTC0zMyAxMjRaIiBmaWxsPSIjNUUzNUIxIi8+PHJlY3QgeD0iLTYiIHk9IjI2IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIGZpbGw9IiNGMkI4ODAiLz48cmVjdCB4PSItMjciIHk9IjM0IiB3aWR0aD0iNTQiIGhlaWdodD0iNjIiIHJ4PSIxMiIgZmlsbD0iIzdFNTdDMiIgc3Ryb2tlPSIjQ0ZEOERDIiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMCIgY3k9IjQwIiByeD0iNDgiIHJ5PSIyNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjQ0ZEOERDIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIHI9IjQwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iMyIgcng9IjI4IiByeT0iMzEiIGZpbGw9IiNGMkI4ODAiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDMpIj48cGF0aCBkPSJNLTE4IDMgUS0xMiAtNyAtNiAzIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTYgMyBRMTIgLTcgMTggMyIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMTUgMTQgUTAgNDMgMTUgMTRaIiBmaWxsPSIjQjcxQzFDIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSIyNSIgcng9IjYiIHJ5PSIzLjUiIGZpbGw9IiNFRjlBOUEiLz48Y2lyY2xlIGN4PSItMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0Y0OEZCMSIgb3BhY2l0eT0iMC42Ii8+PGNpcmNsZSBjeD0iMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0Y0OEZCMSIgb3BhY2l0eT0iMC42Ii8+PC9nPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zNCA5MCBMLTMwIDExMiIgc3Ryb2tlPSIjRjJCODgwIiBzdHJva2Utd2lkdGg9IjExIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ0IEwtMzAuOCA3MS42IiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zMC44IDcxLjYiIHN0cm9rZT0iIzdFNTdDMiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTMwIiBjeT0iMTEyIiByPSI2LjUiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNMjYgNDIgTDY2IDUyIEwxMDAgMzAiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQyIEw1MC4wIDQ4LjAiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQyIEw1MC4wIDQ4LjAiIHN0cm9rZT0iIzdFNTdDMiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMzAiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjxwYXRoIGQ9Ik0xMDAgMzAgTDE1MCAtNiIgc3Ryb2tlPSIjOEQ2RTYzIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDAsMTcyKSBzY2FsZSgwLjg1KSI+PHJlY3QgeD0iLTI3IiB5PSI4OCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9Ii02IiB5PSIyNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iLTI3IiB5PSIzNCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjYyIiByeD0iMTIiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSByPSIzNCIgZmlsbD0iI0YyQjg4MCIvPjxwYXRoIGQ9Ik0tMzMgLTYgQTM0IDM0IDAgMCAxIDMzIC02IFEyMiAtMjYgMCAtMjIgUS0yMiAtMjYgLTMzIC02WiIgZmlsbD0iIzNFMjcyMyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMCkiPjxwYXRoIGQ9Ik0tMTggMCBRLTEyIDYgLTYgMCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02IDAgUTEyIDYgMTggMCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tOSAxNyBRMCAyNiA5IDE3IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iLTIzIiBjeT0iMTQiIHI9IjYiIGZpbGw9IiNGNDhGQjEiIG9wYWNpdHk9IjAuNSIvPjxjaXJjbGUgY3g9IjIzIiBjeT0iMTQiIHI9IjYiIGZpbGw9IiNGNDhGQjEiIG9wYWNpdHk9IjAuNSIvPjwvZz48cGF0aCBkPSJNLTI2IDQ0IEwtMzYgNjIgTC0yMiA3MiIgc3Ryb2tlPSIjRjJCODgwIiBzdHJva2Utd2lkdGg9IjExIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ0IEwtMzIuMCA1NC44IiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zMi4wIDU0LjgiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTIyIiBjeT0iNzIiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjxwYXRoIGQ9Ik0yNiA0NCBMMzYgNjIgTDIyIDcyIiBzdHJva2U9IiNGMkI4ODAiIHN0cm9rZS13aWR0aD0iMTEiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0NCBMMzIuMCA1NC44IiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0NCBMMzIuMCA1NC44IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjIyIiBjeT0iNzIiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjwvZz48cmVjdCB4PSIyMjUiIHk9IjI1MCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI1MiIgZmlsbD0iI0ExODg3RiIvPjxyZWN0IHg9IjIxNSIgeT0iMjM2IiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0iIzhENkU2MyIvPjxyZWN0IHg9IjI3NiIgeT0iMjIyIiB3aWR0aD0iNDgiIGhlaWdodD0iMTQiIHJ4PSIzIiBmaWxsPSIjMUU4OEU1Ii8+PHJlY3QgeD0iMjc2IiB5PSIyMjIiIHdpZHRoPSI3IiBoZWlnaHQ9IjE0IiByeD0iMiIgZmlsbD0iIzE1NjVDMCIvPjwvc3ZnPg==",
+     "imageAlt": "Guru menunjuk papan tulis dan seorang murid menutup buku catatan"
+    },
+    {
+     "q": "Kalimat perintah yang sopan untuk meminta teman meminjamkan penghapus adalah ....",
+     "options": [
+      "Cepat berikan penghapusmu kepadaku sekarang!",
+      "Tolong pinjamkan penghapusmu sebentar, ya.",
+      "Mengapa kamu tidak meminjamkan penghapus?"
+     ],
+     "answer": 1,
+     "hint": "B. Tolong pinjamkan penghapusmu sebentar, ya.",
+     "explanation": "Jawaban yang tepat adalah Tolong pinjamkan penghapusmu sebentar, ya. Kalimat perintah yang sopan memakai kata tolong dan nada yang ramah."
+    },
+    {
+     "q": "Perhatikan gambar! Arti tanda di tempat umum tersebut adalah ....",
+     "options": [
+      "Tempat khusus untuk merokok",
+      "Tempat membuang puntung rokok",
+      "Dilarang merokok di area tersebut"
+     ],
+     "answer": 2,
+     "hint": "C. Dilarang merokok di area tersebut",
+     "explanation": "Jawaban yang tepat adalah Dilarang merokok di area tersebut. Gambar rokok dengan garis merah menyilang berarti dilarang merokok.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjE5MiIgeT0iMjI2IiB3aWR0aD0iMTYiIGhlaWdodD0iNjIiIGZpbGw9IiM3ODkwOUMiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIxMzAiIHI9Ijk2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNFNTM5MzUiIHN0cm9rZS13aWR0aD0iMTYiLz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtNDAgMjAwIDEzNSkiPjxyZWN0IHg9IjE0MCIgeT0iMTI2IiB3aWR0aD0iOTAiIGhlaWdodD0iMTgiIHJ4PSIyIiBmaWxsPSIjRkZGOEUxIiBzdHJva2U9IiNCQ0FBQTQiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjIzMCIgeT0iMTI2IiB3aWR0aD0iMzAiIGhlaWdodD0iMTgiIHJ4PSIyIiBmaWxsPSIjRkI4QzAwIi8+PC9nPjxwYXRoIGQ9Ik0xNjAgMTAwIHEtMTAgLTE0IDIgLTI2IHExMCAtMTIgLTIgLTI0IiBzdHJva2U9IiM5MEE0QUUiIHN0cm9rZS13aWR0aD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNyIvPjxwYXRoIGQ9Ik0xMzIgNjIgTDI2OCAxOTgiIHN0cm9rZT0iI0U1MzkzNSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+",
+     "imageAlt": "Rambu dilarang merokok"
+    },
+    {
+     "q": "Perhatikan gambar! Tanda tersebut mengingatkan pengunjung agar ....",
+     "options": [
+      "Berlari-lari di dalam ruangan",
+      "Tidak berisik saat berada di perpustakaan",
+      "Membawa makanan ke ruang baca"
+     ],
+     "answer": 1,
+     "hint": "B. Tidak berisik saat berada di perpustakaan",
+     "explanation": "Jawaban yang tepat adalah Tidak berisik saat berada di perpustakaan. Tanda harap tenang meminta pengunjung tidak membuat keributan di perpustakaan.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjQwIiB5PSIxNCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIyNzYiIHJ4PSI4IiBmaWxsPSIjRDdCOThFIiBzdHJva2U9IiM4RDZFNjMiIHN0cm9rZS13aWR0aD0iNiIvPjxyZWN0IHg9IjEwMCIgeT0iMzAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjNkQ0QzQxIi8+PHRleHQgeD0iMjAwIiB5PSI1MiIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iYm9sZCI+UEVSUFVTVEFLQUFOPC90ZXh0PjxyZWN0IHg9IjYyIiB5PSI4NCIgd2lkdGg9IjI3NiIgaGVpZ2h0PSIxMzAiIHJ4PSIxNCIgZmlsbD0iIzE5NzZEMiIgc3Ryb2tlPSIjMEQ0N0ExIiBzdHJva2Utd2lkdGg9IjYiLz48Y2lyY2xlIGN4PSIxMjQiIGN5PSIxNTAiIHI9IjM0IiBmaWxsPSIjRjJCODgwIi8+PHBhdGggZD0iTTkyIDE0MiBBMzQgMzQgMCAwIDEgMTU2IDE0MiBRMTQwIDEyNiAxMjQgMTI4IFExMDggMTI2IDkyIDE0MloiIGZpbGw9IiMzRTI3MjMiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSIxNDYiIHI9IjMuNSIgZmlsbD0iIzM3NDc0RiIvPjxjaXJjbGUgY3g9IjEzNiIgY3k9IjE0NiIgcj0iMy41IiBmaWxsPSIjMzc0NzRGIi8+PHJlY3QgeD0iMTE5IiB5PSIxNTIiIHdpZHRoPSIxMCIgaGVpZ2h0PSIzNiIgcng9IjUiIGZpbGw9IiNFOEE1NkIiIHN0cm9rZT0iI0M5OEE1MiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMjUwIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9ImJvbGQiPkhBUkFQPC90ZXh0Pjx0ZXh0IHg9IjI1MCIgeT0iMTg0IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZvbnQtd2VpZ2h0PSJib2xkIj5URU5BTkc8L3RleHQ+PGNpcmNsZSBjeD0iMzIwIiBjeT0iMjUwIiByPSI3IiBmaWxsPSIjRkREODM1Ii8+PC9zdmc+",
+     "imageAlt": "Papan bertuliskan Harap Tenang di depan ruang perpustakaan"
+    },
+    {
+     "q": "Perhatikan gambar! Tanda tersebut berguna untuk menunjukkan ....",
+     "options": [
+      "Arah pintu keluar bangunan",
+      "Tempat menyimpan barang",
+      "Ruang tunggu tamu"
+     ],
+     "answer": 0,
+     "hint": "A. Arah pintu keluar bangunan",
+     "explanation": "Jawaban yang tepat adalah Arah pintu keluar bangunan. Tanda panah hijau bertuliskan keluar menunjukkan arah pintu keluar.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0VDRUZGMSIvPjxyZWN0IHg9IjAiIHk9IjI2MiIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzOCIgZmlsbD0iI0NGRDhEQyIvPjxyZWN0IHg9IjEwMCIgeT0iMzYiIHdpZHRoPSIyMDAiIGhlaWdodD0iNjIiIHJ4PSIxMCIgZmlsbD0iIzJFN0QzMiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSIxMjAiIHk9IjgwIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9ImJvbGQiPktFTFVBUjwvdGV4dD48cGF0aCBkPSJNMjQ0IDU2IEgyNjggVjQ2IEwyODggNjcgTDI2OCA4OCBWNzggSDI0NFoiIGZpbGw9IiNmZmYiLz48cmVjdCB4PSIxMzYiIHk9IjExMiIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxNTIiIHJ4PSI0IiBmaWxsPSIjOEQ2RTYzIiBzdHJva2U9IiM1RDQwMzciIHN0cm9rZS13aWR0aD0iNiIvPjxyZWN0IHg9IjE1MiIgeT0iMTI4IiB3aWR0aD0iOTYiIGhlaWdodD0iNTIiIHJ4PSIzIiBmaWxsPSIjQTE4ODdGIi8+PHJlY3QgeD0iMTUyIiB5PSIxOTYiIHdpZHRoPSI5NiIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9IiNBMTg4N0YiLz48Y2lyY2xlIGN4PSIyNDYiIGN5PSIxOTAiIHI9IjYiIGZpbGw9IiNGREQ4MzUiLz48L3N2Zz4=",
+     "imageAlt": "Tanda panah hijau bertuliskan Keluar di atas pintu"
+    },
+    {
+     "q": "Perhatikan gambar! Tempat menyeberang jalan yang aman ditunjukkan oleh garis putih-hitam yang disebut ....",
+     "options": [
+      "Trotoar jalan",
+      "Halte bus",
+      "Zebra cross"
+     ],
+     "answer": 2,
+     "hint": "C. Zebra cross",
+     "explanation": "Jawaban yang tepat adalah Zebra cross. Garis-garis putih dan hitam tempat menyeberang jalan disebut zebra cross.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTI0IiByeD0iMTYiIGZpbGw9IiNCQkRFRkIiLz48cmVjdCB4PSIwIiB5PSIxMDgiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTYiIGZpbGw9IiNCQkRFRkIiLz48cGF0aCBkPSJNMCAxMjAgSDQwMCBWMjg0IFE0MDAgMzAwIDM4NCAzMDAgSDE2IFEwIDMwMCAwIDI4NFoiIGZpbGw9IiNBNUQ2QTciLz48cGF0aCBkPSJNMTYwIDEyMCBMMjQwIDEyMCBMMzgwIDI5MCBMMjAgMjkwWiIgZmlsbD0iIzU0NkU3QSIvPjxwYXRoIGQ9Ik0yMDAgMTI2IEwyMDAgMjkwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWRhc2hhcnJheT0iMTQgMTIiLz48cGF0aCBkPSJNOTcuNCAxOTYgTDExMS4xIDE5NiBMNzEuMSAyNTIgTDUxLjMgMjUyWiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMjQuOCAxOTYgTDEzOC40IDE5NiBMMTEwLjggMjUyIEw5MC45IDI1MloiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTUyLjEgMTk2IEwxNjUuOCAxOTYgTDE1MC40IDI1MiBMMTMwLjYgMjUyWiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xNzkuNSAxOTYgTDE5My4yIDE5NiBMMTkwLjEgMjUyIEwxNzAuMyAyNTJaIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTIwNi44IDE5NiBMMjIwLjUgMTk2IEwyMjkuNyAyNTIgTDIwOS45IDI1MloiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMjM0LjIgMTk2IEwyNDcuOSAxOTYgTDI2OS40IDI1MiBMMjQ5LjYgMjUyWiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yNjEuNiAxOTYgTDI3NS4yIDE5NiBMMzA5LjEgMjUyIEwyODkuMiAyNTJaIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTI4OC45IDE5NiBMMzAyLjYgMTk2IEwzNDguNyAyNTIgTDMyOC45IDI1MloiIGZpbGw9IiNmZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NiwxNTIpIHNjYWxlKDAuNSkiPjxyZWN0IHg9Ii0xOSIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iNiIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PGVsbGlwc2UgY3g9Ii0xNCIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIxMyIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxyZWN0IHg9Ii0yNyIgeT0iODgiIHdpZHRoPSI1NCIgaGVpZ2h0PSIzMCIgcng9IjYiIGZpbGw9IiNFNTM5MzUiLz48cmVjdCB4PSItNiIgeT0iMjYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9Ii0yNyIgeT0iMzQiIHdpZHRoPSI1NCIgaGVpZ2h0PSI2MiIgcng9IjEyIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgcj0iMzQiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNLTMzIC02IEEzNCAzNCAwIDAgMSAzMyAtNiBRMjIgLTI2IDAgLTIyIFEtMjIgLTI2IC0zMyAtNloiIGZpbGw9IiMzRTI3MjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDApIj48cGF0aCBkPSJNLTE4IDAgUS0xMiA2IC02IDAiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNiAwIFExMiA2IDE4IDAiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNLTkgMTcgUTAgMjYgOSAxNyIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0yMyIgY3k9IjE0IiByPSI2IiBmaWxsPSIjRjQ4RkIxIiBvcGFjaXR5PSIwLjUiLz48Y2lyY2xlIGN4PSIyMyIgY3k9IjE0IiByPSI2IiBmaWxsPSIjRjQ4RkIxIiBvcGFjaXR5PSIwLjUiLz48L2c+PHBhdGggZD0iTS0xNCAtNTIgSC02MiIgc3Ryb2tlPSIjRTUzOTM1IiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tNzAgLTUyIEwtNTYgLTYwIEwtNTYgLTQ0WiIgZmlsbD0iI0U1MzkzNSIvPjxwYXRoIGQ9Ik0xNCAtNTIgSDYyIiBzdHJva2U9IiNFNTM5MzUiIHN0cm9rZS13aWR0aD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTcwIC01MiBMNTYgLTYwIEw1NiAtNDRaIiBmaWxsPSIjRTUzOTM1Ii8+PC9nPjwvc3ZnPg==",
+     "imageAlt": "Zebra cross dan anak yang menengok ke kanan dan kiri sebelum menyeberang"
+    },
+    {
+     "q": "Langkah yang dilakukan sebelum melangkah menyeberang di jalan raya adalah ....",
+     "options": [
+      "Menengok ke kanan dan ke kiri untuk memastikan jalan aman",
+      "Berlari secepat mungkin tanpa melihat kendaraan",
+      "Menyeberang sambil bermain telepon genggam"
+     ],
+     "answer": 0,
+     "hint": "A. Menengok ke kanan dan ke kiri untuk memastikan jalan aman",
+     "explanation": "Jawaban yang tepat adalah Menengok ke kanan dan ke kiri untuk memastikan jalan aman. Sebelum menyeberang, kita menengok ke kanan dan ke kiri agar yakin tidak ada kendaraan yang melintas."
+    },
+    {
+     "q": "Saat anak kelas 2 ingin menyeberang jalan raya yang ramai, tindakan paling aman adalah ....",
+     "options": [
+      "Menyeberang lewat zebra cross atau jembatan penyeberangan bersama orang dewasa",
+      "Melompati pembatas jalan saat kendaraan melaju kencang",
+      "Berjalan di tengah jalur kendaraan bermotor"
+     ],
+     "answer": 0,
+     "hint": "A. Menyeberang lewat zebra cross atau jembatan penyeberangan bersama orang dewasa",
+     "explanation": "Jawaban yang tepat adalah Menyeberang lewat zebra cross atau jembatan penyeberangan bersama orang dewasa. Anak kelas 2 sebaiknya menyeberang di zebra cross atau jembatan penyeberangan bersama orang dewasa."
+    },
+    {
+     "q": "Pada kata “disimpan”, penulisan di- berfungsi sebagai ....",
+     "options": [
+      "Kata depan, sehingga harus ditulis terpisah",
+      "Awalan, sehingga ditulis serangkai dengan kata dasarnya",
+      "Nama tempat, sehingga diawali huruf kapital"
+     ],
+     "answer": 1,
+     "hint": "B. Awalan, sehingga ditulis serangkai dengan kata dasarnya",
+     "explanation": "Jawaban yang tepat adalah Awalan, sehingga ditulis serangkai dengan kata dasarnya. Pada kata disimpan, di- adalah awalan yang menempel pada kata dasar simpan, sehingga ditulis serangkai."
+    },
+    {
+     "q": "Penulisan kata depan di yang tepat untuk menunjukkan tempat adalah ....",
+     "options": [
+      "disekolah",
+      "di-sekolah",
+      "di sekolah"
+     ],
+     "answer": 2,
+     "hint": "C. di sekolah",
+     "explanation": "Jawaban yang tepat adalah di sekolah. Di sebagai kata depan tempat ditulis terpisah dari kata yang mengikutinya: di sekolah."
+    },
+    {
+     "q": "Kalimat yang menulis awalan di- dan kata depan di dengan tepat adalah ....",
+     "options": [
+      "Kue itu di letakkan diatas meja.",
+      "Kue itu diletakkan di atas meja.",
+      "Kue itu diletakkan diatas meja."
+     ],
+     "answer": 1,
+     "hint": "B. Kue itu diletakkan di atas meja.",
+     "explanation": "Jawaban yang tepat adalah Kue itu diletakkan di atas meja. Diletakkan memakai awalan di- (ditulis serangkai), sedangkan di atas memakai kata depan di (ditulis terpisah)."
+    },
+    {
+     "q": "Contoh kalimat fakta yang benar adalah ....",
+     "options": [
+      "Es krim rasa cokelat adalah makanan paling enak di dunia.",
+      "Sepertinya besok sore akan turun hujan lebat.",
+      "Matahari terbit dari arah timur."
+     ],
+     "answer": 2,
+     "hint": "C. Matahari terbit dari arah timur.",
+     "explanation": "Jawaban yang tepat adalah Matahari terbit dari arah timur. Kalimat fakta dapat dibuktikan kebenarannya. Matahari memang terbit dari arah timur."
+    },
+    {
+     "q": "Ciri utama dari sebuah kalimat fakta adalah ....",
+     "options": [
+      "Kebenarannya nyata dan dapat dibuktikan atau diamati",
+      "Berisi dugaan atau perasaan seseorang saja",
+      "Belum tentu terjadi dan bersifat khayalan"
+     ],
+     "answer": 0,
+     "hint": "A. Kebenarannya nyata dan dapat dibuktikan atau diamati",
+     "explanation": "Jawaban yang tepat adalah Kebenarannya nyata dan dapat dibuktikan atau diamati. Kalimat fakta berisi hal nyata yang dapat dibuktikan atau diamati."
+    },
+    {
+     "q": "Perhatikan gambar! Manakah kalimat fakta berdasarkan gambar tersebut?",
+     "options": [
+      "Anak itu pasti sangat lelah mengikuti kegiatan.",
+      "Anak pada gambar mengenakan seragam pramuka.",
+      "Seragam pramuka adalah pakaian paling bagus."
+     ],
+     "answer": 1,
+     "hint": "B. Anak pada gambar mengenakan seragam pramuka.",
+     "explanation": "Jawaban yang tepat adalah Anak pada gambar mengenakan seragam pramuka. Anak mengenakan seragam pramuka dapat dilihat langsung pada gambar, sehingga termasuk fakta.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxwYXRoIGQ9Ik0wIDIyOCBINDAwIFYyODQgUTQwMCAzMDAgMzg0IDMwMCBIMTYgUTAgMzAwIDAgMjg0WiIgZmlsbD0iI0U4RDlCNSIvPjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIyMjgiIHJ4PSI0NiIgcnk9IjciIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4xMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCw2MCkgc2NhbGUoMSkiPjxyZWN0IHg9Ii0xOSIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iNiIgeT0iMTEyIiB3aWR0aD0iMTMiIGhlaWdodD0iNTAiIHJ4PSI1IiBmaWxsPSIjRjJCODgwIi8+PGVsbGlwc2UgY3g9Ii0xNCIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxlbGxpcHNlIGN4PSIxMyIgY3k9IjE2NCIgcng9IjEyIiByeT0iNiIgZmlsbD0iIzI2MzIzOCIvPjxyZWN0IHg9Ii0yNyIgeT0iODgiIHdpZHRoPSI1NCIgaGVpZ2h0PSIzMCIgcng9IjYiIGZpbGw9IiM2RDRDNDEiLz48cmVjdCB4PSItNiIgeT0iMjYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9Ii0yNyIgeT0iMzQiIHdpZHRoPSI1NCIgaGVpZ2h0PSI2MiIgcng9IjEyIiBmaWxsPSIjQjA3QTRGIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iLTE4LDM0IDAsMzQgMCw2NiIgZmlsbD0iI0U1MzkzNSIvPjxwb2x5Z29uIHBvaW50cz0iMCwzNCAxOCwzNCAwLDY2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMSIvPjxjaXJjbGUgcj0iMzQiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNLTMzIC02IEEzNCAzNCAwIDAgMSAzMyAtNiBRMjIgLTI2IDAgLTIyIFEtMjIgLTI2IC0zMyAtNloiIGZpbGw9IiMzRTI3MjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDApIj48cGF0aCBkPSJNLTE4IDMgUS0xMiAtNyAtNiAzIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTYgMyBRMTIgLTcgMTggMyIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMTUgMTQgUTAgNDMgMTUgMTRaIiBmaWxsPSIjQjcxQzFDIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSIyNSIgcng9IjYiIHJ5PSIzLjUiIGZpbGw9IiNFRjlBOUEiLz48Y2lyY2xlIGN4PSItMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0Y0OEZCMSIgb3BhY2l0eT0iMC42Ii8+PGNpcmNsZSBjeD0iMjMiIGN5PSIxNCIgcj0iNiIgZmlsbD0iI0Y0OEZCMSIgb3BhY2l0eT0iMC42Ii8+PC9nPjxwYXRoIGQ9Ik0tMzQgLTYgQTM0IDM0IDAgMCAxIDM0IC02IEw0MCAtNCBRMCAtMTQgLTQwIC00WiIgZmlsbD0iIzhENTUyNCIvPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zNiA5MCBMLTM0IDExNCIgc3Ryb2tlPSIjRjJCODgwIiBzdHJva2Utd2lkdGg9IjExIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ0IEwtMzIuMCA3MS42IiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zMi4wIDcxLjYiIHN0cm9rZT0iI0IwN0E0RiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTM0IiBjeT0iMTE0IiByPSI2LjUiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNMjYgNDQgTDUyIDIwIEwxOCAtMjYiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEw0MS42IDI5LjYiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEw0MS42IDI5LjYiIHN0cm9rZT0iI0IwN0E0RiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTgiIGN5PSItMjYiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9Ii0yNCIgeT0iNTIiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxMiIgcng9IjIiIGZpbGw9IiM4RDU1MjQiLz48Y2lyY2xlIGN4PSIyMCIgY3k9IjU2IiByPSI2IiBmaWxsPSIjRkREODM1Ii8+PC9nPjwvc3ZnPg==",
+     "imageAlt": "Anak mengenakan seragam pramuka lengkap dengan hasduk"
+    },
+    {
+     "q": "Cara mengungkapkan pendapat yang baik saat berbicara dengan teman adalah ....",
+     "options": [
+      "Memotong pembicaraan teman dengan suara keras",
+      "Memaksa semua teman harus setuju dengan pendapat kita",
+      "Menyampaikannya dengan bahasa santun dan suara yang jelas"
+     ],
+     "answer": 2,
+     "hint": "C. Menyampaikannya dengan bahasa santun dan suara yang jelas",
+     "explanation": "Jawaban yang tepat adalah Menyampaikannya dengan bahasa santun dan suara yang jelas. Pendapat disampaikan dengan bahasa santun dan suara yang jelas, tanpa memaksa teman."
+    },
+    {
+     "q": "Kalimat pembuka yang tepat saat menyampaikan pendapat di kelas adalah ....",
+     "options": [
+      "Kalian semua harus mengikuti keinginanku sekarang!",
+      "Menurut pendapat saya, sebaiknya kita piket bersama sebelum pulang.",
+      "Pendapatmu salah, hanya ideku yang paling benar."
+     ],
+     "answer": 1,
+     "hint": "B. Menurut pendapat saya, sebaiknya kita piket bersama sebelum pulang.",
+     "explanation": "Jawaban yang tepat adalah Menurut pendapat saya, sebaiknya kita piket bersama sebelum pulang. Menurut pendapat saya adalah kalimat pembuka yang sopan untuk menyampaikan pendapat."
+    },
+    {
+     "q": "Ketika pendapatmu berbeda dengan pendapat teman dalam kerja kelompok, sikap yang tepat adalah ....",
+     "options": [
+      "Langsung meninggalkan kelompok karena merasa kesal",
+      "Mengejek pendapat teman di depan anggota kelompok lain",
+      "Menghargai pendapat teman lalu menyampaikan alasan pendapatmu dengan tenang"
+     ],
+     "answer": 2,
+     "hint": "C. Menghargai pendapat teman lalu menyampaikan alasan pendapatmu dengan tenang",
+     "explanation": "Jawaban yang tepat adalah Menghargai pendapat teman lalu menyampaikan alasan pendapatmu dengan tenang. Menghargai pendapat teman dan menyampaikan alasan dengan tenang membuat kerja kelompok tetap rukun."
+    },
+    {
+     "q": "Perhatikan gambar! Cara bertanya dalam diskusi yang baik ditunjukkan oleh tindakan ....",
+     "options": [
+      "Mengangkat tangan terlebih dahulu sebelum berbicara",
+      "Berbicara bersamaan saat teman lain sedang menjelaskan",
+      "Menunjuk-nunjuk pembicara dengan nada marah"
+     ],
+     "answer": 0,
+     "hint": "A. Mengangkat tangan terlebih dahulu sebelum berbicara",
+     "explanation": "Jawaban yang tepat adalah Mengangkat tangan terlebih dahulu sebelum berbicara. Anak mengangkat tangan lebih dulu sebelum berbicara agar giliran bertanya teratur.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxwYXRoIGQ9Ik0wIDI0OCBINDAwIFYyODQgUTQwMCAzMDAgMzg0IDMwMCBIMTYgUTAgMzAwIDAgMjg0WiIgZmlsbD0iI0U4RDlCNSIvPjxyZWN0IHg9IjIwIiB5PSIyNCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI5MiIgcng9IjYiIGZpbGw9IiMyRTdEMzIiIHN0cm9rZT0iIzhENkU2MyIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTM2IDUwIEgxMzAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBvcGFjaXR5PSIuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTM2IDcwIEgxNTAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBvcGFjaXR5PSIuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTM2IDkwIEgxMTAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBvcGFjaXR5PSIuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDkyKSBzY2FsZSgxKSI+PHJlY3QgeD0iLTI3IiB5PSI4OCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9Ii02IiB5PSIyNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iLTI3IiB5PSIzNCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjYyIiByeD0iMTIiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSByPSIzNCIgZmlsbD0iI0YyQjg4MCIvPjxwYXRoIGQ9Ik0tMzMgLTYgQTM0IDM0IDAgMCAxIDMzIC02IFEyMiAtMjYgMCAtMjIgUS0yMiAtMjYgLTMzIC02WiIgZmlsbD0iIzNFMjcyMyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMCkiPjxwYXRoIGQ9Ik0tMTggMyBRLTEyIC03IC02IDMiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNiAzIFExMiAtNyAxOCAzIiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTS0xNSAxNCBRMCA0MyAxNSAxNFoiIGZpbGw9IiNCNzFDMUMiLz48ZWxsaXBzZSBjeD0iMCIgY3k9IjI1IiByeD0iNiIgcnk9IjMuNSIgZmlsbD0iI0VGOUE5QSIvPjxjaXJjbGUgY3g9Ii0yMyIgY3k9IjE0IiByPSI2IiBmaWxsPSIjRjQ4RkIxIiBvcGFjaXR5PSIwLjYiLz48Y2lyY2xlIGN4PSIyMyIgY3k9IjE0IiByPSI2IiBmaWxsPSIjRjQ4RkIxIiBvcGFjaXR5PSIwLjYiLz48L2c+PHBhdGggZD0iTS0yNiA0NCBMLTM4IDY4IEwtMjIgODIiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0yNiA0NCBMLTMzLjIgNTguNCIgc3Ryb2tlPSIjQ0ZEOERDIiBzdHJva2Utd2lkdGg9IjE3IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ0IEwtMzMuMiA1OC40IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0yMiIgY3k9IjgyIiByPSI2LjUiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNMjYgNDAgTDQwIC0xNCBMNDQgLTUwIiBzdHJva2U9IiNGMkI4ODAiIHN0cm9rZS13aWR0aD0iMTEiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0MCBMMzQuNCA3LjYiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQwIEwzNC40IDcuNiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI0NCIgY3k9Ii01MCIgcj0iNi41IiBmaWxsPSIjRjJCODgwIi8+PC9nPjxyZWN0IHg9IjgwIiB5PSIxODgiIHdpZHRoPSIyNDAiIGhlaWdodD0iNTIiIGZpbGw9IiNBMTg4N0YiLz48cmVjdCB4PSI3MCIgeT0iMTc0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0iIzhENkU2MyIvPjwvc3ZnPg==",
+     "imageAlt": "Murid mengangkat tangan kanan di kelas"
+    },
+    {
+     "q": "Kalimat tanya yang santun saat meminta penjelasan dalam diskusi kelompok adalah ....",
+     "options": [
+      "Hei, jelaskan ulang karena aku tidak mengerti sama sekali!",
+      "Maaf, bolehkah saya bertanya mengenai bagian langkah kedua?",
+      "Mengapa penjelasanmu berbelit-belit seperti itu?"
+     ],
+     "answer": 1,
+     "hint": "B. Maaf, bolehkah saya bertanya mengenai bagian langkah kedua?",
+     "explanation": "Jawaban yang tepat adalah Maaf, bolehkah saya bertanya mengenai bagian langkah kedua. Kata maaf dan bolehkah membuat pertanyaan terdengar santun."
+    },
+    {
+     "q": "Sebelum mengajukan pertanyaan dalam diskusi, hal penting yang sebaiknya dilakukan adalah ....",
+     "options": [
+      "Mendengarkan penjelasan pembicara dengan saksama",
+      "Mengobrol dengan teman di sebelah meja",
+      "Langsung menyela di tengah kalimat pembicara"
+     ],
+     "answer": 0,
+     "hint": "A. Mendengarkan penjelasan pembicara dengan saksama",
+     "explanation": "Jawaban yang tepat adalah Mendengarkan penjelasan pembicara dengan saksama. Mendengarkan dengan saksama membantu kita bertanya sesuai dengan penjelasan pembicara."
+    },
+    {
+     "q": "Perhatikan gambar! Mimik wajah anak tersebut menunjukkan ia sedang ....",
+     "options": [
+      "Bingung",
+      "Gembira",
+      "Bangga"
+     ],
+     "answer": 0,
+     "hint": "A. Bingung",
+     "explanation": "Jawaban yang tepat adalah Bingung. Dahi berkerut sambil memegang kepala menunjukkan anak sedang bingung.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxwYXRoIGQ9Ik0wIDI0OCBINDAwIFYyODQgUTQwMCAzMDAgMzg0IDMwMCBIMTYgUTAgMzAwIDAgMjg0WiIgZmlsbD0iI0U4RDlCNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCw5NSkgc2NhbGUoMSkiPjxyZWN0IHg9Ii0yNyIgeT0iODgiIHdpZHRoPSI1NCIgaGVpZ2h0PSIzMCIgcng9IjYiIGZpbGw9IiNFNTM5MzUiLz48cmVjdCB4PSItNiIgeT0iMjYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9Ii0yNyIgeT0iMzQiIHdpZHRoPSI1NCIgaGVpZ2h0PSI2MiIgcng9IjEyIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgcj0iMzQiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNLTMzIC02IEEzNCAzNCAwIDAgMSAzMyAtNiBRMjIgLTI2IDAgLTIyIFEtMjIgLTI2IC0zMyAtNloiIGZpbGw9IiMzRTI3MjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDApIj48cGF0aCBkPSJNLTIxIC0xNCBMLTMgLTE4IiBzdHJva2U9IiMzRTI3MjMiIHN0cm9rZS13aWR0aD0iMy41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMyAtOSBMMjEgLTkiIHN0cm9rZT0iIzNFMjcyMyIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0xMiIgY3k9IjAiIHI9IjMuOCIgZmlsbD0iIzM3NDc0RiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMCIgcj0iMy44IiBmaWxsPSIjMzc0NzRGIi8+PHBhdGggZD0iTS0xMyAyMSBxNi41IC04IDEzIDAgdDEzIDAiIHN0cm9rZT0iIzM3NDc0RiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PHBhdGggZD0iTS0yNiA0NCBMLTQyIDcwIEwtMjQgODIiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTS0yNiA0NCBMLTM1LjYgNTkuNiIgc3Ryb2tlPSIjQ0ZEOERDIiBzdHJva2Utd2lkdGg9IjE3IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ0IEwtMzUuNiA1OS42IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0yNCIgY3k9IjgyIiByPSI2LjUiIGZpbGw9IiNGMkI4ODAiLz48cGF0aCBkPSJNMjYgNDQgTDU0IDI0IEwyMiAtMTYiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEw0Mi44IDMyLjAiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEw0Mi44IDMyLjAiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjIiIGN5PSItMTYiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjwvZz48cmVjdCB4PSI4MCIgeT0iMTkxIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjUyIiBmaWxsPSIjQTE4ODdGIi8+PHJlY3QgeD0iNzAiIHk9IjE3NyIgd2lkdGg9IjI2MCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9IiM4RDZFNjMiLz48cG9seWdvbiBwb2ludHM9IjE1MCwxNzYgMTk4LDE3MiAxOTgsMTU4IDE1MCwxNjIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iI0JDQUFBNCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlnb24gcG9pbnRzPSIyMDIsMTcyIDI1MCwxNzYgMjUwLDE2MiAyMDIsMTU4IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNCQ0FBQTQiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE3NCIgeT0iMTcwIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNFNTM5MzUiIGZvbnQtd2VpZ2h0PSJib2xkIj4/PC90ZXh0Pjx0ZXh0IHg9IjIyNiIgeT0iMTcwIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNFNTM5MzUiIGZvbnQtd2VpZ2h0PSJib2xkIj4/PC90ZXh0Pjx0ZXh0IHg9IjEyMCIgeT0iNjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI0U1MzkzNSIgZm9udC13ZWlnaHQ9ImJvbGQiPj88L3RleHQ+PHRleHQgeD0iMjkwIiB5PSI0OCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjRTUzOTM1IiBmb250LXdlaWdodD0iYm9sZCI+PzwvdGV4dD48dGV4dCB4PSIzMTAiIHk9IjEwMCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjRTUzOTM1IiBmb250LXdlaWdodD0iYm9sZCI+PzwvdGV4dD48L3N2Zz4=",
+     "imageAlt": "Anak mengernyitkan dahi sambil memegang kepala karena bingung mengerjakan tugas"
+    },
+    {
+     "q": "Penulisan huruf kapital yang tepat pada kalimat di bawah ini adalah ....",
+     "options": [
+      "Setiap hari jumat, siswa kelas dua membaca buku di perpustakaan.",
+      "setiap hari Jumat, Siswa kelas dua membaca buku di Perpustakaan.",
+      "Setiap hari Jumat, siswa kelas dua membaca buku di perpustakaan."
+     ],
+     "answer": 2,
+     "hint": "C. Setiap hari Jumat, siswa kelas dua membaca buku di perpustakaan.",
+     "explanation": "Jawaban yang tepat adalah Setiap hari Jumat, siswa kelas dua membaca buku di perpustakaan. Huruf kapital dipakai pada awal kalimat dan nama hari (Jumat). Kata siswa dan perpustakaan tidak memakai huruf kapital."
+    },
+    {
+     "q": "Perhatikan gambar! Tindakan tersebut membantu membuat tubuh dan perasaan menjadi ....",
+     "options": [
+      "Semakin lelah dan panik",
+      "Lebih segar dan tenang",
+      "Mudah marah dan gelisah"
+     ],
+     "answer": 1,
+     "hint": "B. Lebih segar dan tenang",
+     "explanation": "Jawaban yang tepat adalah Lebih segar dan tenang. Minum air putih dan duduk tenang setelah berlari membuat tubuh dan perasaan lebih segar dan tenang.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMjA2IiByeD0iMTYiIGZpbGw9IiNFMUY1RkUiLz48Y2lyY2xlIGN4PSIzNDAiIGN5PSI0NiIgcj0iMjIiIGZpbGw9IiNGREQ4MzUiLz48cGF0aCBkPSJNMCAyMDAgSDQwMCBWMjg0IFE0MDAgMzAwIDM4NCAzMDAgSDE2IFEwIDMwMCAwIDI4NFoiIGZpbGw9IiNBNUQ2QTciLz48cmVjdCB4PSIzMzAiIHk9IjEyMCIgd2lkdGg9IjE0IiBoZWlnaHQ9Ijg0IiBmaWxsPSIjNzk1NTQ4Ii8+PGNpcmNsZSBjeD0iMzM3IiBjeT0iMTAwIiByPSI0MiIgZmlsbD0iIzY2QkI2QSIvPjxjaXJjbGUgY3g9IjYyIiBjeT0iMjQ4IiByPSIxNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjIiLz48cG9seWdvbiBwb2ludHM9IjYyLDI0MCA2OSwyNDUgNjYsMjU0IDU4LDI1NCA1NSwyNDUiIGZpbGw9IiMzNzQ3NEYiLz48ZWxsaXBzZSBjeD0iMTkwIiBjeT0iMjMwIiByeD0iNzAiIHJ5PSI3IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMTIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOTAsNjIpIHNjYWxlKDEpIj48cmVjdCB4PSItNjAiIHk9IjQ2IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjgiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iLTUyIiB5PSI0NiIgd2lkdGg9IjciIGhlaWdodD0iNTYiIGZpbGw9IiM2RDRDNDEiLz48cmVjdCB4PSI0NSIgeT0iNDYiIHdpZHRoPSI3IiBoZWlnaHQ9IjU2IiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iLTE5IiB5PSIxMTIiIHdpZHRoPSIxMyIgaGVpZ2h0PSI1MCIgcng9IjUiIGZpbGw9IiNGMkI4ODAiLz48cmVjdCB4PSI2IiB5PSIxMTIiIHdpZHRoPSIxMyIgaGVpZ2h0PSI1MCIgcng9IjUiIGZpbGw9IiNGMkI4ODAiLz48ZWxsaXBzZSBjeD0iLTE0IiBjeT0iMTY0IiByeD0iMTIiIHJ5PSI2IiBmaWxsPSIjMjYzMjM4Ii8+PGVsbGlwc2UgY3g9IjEzIiBjeT0iMTY0IiByeD0iMTIiIHJ5PSI2IiBmaWxsPSIjMjYzMjM4Ii8+PHJlY3QgeD0iLTI3IiB5PSI4OCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iI0U1MzkzNSIvPjxyZWN0IHg9Ii02IiB5PSIyNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiBmaWxsPSIjRjJCODgwIi8+PHJlY3QgeD0iLTI3IiB5PSIzNCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjYyIiByeD0iMTIiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSByPSIzNCIgZmlsbD0iI0YyQjg4MCIvPjxwYXRoIGQ9Ik0tMzMgLTYgQTM0IDM0IDAgMCAxIDMzIC02IFEyMiAtMjYgMCAtMjIgUS0yMiAtMjYgLTMzIC02WiIgZmlsbD0iIzNFMjcyMyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMCkiPjxwYXRoIGQ9Ik0tMTggMCBRLTEyIDYgLTYgMCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02IDAgUTEyIDYgMTggMCIgc3Ryb2tlPSIjMzc0NzRGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tOSAxNyBRMCAyNiA5IDE3IiBzdHJva2U9IiMzNzQ3NEYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iLTIzIiBjeT0iMTQiIHI9IjYiIGZpbGw9IiNGNDhGQjEiIG9wYWNpdHk9IjAuNSIvPjxjaXJjbGUgY3g9IjIzIiBjeT0iMTQiIHI9IjYiIGZpbGw9IiNGNDhGQjEiIG9wYWNpdHk9IjAuNSIvPjwvZz48cGF0aCBkPSJNLTI2IDQ0IEwtMzYgNzYgTC0xNiA5OCIgc3Ryb2tlPSIjRjJCODgwIiBzdHJva2Utd2lkdGg9IjExIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNLTI2IDQ0IEwtMzIuMCA2My4yIiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0tMjYgNDQgTC0zMi4wIDYzLjIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iLTE2IiBjeT0iOTgiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjxwYXRoIGQ9Ik0yNiA0NCBMNDYgMzAgTDI0IDE2IiBzdHJva2U9IiNGMkI4ODAiIHN0cm9rZS13aWR0aD0iMTEiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0NCBMMzguMCAzNS42IiBzdHJva2U9IiNDRkQ4REMiIHN0cm9rZS13aWR0aD0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNiA0NCBMMzguMCAzNS42IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iMTYiIHI9IjYuNSIgZmlsbD0iI0YyQjg4MCIvPjxyZWN0IHg9Ii02MiIgeT0iOTgiIHdpZHRoPSIxMjQiIGhlaWdodD0iMTIiIHJ4PSIzIiBmaWxsPSIjOEQ2RTYzIi8+PHJlY3QgeD0iLTUyIiB5PSIxMTAiIHdpZHRoPSI4IiBoZWlnaHQ9IjU2IiBmaWxsPSIjNkQ0QzQxIi8+PHJlY3QgeD0iNDQiIHk9IjExMCIgd2lkdGg9IjgiIGhlaWdodD0iNTYiIGZpbGw9IiM2RDRDNDEiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2LDI2KSByb3RhdGUoMjEwKSI+PHJlY3QgeD0iLTQiIHk9Ii0yIiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iLTEwIiB5PSI2IiB3aWR0aD0iMjAiIGhlaWdodD0iNDYiIHJ4PSI3IiBmaWxsPSIjODFENEZBIiBvcGFjaXR5PSIuOSIvPjxyZWN0IHg9Ii0xMCIgeT0iMzAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMiIgcng9IjciIGZpbGw9IiM0RkMzRjciLz48cmVjdCB4PSItMTAiIHk9IjE2IiB3aWR0aD0iMjAiIGhlaWdodD0iOCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjciLz48L2c+PHBhdGggZD0iTTI2IDQ0IEw0NiAzMCBMMjQgMTYiIHN0cm9rZT0iI0YyQjg4MCIgc3Ryb2tlLXdpZHRoPSIxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEwzOC4wIDM1LjYiIHN0cm9rZT0iI0NGRDhEQyIgc3Ryb2tlLXdpZHRoPSIxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTI2IDQ0IEwzOC4wIDM1LjYiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjQiIGN5PSIxNiIgcj0iNi41IiBmaWxsPSIjRjJCODgwIi8+PC9nPjwvc3ZnPg==",
+     "imageAlt": "Anak duduk di bangku sambil minum air putih setelah berlari"
+    },
+    {
+     "q": "Kalimat tanya yang tepat untuk menanyakan sebab jalan di dekat sekolah tergenang air adalah ....",
+     "options": [
+      "Mengapa jalan di dekat sekolah tergenang air saat hujan?",
+      "Bagaimana cara mengukur kedalaman air hujan?",
+      "Di mana letak sekolah dasar negeri itu?"
+     ],
+     "answer": 0,
+     "hint": "A. Mengapa jalan di dekat sekolah tergenang air saat hujan?",
+     "explanation": "Jawaban yang tepat adalah Mengapa jalan di dekat sekolah tergenang air saat hujan. Mengapa dipakai untuk menanyakan sebab jalan tergenang air."
+    },
+    {
+     "q": "Pada kalimat “Ibu menanam bunga”, bagian yang merupakan predikat (kegiatan) adalah ....",
+     "options": [
+      "Ibu",
+      "bunga",
+      "menanam"
+     ],
+     "answer": 2,
+     "hint": "C. menanam",
+     "explanation": "Jawaban yang tepat adalah menanam. Predikat adalah kata yang menyatakan kegiatan. Pada kalimat itu kegiatannya adalah menanam."
+    },
+    {
+     "q": "Perhatikan diagram jumlah siswa hadir pada gambar! Hari dengan jumlah siswa hadir terbanyak adalah ....",
+     "options": [
+      "Senin",
+      "Selasa",
+      "Kamis"
+     ],
+     "answer": 1,
+     "hint": "B. Selasa",
+     "explanation": "Jawaban yang tepat adalah Selasa. Batang Selasa paling panjang, yaitu 30 anak, jadi Selasa adalah hari dengan siswa hadir terbanyak.",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIHJ4PSIxNiIgZmlsbD0iI0ZGRjhFNyIvPjx0ZXh0IHg9IjIwMCIgeT0iMjgiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPkp1bWxhaCBTaXN3YSBIYWRpciBNaW5nZ3UgSW5pPC90ZXh0PjxsaW5lIHgxPSI4NC4wIiB5MT0iNTIiIHgyPSI4NC4wIiB5Mj0iMjMyIiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9Ijg0LjAiIHk9IjI1MCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj4wPC90ZXh0PjxsaW5lIHgxPSIxMjguMyIgeTE9IjUyIiB4Mj0iMTI4LjMiIHkyPSIyMzIiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMTI4LjMiIHk9IjI1MCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj41PC90ZXh0PjxsaW5lIHgxPSIxNzIuNyIgeTE9IjUyIiB4Mj0iMTcyLjciIHkyPSIyMzIiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMTcyLjciIHk9IjI1MCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj4xMDwvdGV4dD48bGluZSB4MT0iMjE3LjAiIHkxPSI1MiIgeDI9IjIxNy4wIiB5Mj0iMjMyIiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjIxNy4wIiB5PSIyNTAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiI+MTU8L3RleHQ+PGxpbmUgeDE9IjI2MS4zIiB5MT0iNTIiIHgyPSIyNjEuMyIgeTI9IjIzMiIgc3Ryb2tlPSIjRDdDQ0M4IiBzdHJva2Utd2lkdGg9IjEiLz48dGV4dCB4PSIyNjEuMyIgeT0iMjUwIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzNzQ3NEYiPjIwPC90ZXh0PjxsaW5lIHgxPSIzMDUuNyIgeTE9IjUyIiB4Mj0iMzA1LjciIHkyPSIyMzIiIHN0cm9rZT0iI0Q3Q0NDOCIgc3Ryb2tlLXdpZHRoPSIxIi8+PHRleHQgeD0iMzA1LjciIHk9IjI1MCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzc0NzRGIj4yNTwvdGV4dD48bGluZSB4MT0iMzUwLjAiIHkxPSI1MiIgeDI9IjM1MC4wIiB5Mj0iMjMyIiBzdHJva2U9IiNEN0NDQzgiIHN0cm9rZS13aWR0aD0iMSIvPjx0ZXh0IHg9IjM1MC4wIiB5PSIyNTAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM3NDc0RiI+MzA8L3RleHQ+PGxpbmUgeDE9Ijg0IiB5MT0iNTIiIHgyPSI4NCIgeTI9IjIzMiIgc3Ryb2tlPSIjOEQ2RTYzIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSI4NCIgeT0iNTkuNSIgd2lkdGg9IjI0OC4zIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzVDNkJDMCIvPjx0ZXh0IHg9Ijc2IiB5PSI3OS41IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMzNzQ3NEYiPlNlbmluPC90ZXh0Pjx0ZXh0IHg9IjMzOC4zIiB5PSI4MC41IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPjI4PC90ZXh0PjxyZWN0IHg9Ijg0IiB5PSIxMDQuNSIgd2lkdGg9IjI2Ni4wIiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iIzI2QTY5QSIvPjx0ZXh0IHg9Ijc2IiB5PSIxMjQuNSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMzc0NzRGIj5TZWxhc2E8L3RleHQ+PHRleHQgeD0iMzU2LjAiIHk9IjEyNS41IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPjMwPC90ZXh0PjxyZWN0IHg9Ijg0IiB5PSIxNDkuNSIgd2lkdGg9IjIzOS40IiBoZWlnaHQ9IjMwIiByeD0iNCIgZmlsbD0iI0ZGQ0EyOCIvPjx0ZXh0IHg9Ijc2IiB5PSIxNjkuNSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMzc0NzRGIj5SYWJ1PC90ZXh0Pjx0ZXh0IHg9IjMyOS40IiB5PSIxNzAuNSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMzNzQ3NEYiIGZvbnQtd2VpZ2h0PSJib2xkIj4yNzwvdGV4dD48cmVjdCB4PSI4NCIgeT0iMTk0LjUiIHdpZHRoPSIyNTcuMSIgaGVpZ2h0PSIzMCIgcng9IjQiIGZpbGw9IiNFRjUzNTAiLz48dGV4dCB4PSI3NiIgeT0iMjE0LjUiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzM3NDc0RiI+S2FtaXM8L3RleHQ+PHRleHQgeD0iMzQ3LjEiIHk9IjIxNS41IiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzM3NDc0RiIgZm9udC13ZWlnaHQ9ImJvbGQiPjI5PC90ZXh0Pjwvc3ZnPg==",
+     "imageAlt": "Diagram batang jumlah siswa hadir: Senin 28, Selasa 30, Rabu 27, Kamis 29"
+    },
+    {
+     "q": "Penulisan di yang benar pada kalimat “Buku cerita itu diletakkan ... rak di ruang baca.” adalah ....",
+     "options": [
+      "di atas",
+      "diatas",
+      "di-atas"
+     ],
+     "answer": 0,
+     "hint": "A. di atas",
+     "explanation": "Jawaban yang tepat adalah di atas. Di atas adalah kata depan tempat, sehingga ditulis terpisah."
+    },
+    {
+     "q": "Kalimat fakta yang menulis kata depan di dengan benar adalah ....",
+     "options": [
+      "Air mengalir dari tempat yang tinggi ke tempat yang rendah di bumi.",
+      "Air mengalir dari tempat tinggi ketempat rendah dibumi.",
+      "Mungkin air mengalir ke tempat yang rendah dibumi."
+     ],
+     "answer": 0,
+     "hint": "A. Air mengalir dari tempat yang tinggi ke tempat yang rendah di bumi.",
+     "explanation": "Jawaban yang tepat adalah Air mengalir dari tempat yang tinggi ke tempat yang rendah di bumi. Kalimat fakta yang benar: air mengalir dari tempat tinggi ke tempat rendah. Kata ke tempat dan di bumi ditulis terpisah."
+    }
+   ],
+   "fill": []
+  }
+ ]
+},
     {
       "id": "pjok",
       "name": "PJOK",
