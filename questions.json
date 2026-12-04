@@ -5764,590 +5764,590 @@
       "fill": []
     },
     {
-      "id": "bahasa-arab",
+      "id": "arab",
       "name": "Bahasa Arab",
-      "short": "B. Arab",
+      "short": "ARAB",
       "duration": 60,
       "questions": [
         {
-          "q": "Ketika bertemu teman pada pagi hari, sapaan bahasa Arab yang tepat adalah ....",
+          "q": "Arti dari lafadz الْمَدْرَسَةُ adalah ....",
           "options": [
-            "صَبَاحُ الْخَيْرِ",
-            "مَسَاءُ الْخَيْرِ",
-            "لَيْلَةٌ سَعِيدَةٌ"
+            "Sekolah",
+            "Pegawai",
+            "Guru"
           ],
           "answer": 0,
-          "hint": "A. صَبَاحُ الْخَيْرِ",
-          "explanation": "Jawaban yang tepat adalah صَبَاحُ الْخَيْرِ (Shabahul khair) yang artinya selamat pagi. مَسَاءُ الْخَيْرِ artinya selamat sore, dan لَيْلَةٌ سَعِيدَةٌ artinya selamat malam.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFOEY1RTkiLz4KICA8Y2lyY2xlIGN4PSIzNTAiIGN5PSI0NSIgcj0iMjUiIGZpbGw9IiNGRkQ1NEYiLz4KICA8cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiM4MUM3ODQiLz4KICA8cmVjdCB4PSI2NSIgeT0iNDUiIHdpZHRoPSIyNzAiIGhlaWdodD0iNjUiIHJ4PSIxNCIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMkU3RDMyIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSIyMDAiIHk9Ijg4IiBmb250LXNpemU9IjI4IiBmaWxsPSIjMUI1RTIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtin2YTYs9mO2ZHZhNmO2KfZhdmPINi52Y7ZhNmO2YrZktmD2Y/ZhdmSPC90ZXh0PgogIDxwb2x5Z29uIHBvaW50cz0iMTUwLDExMCAxNjUsMTI4IDE3NSwxMTAiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzJFN0QzMiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM1LDE2NSkiPgogICAgPHJlY3QgeD0iLTE4IiB5PSIwIiB3aWR0aD0iMzYiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0iIzFFODhFNSIvPgogICAgPHJlY3QgeD0iLTEyIiB5PSI0OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMzc0NzRGIi8+CiAgICA8cmVjdCB4PSIyIiB5PSI0OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMzc0NzRGIi8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTE2IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPHBhdGggZD0iTS0xNSAtMjIgUTAgLTM0IDE1IC0yMiBaIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNCREJEQkQiLz4KICAgIDxjaXJjbGUgY3g9Ii01IiBjeT0iLTE0IiByPSIxLjgiIGZpbGw9IiMyMjIiLz4KICAgIDxjaXJjbGUgY3g9IjUiIGN5PSItMTQiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPgogICAgPHBhdGggZD0iTS01IC03IFEwIC0yIDUgLTciIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjY1LDE2NSkiPgogICAgPHJlY3QgeD0iLTE4IiB5PSIwIiB3aWR0aD0iMzYiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0iIzQzQTA0NyIvPgogICAgPHJlY3QgeD0iLTEyIiB5PSI0OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMzc0NzRGIi8+CiAgICA8cmVjdCB4PSIyIiB5PSI0OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMzc0NzRGIi8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTE2IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPHBhdGggZD0iTS0xNSAtMjIgUTAgLTM0IDE1IC0yMiBaIiBmaWxsPSIjMjEyMTIxIi8+CiAgICA8Y2lyY2xlIGN4PSItNSIgY3k9Ii0xNCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+CiAgICA8Y2lyY2xlIGN4PSI1IiBjeT0iLTE0IiByPSIxLjgiIGZpbGw9IiMyMjIiLz4KICAgIDxwYXRoIGQ9Ik0tNSAtNyBRMCAtMiA1IC03IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPC9nPgo8L3N2Zz4=",
-          "imageAlt": "Dua anak saling menyapa dan memberi salam dengan ramah"
+          "hint": "A. Sekolah",
+          "explanation": "Jawaban yang tepat adalah Sekolah. الْمَدْرَسَةُ berarti sekolah."
         },
         {
-          "q": "Jawaban dari ucapan سَلَامٌ عَلَيْكُمْ atau السَّلَامُ عَلَيْكُمْ adalah ....",
+          "q": "Arti dari lafadz مُوَظَّفٌ adalah ....",
           "options": [
-            "أَهْلًا وَسَهْلًا",
-            "وَعَلَيْكُمُ السَّلَامُ",
-            "صَبَاحُ النُّورِ"
+            "Satpam",
+            "Pegawai",
+            "Pulpen"
           ],
           "answer": 1,
-          "hint": "B. وَعَلَيْكُمُ السَّلَامُ",
-          "explanation": "Jawaban yang tepat adalah وَعَلَيْكُمُ السَّلَامُ (Wa'alaikumussalam) yang artinya dan semoga keselamatan tercurah atas kalian."
+          "hint": "B. Pegawai",
+          "explanation": "Jawaban yang tepat adalah Pegawai. مُوَظَّفٌ berarti pegawai."
         },
         {
-          "q": "Arti dari kalimat كَيْفَ حَالُكَ ؟ adalah ....",
+          "q": "Perhatikan gambar berikut! Lafadz yang sesuai dengan gambar tersebut adalah ....",
           "options": [
-            "Siapa namamu?",
-            "Di mana rumahmu?",
-            "Bagaimana kabarmu?"
-          ],
-          "answer": 2,
-          "hint": "C. Bagaimana kabarmu?",
-          "explanation": "Jawaban yang tepat adalah Bagaimana kabarmu?. Kalimat كَيْفَ حَالُكَ (Kaifa haluka) digunakan untuk menanyakan kabar kepada laki-laki."
-        },
-        {
-          "q": "Jika seseorang bertanya مَا اسْمُكَ ؟, jawaban yang tepat adalah ....",
-          "options": [
-            "اِسْمِي أَحْمَدُ",
-            "أَنَا بِخَيْرٍ",
-            "أَنَا تِلْمِيذٌ"
-          ],
-          "answer": 0,
-          "hint": "A. اِسْمِي أَحْمَدُ",
-          "explanation": "Jawaban yang tepat adalah اِسْمِي أَحْمَدُ (Ismi Ahmad) yang artinya namaku Ahmad, karena pertanyaan مَا اسْمُكَ menanyakan nama."
-        },
-        {
-          "q": "Kata bahasa Arab untuk ayah dan ibu secara berurutan adalah ....",
-          "options": [
-            "أَخٌ وَ أُخْتٌ",
-            "أَبٌ وَ أُمٌّ",
-            "جَدٌّ وَ جَدَّةٌ"
-          ],
-          "answer": 1,
-          "hint": "B. أَبٌ وَ أُمٌّ",
-          "explanation": "Jawaban yang tepat adalah أَبٌ وَ أُمٌّ. أَبٌ artinya ayah dan أُمٌّ artinya ibu.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMjUiIGZpbGw9IiNGRkY4RTEiLz4KICA8cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiNEN0NDQzgiLz4KICA8cmVjdCB4PSIxMTUiIHk9IjIyIiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0ZGOEYwMCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjUxIiBmb250LXNpemU9IjI0IiBmaWxsPSIjRTY1MTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtij2Y/Ys9mS2LHZjtiq2ZDZijwvdGV4dD4KICA8IS0tIEF5YWggLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTUsMTMwKSI+CiAgICA8cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI1MiIgcng9IjgiIGZpbGw9IiMxNTY1QzAiLz4KICAgIDxyZWN0IHg9Ii0xMSIgeT0iNTAiIHdpZHRoPSI5IiBoZWlnaHQ9IjMyIiBmaWxsPSIjMjYzMjM4Ii8+CiAgICA8cmVjdCB4PSIyIiB5PSI1MCIgd2lkdGg9IjkiIGhlaWdodD0iMzIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSItMTUiIHI9IjE1IiBmaWxsPSIjRjZDOUEwIi8+CiAgICA8cmVjdCB4PSItMTMiIHk9Ii0zMSIgd2lkdGg9IjI2IiBoZWlnaHQ9IjgiIHJ4PSIzIiBmaWxsPSIjMjEyMTIxIi8+CiAgICA8Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMyIgcj0iMS42IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMyIgcj0iMS42IiBmaWxsPSIjMjIyIi8+CiAgICA8cGF0aCBkPSJNLTQgLTcgUTAgLTMgNCAtNyIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDwvZz4KICA8IS0tIElidSAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjUsMTMwKSI+CiAgICA8cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI1MiIgcng9IjgiIGZpbGw9IiNBRDE0NTciLz4KICAgIDxyZWN0IHg9Ii0xMSIgeT0iNTAiIHdpZHRoPSI5IiBoZWlnaHQ9IjMyIiBmaWxsPSIjMjYzMjM4Ii8+CiAgICA8cmVjdCB4PSIyIiB5PSI1MCIgd2lkdGg9IjkiIGhlaWdodD0iMzIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxwYXRoIGQ9Ik0tMTggLTE0IEExOCAxOCAwIDAgMSAxOCAtMTQgTDE4IDEyIEwtMTggMTIgWiIgZmlsbD0iI0Y0OEZCMSIvPgogICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii0xMyIgcj0iMTIiIGZpbGw9IiNGNkM5QTAiLz4KICAgIDxjaXJjbGUgY3g9Ii00IiBjeT0iLTE0IiByPSIxLjYiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI0IiBjeT0iLTE0IiByPSIxLjYiIGZpbGw9IiMyMjIiLz4KICAgIDxwYXRoIGQ9Ik0tNCAtOCBRMCAtNCA0IC04IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPC9nPgogIDwhLS0gU2F1ZGFyYSBMYWtpLWxha2kgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjM1LDE0Mikgc2NhbGUoMC44NSkiPgogICAgPHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNTIiIHJ4PSI4IiBmaWxsPSIjMDA4OTdCIi8+CiAgICA8cmVjdCB4PSItMTEiIHk9IjUwIiB3aWR0aD0iOSIgaGVpZ2h0PSIzMiIgZmlsbD0iIzI2MzIzOCIvPgogICAgPHJlY3QgeD0iMiIgeT0iNTAiIHdpZHRoPSI5IiBoZWlnaHQ9IjMyIiBmaWxsPSIjMjYzMjM4Ii8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTE1IiByPSIxNSIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPHBhdGggZD0iTS0xNSAtMTggQTE1IDE1IDAgMCAxIDE1IC0xOCBaIiBmaWxsPSIjM0UyNzIzIi8+CiAgICA8Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMyIgcj0iMS42IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMyIgcj0iMS42IiBmaWxsPSIjMjIyIi8+CiAgICA8cGF0aCBkPSJNLTQgLTcgUTAgLTMgNCAtNyIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDwvZz4KICA8IS0tIFNhdWRhcmEgUGVyZW1wdWFuIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwNSwxNDIpIHNjYWxlKDAuODUpIj4KICAgIDxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjUyIiByeD0iOCIgZmlsbD0iIzdCMUZBMiIvPgogICAgPHJlY3QgeD0iLTExIiB5PSI1MCIgd2lkdGg9IjkiIGhlaWdodD0iMzIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxyZWN0IHg9IjIiIHk9IjUwIiB3aWR0aD0iOSIgaGVpZ2h0PSIzMiIgZmlsbD0iIzI2MzIzOCIvPgogICAgPHBhdGggZD0iTS0xOCAtMTQgQTE4IDE4IDAgMCAxIDE4IC0xNCBMMTggMTIgTC0xOCAxMiBaIiBmaWxsPSIjQ0U5M0Q4Ii8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTEzIiByPSIxMiIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPGNpcmNsZSBjeD0iLTQiIGN5PSItMTQiIHI9IjEuNiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjQiIGN5PSItMTQiIHI9IjEuNiIgZmlsbD0iIzIyMiIvPgogICAgPHBhdGggZD0iTS00IC04IFEwIC00IDQgLTgiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8L2c+Cjwvc3ZnPg==",
-          "imageAlt": "Ilustrasi keluarga: ayah, ibu, saudara laki-laki, dan saudara perempuan"
-        },
-        {
-          "q": "Arti dari kata جَدٌّ dalam anggota keluarga adalah ....",
-          "options": [
-            "Paman",
-            "Nenek",
-            "Kakek"
-          ],
-          "answer": 2,
-          "hint": "C. Kakek",
-          "explanation": "Jawaban yang tepat adalah Kakek. جَدٌّ (Jaddun) artinya kakek, sedangkan جَدَّةٌ (Jaddatun) artinya nenek."
-        },
-        {
-          "q": "Saudara perempuan dalam bahasa Arab disebut ....",
-          "options": [
-            "أُخْتٌ",
-            "أَخٌ",
-            "عَمَّةٌ"
-          ],
-          "answer": 0,
-          "hint": "A. أُخْتٌ",
-          "explanation": "Jawaban yang tepat adalah أُخْتٌ (Ukhtun) yang artinya saudara perempuan. أَخٌ artinya saudara laki-laki."
-        },
-        {
-          "q": "Arti dari kata عَيْنٌ adalah ....",
-          "options": [
-            "Hidung",
-            "Mata",
-            "Telinga"
-          ],
-          "answer": 1,
-          "hint": "B. Mata",
-          "explanation": "Jawaban yang tepat adalah Mata. عَيْنٌ ('Ainun) artinya mata.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFM0YyRkQiLz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNTUiIHI9Ijc4IiBmaWxsPSIjRjZDOUEwIiBzdHJva2U9IiNEN0E4N0UiIHN0cm9rZS13aWR0aD0iMyIvPgogIDxwYXRoIGQ9Ik0xMjIgMTQwIEE3OCA3OCAwIDAgMSAyNzggMTQwIFEyNDAgMTA1IDIwMCAxMDUgUTE2MCAxMDUgMTIyIDE0MCBaIiBmaWxsPSIjM0UyNzIzIi8+CiAgPCEtLSBUZWxpbmdhIC0tPgogIDxlbGxpcHNlIGN4PSIxMTgiIGN5PSIxNjAiIHJ4PSIxMCIgcnk9IjE4IiBmaWxsPSIjRjZDOUEwIiBzdHJva2U9IiNEN0E4N0UiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxlbGxpcHNlIGN4PSIyODIiIGN5PSIxNjAiIHJ4PSIxMCIgcnk9IjE4IiBmaWxsPSIjRjZDOUEwIiBzdHJva2U9IiNEN0E4N0UiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gTWF0YSAtLT4KICA8ZWxsaXBzZSBjeD0iMTcyIiBjeT0iMTQ4IiByeD0iMTEiIHJ5PSI3IiBmaWxsPSIjRkZGRkZGIi8+CiAgPGNpcmNsZSBjeD0iMTcyIiBjeT0iMTQ4IiByPSI0LjUiIGZpbGw9IiMyMTIxMjEiLz4KICA8ZWxsaXBzZSBjeD0iMjI4IiBjeT0iMTQ4IiByeD0iMTEiIHJ5PSI3IiBmaWxsPSIjRkZGRkZGIi8+CiAgPGNpcmNsZSBjeD0iMjI4IiBjeT0iMTQ4IiByPSI0LjUiIGZpbGw9IiMyMTIxMjEiLz4KICA8IS0tIEhpZHVuZyAtLT4KICA8cGF0aCBkPSJNMjAwIDE1NSBMMTk0IDE3NCBMMjA1IDE3NCIgc3Ryb2tlPSIjQTE2RTRCIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwhLS0gTXVsdXQgLS0+CiAgPHBhdGggZD0iTTE4MCAxOTQgUTIwMCAyMTIgMjIwIDE5NCIgc3Ryb2tlPSIjQzYyODI4IiBzdHJva2Utd2lkdGg9IjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwhLS0gTGFiZWwgcGFuYWggLS0+CiAgPGxpbmUgeDE9IjE2MiIgeTE9IjE0NSIgeDI9IjkyIiB5Mj0iODUiIHN0cm9rZT0iIzE1NjVDMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjUiIHk9IjU1IiB3aWR0aD0iNzUiIGhlaWdodD0iMzQiIHJ4PSI4IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgoKICA8bGluZSB4MT0iMjg1IiB5MT0iMTYwIiB4Mj0iMzI1IiB5Mj0iMTE1IiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjMwNSIgeT0iODAiIHdpZHRoPSI3NSIgaGVpZ2h0PSIzNCIgcng9IjgiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzE1NjVDMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CgogIDxsaW5lIHgxPSIxOTQiIHkxPSIxNzAiIHgyPSI5MiIgeTI9IjIxNSIgc3Ryb2tlPSIjMTU2NUMwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIyNSIgeT0iMjA1IiB3aWR0aD0iNzUiIGhlaWdodD0iMzQiIHJ4PSI4IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgoKICA8bGluZSB4MT0iMjE1IiB5MT0iMjAyIiB4Mj0iMzEwIiB5Mj0iMjMwIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjMwNSIgeT0iMjE1IiB3aWR0aD0iNzUiIGhlaWdodD0iMzQiIHJ4PSI4IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4=",
-          "imageAlt": "Diagram wajah menunjukkan mata, telinga, hidung, dan mulut"
-        },
-        {
-          "q": "Kata bahasa Arab yang berarti telinga adalah ....",
-          "options": [
-            "فَمٌ",
-            "أَنْفٌ",
-            "أُذُنٌ"
-          ],
-          "answer": 2,
-          "hint": "C. أُذُنٌ",
-          "explanation": "Jawaban yang tepat adalah أُذُنٌ (Udzunun) yang artinya telinga. فَمٌ artinya mulut dan أَنْفٌ artinya hidung."
-        },
-        {
-          "q": "Bahasa Arab dari kata tangan adalah ....",
-          "options": [
-            "يَدٌ",
-            "رِجْلٌ",
-            "رَأْسٌ"
-          ],
-          "answer": 0,
-          "hint": "A. يَدٌ",
-          "explanation": "Jawaban yang tepat adalah يَدٌ (Yadun) yang artinya tangan. رِجْلٌ artinya kaki dan رَأْسٌ artinya kepala."
-        },
-        {
-          "q": "Perhatikan gambar peralatan sekolah. Kata كِتَابٌ memiliki arti ....",
-          "options": [
-            "Pena",
-            "Buku",
-            "Tas"
-          ],
-          "answer": 1,
-          "hint": "B. Buku",
-          "explanation": "Jawaban yang tepat adalah Buku. كِتَابٌ (Kitabun) artinya buku.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGM0U1RjUiLz4KICA8cmVjdCB5PSIyMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iODAiIGZpbGw9IiNCQ0FBQTQiLz4KICA8IS0tIEJ1a3UgLS0+CiAgPHJlY3QgeD0iNTUiIHk9IjEyNSIgd2lkdGg9IjExMCIgaGVpZ2h0PSI4NSIgcng9IjYiIGZpbGw9IiMxRTg4RTUiIHN0cm9rZT0iIzBENDdBMSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHJlY3QgeD0iNjUiIHk9IjEzMiIgd2lkdGg9IjkwIiBoZWlnaHQ9IjcxIiByeD0iMyIgZmlsbD0iI0ZGRkZGRiIvPgogIDxsaW5lIHgxPSIxMTAiIHkxPSIxMjUiIHgyPSIxMTAiIHkyPSIyMTAiIHN0cm9rZT0iIzBENDdBMSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPCEtLSBQZW5hIC8gUGVuc2lsIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2MCwxNTUpIHJvdGF0ZSgtMzUpIj4KICAgIDxyZWN0IHg9Ii01NSIgeT0iLTgiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTYiIHJ4PSIzIiBmaWxsPSIjRkZCMzAwIiBzdHJva2U9IiNFNjUxMDAiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSI0NSwtOCA2OCwwIDQ1LDgiIGZpbGw9IiNGNkM5QTAiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iNjAsLTMgNjgsMCA2MCwzIiBmaWxsPSIjMjEyMTIxIi8+CiAgICA8cmVjdCB4PSItNjUiIHk9Ii04IiB3aWR0aD0iMTIiIGhlaWdodD0iMTYiIHJ4PSIyIiBmaWxsPSIjRTUzOTM1Ii8+CiAgPC9nPgogIDwhLS0gUGVuZ2dhcmlzIC0tPgogIDxyZWN0IHg9IjkwIiB5PSIyNDIiIHdpZHRoPSIyMjAiIGhlaWdodD0iMjYiIHJ4PSI0IiBmaWxsPSIjNDNBMDQ3IiBzdHJva2U9IiMxQjVFMjAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSIxMTUiIHkxPSIyNDIiIHgyPSIxMTUiIHkyPSIyNTMiIHN0cm9rZT0iI0ZGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjE0NSIgeTE9IjI0MiIgeDI9IjE0NSIgeTI9IjI1MyIgc3Ryb2tlPSIjRkZGIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iMTc1IiB5MT0iMjQyIiB4Mj0iMTc1IiB5Mj0iMjUzIiBzdHJva2U9IiNGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSIyMDUiIHkxPSIyNDIiIHgyPSIyMDUiIHkyPSIyNTMiIHN0cm9rZT0iI0ZGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjIzNSIgeTE9IjI0MiIgeDI9IjIzNSIgeTI9IjI1MyIgc3Ryb2tlPSIjRkZGIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iMjY1IiB5MT0iMjQyIiB4Mj0iMjY1IiB5Mj0iMjUzIiBzdHJva2U9IiNGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4=",
-          "imageAlt": "Peralatan sekolah: buku, pena, dan penggaris"
-        },
-        {
-          "q": "Alat tulis yang digunakan untuk menghapus tulisan pensil dalam bahasa Arab disebut ....",
-          "options": [
-            "مِسْطَرَةٌ",
-            "مِقْلَمَةٌ",
-            "مِمْحَاةٌ"
-          ],
-          "answer": 2,
-          "hint": "C. مِمْحَاةٌ",
-          "explanation": "Jawaban yang tepat adalah مِمْحَاةٌ (Mimhatun) yang artinya penghapus pensil. مِسْطَرَةٌ artinya penggaris dan مِقْلَمَةٌ artinya tempat pensil."
-        },
-        {
-          "q": "Arti dari kalimat هٰذَا قَلَمٌ adalah ....",
-          "options": [
-            "Ini pena",
-            "Itu buku",
-            "Ini penggaris"
-          ],
-          "answer": 0,
-          "hint": "A. Ini pena",
-          "explanation": "Jawaban yang tepat adalah Ini pena. هٰذَا (Hadza) artinya ini (untuk laki-laki/mudzakkar) dan قَلَمٌ (Qalamun) artinya pena."
-        },
-        {
-          "q": "Kata tunjuk yang tepat untuk melengkapi kalimat .... سَبُّورَةٌ (Ini papan tulis) adalah ....",
-          "options": [
-            "هٰذَا",
-            "هٰذِهِ",
-            "ذٰلِكَ"
-          ],
-          "answer": 1,
-          "hint": "B. هٰذِهِ",
-          "explanation": "Jawaban yang tepat adalah هٰذِهِ (Hadzihi). Kata سَبُّورَةٌ berakhiran ta marbuthah (ة) sehingga menggunakan kata tunjuk muannats هٰذِهِ."
-        },
-        {
-          "q": "Perhatikan kartu warna pada gambar. Warna biru dalam bahasa Arab disebut ....",
-          "options": [
-            "أَحْمَرُ",
-            "أَصْفَرُ",
-            "أَزْرَقُ"
-          ],
-          "answer": 2,
-          "hint": "C. أَزْرَقُ",
-          "explanation": "Jawaban yang tepat adalah أَزْرَقُ (Azraqu) yang artinya biru. أَحْمَرُ artinya merah dan أَصْفَرُ artinya kuning.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGQUZBRkEiLz4KICA8cmVjdCB4PSI0NSIgeT0iMzUiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAwIiByeD0iMTQiIGZpbGw9IiNFNTM5MzUiLz4KCiAgPHJlY3QgeD0iMjE1IiB5PSIzNSIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMDAiIHJ4PSIxNCIgZmlsbD0iIzFFODhFNSIvPgoKICA8cmVjdCB4PSI0NSIgeT0iMTYwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEwMCIgcng9IjE0IiBmaWxsPSIjNDNBMDQ3Ii8+CgogIDxyZWN0IHg9IjIxNSIgeT0iMTYwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEwMCIgcng9IjE0IiBmaWxsPSIjRkREODM1Ii8+Cjwvc3ZnPg==",
-          "imageAlt": "Kartu warna: merah, biru, hijau, dan kuning"
-        },
-        {
-          "q": "Arti dari kata أَخْضَرُ adalah ....",
-          "options": [
-            "Hijau",
-            "Hitam",
-            "Putih"
-          ],
-          "answer": 0,
-          "hint": "A. Hijau",
-          "explanation": "Jawaban yang tepat adalah Hijau. أَخْضَرُ (Akhdharu) artinya hijau."
-        },
-        {
-          "q": "Bahasa Arab dari warna putih adalah ....",
-          "options": [
-            "أَسْوَدُ",
-            "أَبْيَضُ",
-            "بُنِّيٌّ"
-          ],
-          "answer": 1,
-          "hint": "B. أَبْيَضُ",
-          "explanation": "Jawaban yang tepat adalah أَبْيَضُ (Abyadhu) yang artinya putih. أَسْوَدُ artinya hitam."
-        },
-        {
-          "q": "Perhatikan urutan angka Arab pada gambar. Angka ٤ dibaca ....",
-          "options": [
-            "ثَلَاثَةٌ",
-            "خَمْسَةٌ",
-            "أَرْبَعَةٌ"
-          ],
-          "answer": 2,
-          "hint": "C. أَرْبَعَةٌ",
-          "explanation": "Jawaban yang tepat adalah أَرْبَعَةٌ (Arba'atun) yang berarti empat (٤).",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFMEYyRjEiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjQyIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMDA0RDQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj5BbmdrYSBBcmFiICjZoSAtINmlKTwvdGV4dD4KICA8ZyBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzOCIgZmlsbD0iIzAwNjk1QyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPgogICAgPHJlY3QgeD0iMjUiIHk9Ijc1IiB3aWR0aD0iNjAiIGhlaWdodD0iOTAiIHJ4PSIxMCIgZmlsbD0iI0ZGRiIgc3Ryb2tlPSIjMDA4OTdCIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPHRleHQgeD0iNTUiIHk9IjEzMiI+2aE8L3RleHQ+CiAgICA8cmVjdCB4PSI5NyIgeT0iNzUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI5MCIgcng9IjEwIiBmaWxsPSIjRkZGIiBzdHJva2U9IiMwMDg5N0IiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICA8dGV4dCB4PSIxMjciIHk9IjEzMiI+2aI8L3RleHQ+CiAgICA8cmVjdCB4PSIxNzAiIHk9Ijc1IiB3aWR0aD0iNjAiIGhlaWdodD0iOTAiIHJ4PSIxMCIgZmlsbD0iI0ZGRiIgc3Ryb2tlPSIjMDA4OTdCIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIxMzIiPtmjPC90ZXh0PgogICAgPHJlY3QgeD0iMjQyIiB5PSI3NSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjkwIiByeD0iMTAiIGZpbGw9IiNGRkYiIHN0cm9rZT0iIzAwODk3QiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgIDx0ZXh0IHg9IjI3MiIgeT0iMTMyIj7ZpDwvdGV4dD4KICAgIDxyZWN0IHg9IjMxNSIgeT0iNzUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI5MCIgcng9IjEwIiBmaWxsPSIjRkZGIiBzdHJva2U9IiMwMDg5N0IiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICA8dGV4dCB4PSIzNDUiIHk9IjEzMiI+2aU8L3RleHQ+CiAgPC9nPgo8L3N2Zz4=",
-          "imageAlt": "Deretan angka Arab dari satu (١) sampai lima (٥)"
-        },
-        {
-          "q": "Angka Arab untuk bilangan tujuh adalah ....",
-          "options": [
-            "٧",
-            "٦",
-            "٨"
-          ],
-          "answer": 0,
-          "hint": "A. ٧",
-          "explanation": "Jawaban yang tepat adalah ٧ (Sab'atun = tujuh). Angka ٦ adalah enam dan ٨ adalah delapan."
-        },
-        {
-          "q": "Hasil penjumlahan dari خَمْسَةٌ + ثَلَاثَةٌ adalah ....",
-          "options": [
-            "سَبْعَةٌ",
-            "ثَمَانِيَةٌ",
-            "تِسْعَةٌ"
-          ],
-          "answer": 1,
-          "hint": "B. ثَمَانِيَةٌ",
-          "explanation": "Jawaban yang tepat adalah ثَمَانِيَةٌ (Tsamaniyatun = 8), karena خَمْسَةٌ (5) ditambah ثَلَاثَةٌ (3) sama dengan 8."
-        },
-        {
-          "q": "Perhatikan gambar di kelas. Profesi seseorang yang mengajar murid di sekolah disebut ....",
-          "options": [
-            "طَبِيبٌ",
-            "فَلَّاحٌ",
+            "مُوَظَّفٌ",
+            "مَدْرَسَةٌ",
             "مُدَرِّسٌ"
           ],
           "answer": 2,
           "hint": "C. مُدَرِّسٌ",
-          "explanation": "Jawaban yang tepat adalah مُدَرِّسٌ (Mudarrisun) yang artinya guru.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGRkYzRTAiLz4KICA8cmVjdCB4PSIzNSIgeT0iMzAiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTI1IiByeD0iOCIgZmlsbD0iIzJFN0QzMiIgc3Ryb2tlPSIjNkQ0QzQxIiBzdHJva2Utd2lkdGg9IjYiLz4KICA8dGV4dCB4PSIxNDAiIHk9Ijk4IiBmb250LXNpemU9IjI2IiBmaWxsPSIjRkZGRkZGIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KfZjtmE2LPZjtmR2YTZjtin2YXZjyDYudmO2YTZjtmK2ZLZg9mP2YXZkjwvdGV4dD4KICA8IS0tIEd1cnUgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzA1LDEzNSkiPgogICAgPHJlY3QgeD0iLTIwIiB5PSIwIiB3aWR0aD0iNDAiIGhlaWdodD0iNjUiIHJ4PSIxMCIgZmlsbD0iIzVENDAzNyIvPgogICAgPHBvbHlnb24gcG9pbnRzPSItNiwwIDYsMCAwLDI1IiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8cmVjdCB4PSItMTQiIHk9IjYzIiB3aWR0aD0iMTEiIGhlaWdodD0iNDIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxyZWN0IHg9IjMiIHk9IjYzIiB3aWR0aD0iMTEiIGhlaWdodD0iNDIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSItMTgiIHI9IjE4IiBmaWxsPSIjRjZDOUEwIi8+CiAgICA8cmVjdCB4PSItMTYiIHk9Ii0zNiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjEwIiByeD0iMyIgZmlsbD0iIzIxMjEyMSIvPgogICAgPGNpcmNsZSBjeD0iLTYiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI2IiBjeT0iLTE2IiByPSIyIiBmaWxsPSIjMjIyIi8+CiAgICA8cGF0aCBkPSJNLTUgLTggUTAgLTMgNSAtOCIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGxpbmUgeDE9Ii0yMiIgeTE9IjIyIiB4Mj0iLTY1IiB5Mj0iLTE1IiBzdHJva2U9IiM4RDZFNjMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9nPgo8L3N2Zz4=",
-          "imageAlt": "Seorang guru sedang mengajar di depan papan tulis"
+          "explanation": "Jawaban yang tepat adalah مُدَرِّسٌ. Gambar menunjukkan seorang guru yang sedang mengajar. Bapak guru dalam bahasa Arab adalah مُدَرِّسٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2ZmZmRlNyIvPjxyZWN0IHg9IjAiIHk9IjE3MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI2Q3Y2NjOCIvPjxsaW5lIHgxPSIwIiB5MT0iMTcwIiB4Mj0iNDAwIiB5Mj0iMTcwIiBzdHJva2U9IiNhMTg4N2YiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjMwIiB5PSIyMiIgd2lkdGg9IjIzMCIgaGVpZ2h0PSIxMTgiIHJ4PSI2IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiM2ZDRjNDEiIHN0cm9rZS13aWR0aD0iNiIvPjxyZWN0IHg9IjMwIiB5PSIxNDAiIHdpZHRoPSIyMzAiIGhlaWdodD0iNyIgZmlsbD0iIzhkNmU2MyIvPjxwYXRoIGQ9Ik01MiA1MiBMMTMwIDUyIiBzdHJva2U9IiMxZTg4ZTUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTUyIDcyIEwxMTAgNzIiIHN0cm9rZT0iIzFlODhlNSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIxOTAiIGN5PSI2NiIgcj0iMjIiIGZpbGw9IiNmZmUwODIiIHN0cm9rZT0iI2Y5YTgyNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTUyIDk0IEw5NiA5NCBNNTIgMTEyIEwxMjAgMTEyIiBzdHJva2U9IiNlNTM5MzUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBvbHlnb24gcG9pbnRzPSIxNzAsMTAwIDE3NiwxMTQgMTkxLDExNCAxNzksMTIyIDE4NCwxMzYgMTcwLDEyNyAxNTYsMTM2IDE2MSwxMjIgMTQ5LDExNCAxNjQsMTE0IiBmaWxsPSIjNjZiYjZhIiBzdHJva2U9IiMyZTdkMzIiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyNSwxOTApIHNjYWxlKDEuMCkiPjxyZWN0IHg9Ii0xMSIgeT0iLTQ0IiB3aWR0aD0iMTAiIGhlaWdodD0iNDIiIGZpbGw9IiMzNzQ3NGYiLz48cmVjdCB4PSIxIiB5PSItNDQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI0MiIgZmlsbD0iIzM3NDc0ZiIvPjxlbGxpcHNlIGN4PSItNiIgY3k9IjAiIHJ4PSI4IiByeT0iMy42IiBmaWxsPSIjMjEyMTIxIi8+PGVsbGlwc2UgY3g9IjYiIGN5PSIwIiByeD0iOCIgcnk9IjMuNiIgZmlsbD0iIzIxMjEyMSIvPjxyZWN0IHg9Ii0xNiIgeT0iLTkwIiB3aWR0aD0iMzIiIGhlaWdodD0iNTAiIHJ4PSI4IiBmaWxsPSIjYTE4ODdmIiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9Ii0xNiIgeTE9Ii04NCIgeDI9Ii0zMCIgeTI9Ii0xMTIiIHN0cm9rZT0iIzU0NmU3YSIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9Ii0xNiIgeTE9Ii04NCIgeDI9Ii0zMCIgeTI9Ii0xMTIiIHN0cm9rZT0iI2ExODg3ZiIgc3Ryb2tlLXdpZHRoPSI4LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0zMCIgY3k9Ii0xMTIiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48bGluZSB4MT0iMTYiIHkxPSItODQiIHgyPSIyNCIgeTI9Ii01MiIgc3Ryb2tlPSIjNTQ2ZTdhIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMTYiIHkxPSItODQiIHgyPSIyNCIgeTI9Ii01MiIgc3Ryb2tlPSIjYTE4ODdmIiBzdHJva2Utd2lkdGg9IjguNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjQiIGN5PSItNTIiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cmVjdCB4PSItNCIgeT0iLTkyIiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZjYzk5Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMDMiIHI9IjE1IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTS0xNSwtMTA2IFEtMTYsLTEyMyAwLC0xMjMgUTE2LC0xMjMgMTUsLTEwNiBROCwtMTEzIDAsLTExMyBRLTgsLTExMyAtMTUsLTEwNiBaIiBmaWxsPSIjMjYzMjM4Ii8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTAzIiByPSIxLjkiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEwMyIgcj0iMS45IiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTAzIiByPSI0LjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEwMyIgcj0iNC44IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMS4zIi8+PGxpbmUgeDE9Ii0wLjIiIHkxPSItMTAzIiB4Mj0iMC4yIiB5Mj0iLTEwMyIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0tNSAtOTYuNSBRMCAtOTIgNSAtOTYuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxsaW5lIHgxPSIyOTciIHkxPSI3OCIgeDI9IjIyOCIgeTI9IjEwNCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iNDYiIHk9IjE5OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQwIiByeD0iMTQiIGZpbGw9IiNlZjUzNTAiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjE4NiIgcj0iMTUiIGZpbGw9IiMyNjMyMzgiIHN0cm9rZT0iIzEwMjAyNyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSIxMjYiIHk9IjE5OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQwIiByeD0iMTQiIGZpbGw9IiM2NmJiNmEiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIxODYiIHI9IjE1IiBmaWxsPSIjNGUzNDJlIiBzdHJva2U9IiMxMDIwMjciIHN0cm9rZS13aWR0aD0iMS41Ii8+PHJlY3QgeD0iMjAxIiB5PSIxOTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0MCIgcng9IjE0IiBmaWxsPSIjZmZhNzI2IiBzdHJva2U9IiM0NTVhNjQiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMjI1IiBjeT0iMTg2IiByPSIxNSIgZmlsbD0iIzI2MzIzOCIgc3Ryb2tlPSIjMTAyMDI3IiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvc3ZnPg==",
+          "imageAlt": "Seorang bapak guru berdiri di depan papan tulis kelas sambil menunjuk papan dengan tongkat, tiga siswa duduk memperhatikan dari belakang"
         },
         {
-          "q": "Orang yang bekerja mengobati pasien di rumah sakit dalam bahasa Arab disebut ....",
+          "q": "Arti dari lafadz مَدْرَسَةٌ adalah ....",
           "options": [
-            "طَبِيبٌ",
-            "شُرْطِيٌّ",
-            "تَاجِرٌ"
-          ],
-          "answer": 0,
-          "hint": "A. طَبِيبٌ",
-          "explanation": "Jawaban yang tepat adalah طَبِيبٌ (Thabibun) yang artinya dokter. شُرْطِيٌّ artinya polisi dan تَاجِرٌ artinya pedagang."
-        },
-        {
-          "q": "Arti dari kata فَلَّاحٌ adalah ....",
-          "options": [
-            "Nelayan",
-            "Petani",
-            "Tentara"
-          ],
-          "answer": 1,
-          "hint": "B. Petani",
-          "explanation": "Jawaban yang tepat adalah Petani. فَلَّاحٌ (Fallahun) artinya petani."
-        },
-        {
-          "q": "Perhatikan gambar buah-buahan. Bahasa Arab dari buah pisang adalah ....",
-          "options": [
-            "تُفَّاحٌ",
-            "بُرْتُقَالٌ",
-            "مَوْزٌ"
-          ],
-          "answer": 2,
-          "hint": "C. مَوْزٌ",
-          "explanation": "Jawaban yang tepat adalah مَوْزٌ (Mauzun) yang artinya pisang. تُفَّاحٌ artinya apel dan بُرْتُقَالٌ artinya jeruk.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGMUY4RTkiLz4KICA8cmVjdCB5PSIyMTUiIHdpZHRoPSI0MDAiIGhlaWdodD0iODUiIGZpbGw9IiNEN0NDQzgiLz4KICA8IS0tIEFwZWwgLS0+CiAgPGNpcmNsZSBjeD0iMTA1IiBjeT0iMTY1IiByPSIzOCIgZmlsbD0iI0U1MzkzNSIvPgogIDxyZWN0IHg9IjEwMiIgeT0iMTE0IiB3aWR0aD0iNiIgaGVpZ2h0PSIxNiIgZmlsbD0iIzVENDAzNyIvPgogIDxlbGxpcHNlIGN4PSIxMTgiIGN5PSIxMTgiIHJ4PSIxMiIgcnk9IjYiIGZpbGw9IiM0M0EwNDciIHRyYW5zZm9ybT0icm90YXRlKC0yMCAxMTggMTE4KSIvPgogIDwhLS0gSmVydWsgLS0+CiAgPGNpcmNsZSBjeD0iMjA1IiBjeT0iMTY4IiByPSIzNSIgZmlsbD0iI0ZCOEMwMCIvPgogIDxjaXJjbGUgY3g9IjIwNSIgY3k9IjEzMyIgcj0iNCIgZmlsbD0iIzJFN0QzMiIvPgogIDwhLS0gUGlzYW5nIC0tPgogIDxwYXRoIGQ9Ik0yNzUgMTg1IFEzMTUgMjA1IDM0NSAxNDAgUTMyNSAxNzUgMjc1IDE4NSBaIiBmaWxsPSIjRkREODM1IiBzdHJva2U9IiNGOUE4MjUiIHN0cm9rZS13aWR0aD0iMyIvPgogIDxwYXRoIGQ9Ik0yNzAgMTc1IFEzMDUgMTkwIDMzMCAxMzAgUTMxMiAxNjIgMjcwIDE3NSBaIiBmaWxsPSIjRkZFRTU4IiBzdHJva2U9IiNGOUE4MjUiIHN0cm9rZS13aWR0aD0iMiIvPgo8L3N2Zz4=",
-          "imageAlt": "Tiga buah: apel, jeruk, dan pisang"
-        },
-        {
-          "q": "Buah semangka dalam bahasa Arab disebut ....",
-          "options": [
-            "بِطِّيخٌ",
-            "عِنَبٌ",
-            "تَمْرٌ"
-          ],
-          "answer": 0,
-          "hint": "A. بِطِّيخٌ",
-          "explanation": "Jawaban yang tepat adalah بِطِّيخٌ (Biththikhun) yang artinya semangka. عِنَبٌ artinya anggur dan تَمْرٌ artinya kurma."
-        },
-        {
-          "q": "Perhatikan gambar jam dinding. Pukul 03.00 tepat dalam bahasa Arab adalah ....",
-          "options": [
-            "اَلسَّاعَةُ الْوَاحِدَةُ تَمَامًا",
-            "اَلسَّاعَةُ الثَّالِثَةُ تَمَامًا",
-            "اَلسَّاعَةُ الْخَامِسَةُ تَمَامًا"
-          ],
-          "answer": 1,
-          "hint": "B. اَلسَّاعَةُ الثَّالِثَةُ تَمَامًا",
-          "explanation": "Jawaban yang tepat adalah اَلسَّاعَةُ الثَّالِثَةُ تَمَامًا (As-sa'atuts tsalitsatu tamaman) yang artinya jam tiga tepat.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFREU3RjYiLz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNDUiIHI9Ijk1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiM1RTM1QjEiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxjaXJjbGUgY3g9IjIwMCIgY3k9IjE0NSIgcj0iNiIgZmlsbD0iIzMxMUI5MiIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iNzQiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMzMTFCOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiPjEyPC90ZXh0PgogIDx0ZXh0IHg9IjI3NSIgeT0iMTUyIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMzExQjkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PgogIDx0ZXh0IHg9IjIwMCIgeT0iMjI2IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMzExQjkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj42PC90ZXh0PgogIDx0ZXh0IHg9IjEyNSIgeT0iMTUyIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMzExQjkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj45PC90ZXh0PgogIDwhLS0gSmFydW0gcGFuamFuZyBrZSAxMiAtLT4KICA8bGluZSB4MT0iMjAwIiB5MT0iMTQ1IiB4Mj0iMjAwIiB5Mj0iODIiIHN0cm9rZT0iIzFFODhFNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8IS0tIEphcnVtIHBlbmRlayBrZSAzIC0tPgogIDxsaW5lIHgxPSIyMDAiIHkxPSIxNDUiIHgyPSIyNTIiIHkyPSIxNDUiIHN0cm9rZT0iI0U1MzkzNSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+",
-          "imageAlt": "Jam dinding menunjukkan pukul 3 tepat"
-        },
-        {
-          "q": "Hari setelah hari Ahad (الأَحَدُ) dalam bahasa Arab disebut ....",
-          "options": [
-            "الثُّلَاثَاءُ",
-            "الأَرْبِعَاءُ",
-            "الإِثْنَيْنِ"
-          ],
-          "answer": 2,
-          "hint": "C. الإِثْنَيْنِ",
-          "explanation": "Jawaban yang tepat adalah الإِثْنَيْنِ (Al-Itsnaini) yang artinya hari Senin."
-        },
-        {
-          "q": "Perhatikan cara menyambung huruf hijaiyah pada gambar. Huruf كَ - تَ - بَ jika disambung menjadi ....",
-          "options": [
-            "كَتَبَ",
-            "كَبَتَ",
-            "بَتَكَ"
-          ],
-          "answer": 0,
-          "hint": "A. كَتَبَ",
-          "explanation": "Jawaban yang tepat adalah كَتَبَ (Kataba). Ketiga huruf tersebut dapat disambung dengan huruf sesudahnya.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFOEVBRjYiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjQ1IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMUEyMzdFIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj5NZW55YW1idW5nIEh1cnVmIEhpamFpeWFoPC90ZXh0PgogIDxyZWN0IHg9IjQ1IiB5PSI3NSIgd2lkdGg9Ijc1IiBoZWlnaHQ9Ijc1IiByeD0iMTIiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzM5NDlBQiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iODIiIHk9IjEyOCIgZm9udC1zaXplPSI0NiIgZmlsbD0iIzIxMjEyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtio2Y48L3RleHQ+CiAgPHRleHQgeD0iMTQwIiB5PSIxMjQiIGZvbnQtc2l6ZT0iMzAiIGZpbGw9IiMzOTQ5QUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCI+KzwvdGV4dD4KICA8cmVjdCB4PSIxNjIiIHk9Ijc1IiB3aWR0aD0iNzUiIGhlaWdodD0iNzUiIHJ4PSIxMiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMzk0OUFCIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjEyOCIgZm9udC1zaXplPSI0NiIgZmlsbD0iIzIxMjEyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtiq2Y48L3RleHQ+CiAgPHRleHQgeD0iMjU4IiB5PSIxMjQiIGZvbnQtc2l6ZT0iMzAiIGZpbGw9IiMzOTQ5QUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCI+KzwvdGV4dD4KICA8cmVjdCB4PSIyODAiIHk9Ijc1IiB3aWR0aD0iNzUiIGhlaWdodD0iNzUiIHJ4PSIxMiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMzk0OUFCIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSIzMTciIHk9IjEyOCIgZm9udC1zaXplPSI0NiIgZmlsbD0iIzIxMjEyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtmD2Y48L3RleHQ+CiAgPHJlY3QgeD0iMTE1IiB5PSIyMDUiIHdpZHRoPSIxNzAiIGhlaWdodD0iNzAiIHJ4PSIxNCIgZmlsbD0iIzM5NDlBQiIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMjU1IiBmb250LXNpemU9IjQ4IiBmaWxsPSIjRkZGRkZGIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2J88L3RleHQ+Cjwvc3ZnPg==",
-          "imageAlt": "Proses menyambung tiga huruf hijaiyah menjadi satu kata"
-        },
-        {
-          "q": "Di antara huruf hijaiyah berikut, huruf yang tidak dapat disambung dengan huruf sesudahnya adalah ....",
-          "options": [
-            "ب",
-            "د",
-            "س"
-          ],
-          "answer": 1,
-          "hint": "B. د",
-          "explanation": "Jawaban yang tepat adalah د (Dal). Huruf د termasuk huruf yang hanya bisa disambung dengan huruf sebelumnya, tidak bisa disambung dengan huruf sesudahnya."
-        },
-        {
-          "q": "Arti dari kata مَسْجِدٌ adalah ....",
-          "options": [
+            "Penghapus",
             "Sekolah",
-            "Rumah",
-            "Masjid"
-          ],
-          "answer": 2,
-          "hint": "C. Masjid",
-          "explanation": "Jawaban yang tepat adalah Masjid. مَسْجِدٌ (Masjidun) artinya masjid."
-        },
-        {
-          "q": "Perhatikan gambar hewan berikut. Bahasa Arab dari hewan kucing adalah ....",
-          "options": [
-            "قِطٌّ",
-            "سَمَكٌ",
-            "طَيْرٌ"
-          ],
-          "answer": 0,
-          "hint": "A. قِطٌّ",
-          "explanation": "Jawaban yang tepat adalah قِطٌّ (Qiththun) yang artinya kucing. سَمَكٌ artinya ikan dan طَيْرٌ artinya burung.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMjAiIGZpbGw9IiNFOEY1RTkiLz4KICA8cmVjdCB5PSIyMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iODAiIGZpbGw9IiNBNUQ2QTciLz4KICA8IS0tIEt1Y2luZyAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTUsMTU1KSI+CiAgICA8ZWxsaXBzZSBjeD0iMCIgY3k9IjI1IiByeD0iMjYiIHJ5PSIyMiIgZmlsbD0iI0ZGOTgwMCIvPgogICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii04IiByPSIyMCIgZmlsbD0iI0ZGOTgwMCIvPgogICAgPHBvbHlnb24gcG9pbnRzPSItMTYsLTIwIC04LC0zNiAtMiwtMjIiIGZpbGw9IiNGRjk4MDAiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTYsLTIwIDgsLTM2IDIsLTIyIiBmaWxsPSIjRkY5ODAwIi8+CiAgICA8Y2lyY2xlIGN4PSItNyIgY3k9Ii0xMCIgcj0iMi41IiBmaWxsPSIjMjEyMTIxIi8+CiAgICA8Y2lyY2xlIGN4PSI3IiBjeT0iLTEwIiByPSIyLjUiIGZpbGw9IiMyMTIxMjEiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iLTMsLTQgMywtNCAwLDAiIGZpbGw9IiNFOTFFNjMiLz4KICA8L2c+CiAgPCEtLSBJa2FuIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3NSwxNjApIj4KICAgIDxlbGxpcHNlIGN4PSIwIiBjeT0iMCIgcng9IjM4IiByeT0iMjIiIGZpbGw9IiMwMzlCRTUiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzUsMCA1OCwtMTggNTgsMTgiIGZpbGw9IiMwMjc3QkQiLz4KICAgIDxjaXJjbGUgY3g9Ii0xOCIgY3k9Ii01IiByPSIzIiBmaWxsPSIjRkZGIi8+CiAgICA8Y2lyY2xlIGN4PSItMTgiIGN5PSItNSIgcj0iMS41IiBmaWxsPSIjMjEyMTIxIi8+CiAgPC9nPgo8L3N2Zz4=",
-          "imageAlt": "Gambar kucing dan ikan"
-        },
-        {
-          "q": "Hewan yang hidup di air dan bernapas dengan insang dalam bahasa Arab disebut ....",
-          "options": [
-            "أَسَدٌ",
-            "سَمَكٌ",
-            "فِيلٌ"
+            "Banyak"
           ],
           "answer": 1,
-          "hint": "B. سَمَكٌ",
-          "explanation": "Jawaban yang tepat adalah سَمَكٌ (Samakun) yang artinya ikan. أَسَدٌ artinya singa dan فِيلٌ artinya gajah."
+          "hint": "B. Sekolah",
+          "explanation": "Jawaban yang tepat adalah Sekolah. مَدْرَسَةٌ berarti sekolah."
         },
         {
-          "q": "Arti dari kata دَجَاجَةٌ adalah ....",
+          "q": "Perhatikan gambar berikut! Lafadz yang tepat untuk menggambarkan bangunan pada gambar tersebut adalah ....",
           "options": [
-            "Kambing",
-            "Sapi",
-            "Ayam betina"
-          ],
-          "answer": 2,
-          "hint": "C. Ayam betina",
-          "explanation": "Jawaban yang tepat adalah Ayam betina. دَجَاجَةٌ (Dajajatun) artinya ayam betina."
-        },
-        {
-          "q": "Perhatikan gambar bangunan tempat tinggal. Bahasa Arab dari kata rumah adalah ....",
-          "options": [
-            "بَيْتٌ",
-            "سُوقٌ",
-            "مَكْتَبَةٌ"
+            "مَدْرَسَةٌ",
+            "مُدَرِّسٌ",
+            "فِرْجَارٌ"
           ],
           "answer": 0,
-          "hint": "A. بَيْتٌ",
-          "explanation": "Jawaban yang tepat adalah بَيْتٌ (Baitun) yang artinya rumah. سُوقٌ artinya pasar dan مَكْتَبَةٌ artinya perpustakaan.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMjUiIGZpbGw9IiNFMUY1RkUiLz4KICA8cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiM4MUM3ODQiLz4KICA8cmVjdCB4PSIxMTUiIHk9IjExNSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIxMTAiIGZpbGw9IiNGRkY5QzQiIHN0cm9rZT0iI0ZCQzAyRCIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBvbHlnb24gcG9pbnRzPSIxMDAsMTE1IDIwMCw0NSAzMDAsMTE1IiBmaWxsPSIjRDg0MzE1Ii8+CiAgPHJlY3QgeD0iMTgwIiB5PSIxNjAiIHdpZHRoPSI0MCIgaGVpZ2h0PSI2NSIgZmlsbD0iIzZENEM0MSIvPgogIDxyZWN0IHg9IjEzMiIgeT0iMTQwIiB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IiM4MUQ0RkEiIHN0cm9rZT0iIzVENDAzNyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjM2IiB5PSIxNDAiIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0iIzgxRDRGQSIgc3Ryb2tlPSIjNUQ0MDM3IiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+",
-          "imageAlt": "Gambar sebuah rumah"
+          "hint": "A. مَدْرَسَةٌ",
+          "explanation": "Jawaban yang tepat adalah مَدْرَسَةٌ. Bangunan pada gambar adalah sekolah, yaitu مَدْرَسَةٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMzUwIiB5MT0iMzYiIHgyPSIzODAuMCIgeTI9IjM2LjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzUwIiB5MT0iMzYiIHgyPSIzNzEuMiIgeTI9IjU3LjIiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzUwIiB5MT0iMzYiIHgyPSIzNTAuMCIgeTI9IjY2LjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzUwIiB5MT0iMzYiIHgyPSIzMjguOCIgeTI9IjU3LjIiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzUwIiB5MT0iMzYiIHgyPSIzMjAuMCIgeTI9IjM2LjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzUwIiB5MT0iMzYiIHgyPSIzMjguOCIgeTI9IjE0LjgiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzUwIiB5MT0iMzYiIHgyPSIzNTAuMCIgeTI9IjYuMCIgc3Ryb2tlPSIjZmJjMDJkIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIzNTAiIHkxPSIzNiIgeDI9IjM3MS4yIiB5Mj0iMTQuOCIgc3Ryb2tlPSIjZmJjMDJkIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjM1MCIgY3k9IjM2IiByPSIxNiIgZmlsbD0iI2ZmZWIzYiIgc3Ryb2tlPSIjZjlhODI1IiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSIwIiB5PSIxOTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzAiIGZpbGw9IiNjOGU2YzkiLz48bGluZSB4MT0iMCIgeTE9IjE5MCIgeDI9IjQwMCIgeTI9IjE5MCIgc3Ryb2tlPSIjOWU5ZTllIiBzdHJva2Utd2lkdGg9IjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MCwxOTApIHNjYWxlKDAuOSkiPjxyZWN0IHg9Ii01IiB5PSItNDAiIHdpZHRoPSIxMCIgaGVpZ2h0PSI0MCIgZmlsbD0iIzZkNGM0MSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItNTgiIHI9IjI0IiBmaWxsPSIjNjZiYjZhIiBzdHJva2U9IiMyZTdkMzIiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9Ii0xMiIgY3k9Ii00OCIgcj0iMTQiIGZpbGw9IiM4MWM3ODQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzY1LDE5MCkgc2NhbGUoMC44KSI+PHJlY3QgeD0iLTUiIHk9Ii00MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjQwIiBmaWxsPSIjNmQ0YzQxIi8+PGNpcmNsZSBjeD0iMCIgY3k9Ii01OCIgcj0iMjQiIGZpbGw9IiM2NmJiNmEiIHN0cm9rZT0iIzJlN2QzMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iLTEyIiBjeT0iLTQ4IiByPSIxNCIgZmlsbD0iIzgxYzc4NCIvPjwvZz48cmVjdCB4PSIxMTUiIHk9IjgyIiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjEwOCIgZmlsbD0iI2ZmZTBiMiIgc3Ryb2tlPSIjZTY1MTAwIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwb2x5Z29uIHBvaW50cz0iMTA3LDgyIDIwMC4wLDUwIDI5Myw4MiIgZmlsbD0iI2M2MjgyOCIgc3Ryb2tlPSIjN2YwMDAwIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxsaW5lIHgxPSIyMDAuMCIgeTE9IjUwIiB4Mj0iMjAwLjAiIHkyPSIyOCIgc3Ryb2tlPSIjNjE2MTYxIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjIwMC4wIiB5PSIyOCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjUuNSIgZmlsbD0iI2U1MzkzNSIvPjxyZWN0IHg9IjIwMC4wIiB5PSIzMy41IiB3aWR0aD0iMTYiIGhlaWdodD0iNS41IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNiZGJkYmQiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHJlY3QgeD0iMTY0LjAiIHk9Ijg5IiB3aWR0aD0iNzIiIGhlaWdodD0iMTciIHJ4PSIzIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiM1ZDQwMzciIHN0cm9rZS13aWR0aD0iMS44Ii8+PHRleHQgeD0iMjAwLjAiIHk9IjEwMiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMyZTdkMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNFS09MQUg8L3RleHQ+PHJlY3QgeD0iMTg3LjAiIHk9IjE0NCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjQ2IiBmaWxsPSIjNmQ0YzQxIiBzdHJva2U9IiMzZTI3MjMiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjIwNy4wIiBjeT0iMTY4IiByPSIyIiBmaWxsPSIjZmRkODM1Ii8+PHJlY3QgeD0iMTMxIiB5PSIxMjgiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyOCIgZmlsbD0iI2JiZGVmYiIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMTQ2IiB5MT0iMTI4IiB4Mj0iMTQ2IiB5Mj0iMTU2IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGxpbmUgeDE9IjEzMSIgeTE9IjE0MiIgeDI9IjE2MSIgeTI9IjE0MiIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxyZWN0IHg9IjIzOSIgeT0iMTI4IiB3aWR0aD0iMzAiIGhlaWdodD0iMjgiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjI1NCIgeTE9IjEyOCIgeDI9IjI1NCIgeTI9IjE1NiIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxsaW5lIHgxPSIyMzkiIHkxPSIxNDIiIHgyPSIyNjkiIHkyPSIxNDIiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cmVjdCB4PSIxODUiIHk9IjE5MCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjgiIGZpbGw9IiNiZGJkYmQiLz48L3N2Zz4=",
+          "imageAlt": "Gedung sekolah yang bersih dan asri dengan papan nama bertuliskan SEKOLAH, bendera merah putih, pohon, dan halaman rumput"
         },
         {
-          "q": "Arti dari kata بَابٌ adalah ....",
+          "q": "‏هَلْ هَذِهِ مَدْرَسَةٌ؟ نَعَمْ، هَذِهِ ....‏\nLafadz yang tepat untuk melengkapi jawaban di atas adalah ....",
           "options": [
-            "Jendela",
-            "Pintu",
-            "Atap"
+            "مُدَرِّسٌ",
+            "مَدْرَسَةٌ",
+            "مُوَظَّفٌ"
           ],
           "answer": 1,
-          "hint": "B. Pintu",
-          "explanation": "Jawaban yang tepat adalah Pintu. بَابٌ (Babun) artinya pintu, sedangkan نَافِذَةٌ artinya jendela."
+          "hint": "B. مَدْرَسَةٌ",
+          "explanation": "Jawaban yang tepat adalah مَدْرَسَةٌ. Pertanyaannya tentang مَدْرَسَةٌ dan dijawab \"ya\" (نَعَمْ), maka jawabannya mengulang lafadz مَدْرَسَةٌ."
         },
         {
-          "q": "Ruangan di rumah yang digunakan untuk tidur dalam bahasa Arab disebut ....",
+          "q": "Perhatikan gambar berikut! Lengkapi dialog berikut!\n‏هَلْ هَذِهِ مَدْرَسَةٌ؟ نَعَمْ، هَذِهِ ....‏",
           "options": [
-            "غُرْفَةُ الطَّعَامِ",
-            "غُرْفَةُ الْجُلُوسِ",
-            "غُرْفَةُ النَّوْمِ"
+            "مِقْلَمَةٌ",
+            "مُوَظَّفٌ",
+            "مَدْرَسَةٌ"
           ],
           "answer": 2,
-          "hint": "C. غُرْفَةُ النَّوْمِ",
-          "explanation": "Jawaban yang tepat adalah غُرْفَةُ النَّوْمِ (Ghurfatun naumi) yang artinya kamar tidur. غُرْفَةُ الطَّعَامِ artinya ruang makan dan غُرْفَةُ الْجُلُوسِ artinya ruang duduk."
+          "hint": "C. مَدْرَسَةٌ",
+          "explanation": "Jawaban yang tepat adalah مَدْرَسَةٌ. Gambar menunjukkan sekolah dengan tanda benar (centang), sehingga jawabannya نَعَمْ، هَذِهِ مَدْرَسَةٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzOTAuMCIgeTI9IjMwLjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzODEuMiIgeTI9IjUxLjIiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzNjAuMCIgeTI9IjYwLjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzMzguOCIgeTI9IjUxLjIiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzMzAuMCIgeTI9IjMwLjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzMzguOCIgeTI9IjguOCIgc3Ryb2tlPSIjZmJjMDJkIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIzNjAiIHkxPSIzMCIgeDI9IjM2MC4wIiB5Mj0iMC4wIiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjM2MCIgeTE9IjMwIiB4Mj0iMzgxLjIiIHkyPSI4LjgiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIzNjAiIGN5PSIzMCIgcj0iMTYiIGZpbGw9IiNmZmViM2IiIHN0cm9rZT0iI2Y5YTgyNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMCIgeT0iMTkwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjYzhlNmM5Ii8+PGxpbmUgeDE9IjAiIHkxPSIxOTAiIHgyPSI0MDAiIHkyPSIxOTAiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMTk1IiB5PSI4NSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIxMDUiIGZpbGw9IiNmZmUwYjIiIHN0cm9rZT0iI2U2NTEwMCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cG9seWdvbiBwb2ludHM9IjE4Nyw4NSAyODAuMCw1MyAzNzMsODUiIGZpbGw9IiNjNjI4MjgiIHN0cm9rZT0iIzdmMDAwMCIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48bGluZSB4MT0iMjgwLjAiIHkxPSI1MyIgeDI9IjI4MC4wIiB5Mj0iMzEiIHN0cm9rZT0iIzYxNjE2MSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cmVjdCB4PSIyODAuMCIgeT0iMzEiIHdpZHRoPSIxNiIgaGVpZ2h0PSI1LjUiIGZpbGw9IiNlNTM5MzUiLz48cmVjdCB4PSIyODAuMCIgeT0iMzYuNSIgd2lkdGg9IjE2IiBoZWlnaHQ9IjUuNSIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYmRiZGJkIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxyZWN0IHg9IjI0NC4wIiB5PSI5MiIgd2lkdGg9IjcyIiBoZWlnaHQ9IjE3IiByeD0iMyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjNWQ0MDM3IiBzdHJva2Utd2lkdGg9IjEuOCIvPjx0ZXh0IHg9IjI4MC4wIiB5PSIxMDUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMmU3ZDMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TRUtPTEFIPC90ZXh0PjxyZWN0IHg9IjI2Ny4wIiB5PSIxNDQiIHdpZHRoPSIyNiIgaGVpZ2h0PSI0NiIgZmlsbD0iIzZkNGM0MSIgc3Ryb2tlPSIjM2UyNzIzIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIyODcuMCIgY3k9IjE2OCIgcj0iMiIgZmlsbD0iI2ZkZDgzNSIvPjxyZWN0IHg9IjIxMSIgeT0iMTI4IiB3aWR0aD0iMzAiIGhlaWdodD0iMjgiIGZpbGw9IiNiYmRlZmIiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIyNiIgeTE9IjEyOCIgeDI9IjIyNiIgeTI9IjE1NiIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxsaW5lIHgxPSIyMTEiIHkxPSIxNDIiIHgyPSIyNDEiIHkyPSIxNDIiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cmVjdCB4PSIzMTkiIHk9IjEyOCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjYmJkZWZiIiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIzMzQiIHkxPSIxMjgiIHgyPSIzMzQiIHkyPSIxNTYiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48bGluZSB4MT0iMzE5IiB5MT0iMTQyIiB4Mj0iMzQ5IiB5Mj0iMTQyIiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTUsMTkwKSBzY2FsZSgxLjA1KSI+PHJlY3QgeD0iLTExIiB5PSItNDQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI0MiIgZmlsbD0iI2M2MjgyOCIvPjxyZWN0IHg9IjEiIHk9Ii00NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjYzYyODI4Ii8+PGVsbGlwc2UgY3g9Ii02IiBjeT0iMCIgcng9IjgiIHJ5PSIzLjYiIGZpbGw9IiMyMTIxMjEiLz48ZWxsaXBzZSBjeD0iNiIgY3k9IjAiIHJ4PSI4IiByeT0iMy42IiBmaWxsPSIjMjEyMTIxIi8+PHJlY3QgeD0iLTE2IiB5PSItOTAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI1MCIgcng9IjgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzU0NmU3YSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iLTE2IiB5MT0iLTg0IiB4Mj0iLTI2IiB5Mj0iLTQ0IiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSItMTYiIHkxPSItODQiIHgyPSItMjYiIHkyPSItNDQiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI4LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0yNiIgY3k9Ii00NCIgcj0iNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxsaW5lIHgxPSIxNiIgeTE9Ii04NCIgeDI9IjU0IiB5Mj0iLTEwOCIgc3Ryb2tlPSIjNTQ2ZTdhIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMTYiIHkxPSItODQiIHgyPSI1NCIgeTI9Ii0xMDgiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI4LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjU0IiBjeT0iLTEwOCIgcj0iNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxyZWN0IHg9Ii00IiB5PSItOTIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiNmZmNjOTkiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTEwMyIgcj0iMTUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNLTE1LC0xMDYgUS0xNiwtMTIzIDAsLTEyMyBRMTYsLTEyMyAxNSwtMTA2IFE4LC0xMTMgMCwtMTEzIFEtOCwtMTEzIC0xNSwtMTA2IFoiIGZpbGw9IiMyNjMyMzgiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMDMiIHI9IjEuOSIgZmlsbD0iIzIxMjEyMSIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTAzIiByPSIxLjkiIGZpbGw9IiMyMTIxMjEiLz48cGF0aCBkPSJNLTUgLTk2LjUgUTAgLTkyIDUgLTk2LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48Y2lyY2xlIGN4PSI2MCIgY3k9IjUwIiByPSIyNiIgZmlsbD0iIzQzYTA0NyIgc3Ryb2tlPSIjMWI1ZTIwIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNNDcgNTEgTDU3IDYxIEw3NSA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==",
+          "imageAlt": "Seorang siswa menunjuk ke arah gedung sekolah dengan tanda centang hijau di dekatnya sebagai tanda jawaban benar"
         },
         {
-          "q": "Perhatikan gambar alat transportasi darat. Bahasa Arab dari mobil adalah ....",
+          "q": "Bahasa Arab dari kata bapak guru adalah ....",
           "options": [
-            "سَيَّارَةٌ",
-            "دَرَّاجَةٌ",
-            "طَائِرَةٌ"
-          ],
-          "answer": 0,
-          "hint": "A. سَيَّارَةٌ",
-          "explanation": "Jawaban yang tepat adalah سَيَّارَةٌ (Sayyaratun) yang artinya mobil. دَرَّاجَةٌ artinya sepeda dan طَائِرَةٌ artinya pesawat terbang.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMTUiIGZpbGw9IiNFQ0VGRjEiLz4KICA8cmVjdCB5PSIyMTUiIHdpZHRoPSI0MDAiIGhlaWdodD0iODUiIGZpbGw9IiM1NDZFN0EiLz4KICA8bGluZSB4MT0iMjAiIHkxPSIyNTUiIHgyPSI5MCIgeTI9IjI1NSIgc3Ryb2tlPSIjRkZGIiBzdHJva2Utd2lkdGg9IjUiLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iMjU1IiB4Mj0iMjMwIiB5Mj0iMjU1IiBzdHJva2U9IiNGRkYiIHN0cm9rZS13aWR0aD0iNSIvPgogIDxsaW5lIHgxPSIyOTAiIHkxPSIyNTUiIHgyPSIzNzAiIHkyPSIyNTUiIHN0cm9rZT0iI0ZGRiIgc3Ryb2tlLXdpZHRoPSI1Ii8+CiAgPCEtLSBNb2JpbCAtLT4KICA8cmVjdCB4PSI5NSIgeT0iMTQ1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjUwIiByeD0iMTIiIGZpbGw9IiNFNTM5MzUiLz4KICA8cGF0aCBkPSJNMTMwIDE0NSBMMTU1IDEwNSBMMjQ1IDEwNSBMMjcwIDE0NSBaIiBmaWxsPSIjRUY1MzUwIi8+CiAgPHJlY3QgeD0iMTYwIiB5PSIxMTIiIHdpZHRoPSIzNSIgaGVpZ2h0PSIyOCIgcng9IjMiIGZpbGw9IiNCM0U1RkMiLz4KICA8cmVjdCB4PSIyMDUiIHk9IjExMiIgd2lkdGg9IjM1IiBoZWlnaHQ9IjI4IiByeD0iMyIgZmlsbD0iI0IzRTVGQyIvPgogIDxjaXJjbGUgY3g9IjE0NSIgY3k9IjE5OCIgcj0iMjAiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSIxNDUiIGN5PSIxOTgiIHI9IjgiIGZpbGw9IiNCREJEQkQiLz4KICA8Y2lyY2xlIGN4PSIyNTUiIGN5PSIxOTgiIHI9IjIwIiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iMjU1IiBjeT0iMTk4IiByPSI4IiBmaWxsPSIjQkRCREJEIi8+Cjwvc3ZnPg==",
-          "imageAlt": "Gambar sebuah mobil merah"
-        },
-        {
-          "q": "Alat transportasi udara yang terbang tinggi di langit dalam bahasa Arab disebut ....",
-          "options": [
-            "سَفِينَةٌ",
-            "طَائِرَةٌ",
-            "قِطَارٌ"
+            "مُوَظَّفٌ",
+            "مُدَرِّسٌ",
+            "فِرْجَارٌ"
           ],
           "answer": 1,
-          "hint": "B. طَائِرَةٌ",
-          "explanation": "Jawaban yang tepat adalah طَائِرَةٌ (Tha'iratun) yang artinya pesawat terbang. سَفِينَةٌ artinya kapal laut dan قِطَارٌ artinya kereta api."
+          "hint": "B. مُدَرِّسٌ",
+          "explanation": "Jawaban yang tepat adalah مُدَرِّسٌ. Bapak guru dalam bahasa Arab adalah مُدَرِّسٌ."
         },
         {
-          "q": "Perhatikan gambar makanan dan minuman. Kata مَاءٌ artinya adalah ....",
+          "q": "Perhatikan gambar berikut! Kata yang tepat untuk menyebut profesi pada gambar adalah ....",
           "options": [
-            "Nasi",
-            "Roti",
-            "Air"
+            "مُدَرِّسٌ",
+            "مُوَظَّفٌ",
+            "مَدْرَسَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. مُدَرِّسٌ",
+          "explanation": "Jawaban yang tepat adalah مُدَرِّسٌ. Gambar menunjukkan bapak guru yang membawa buku pelajaran, yaitu مُدَرِّسٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2UzZjJmZCIvPjxyZWN0IHg9IjAiIHk9IjE5MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMCIgZmlsbD0iI2JjYWFhNCIvPjxsaW5lIHgxPSIwIiB5MT0iMTkwIiB4Mj0iNDAwIiB5Mj0iMTkwIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjIwIiB5PSIzMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjEyMCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjOTBhNGFlIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMjAiIHkxPSI5MCIgeDI9IjEwMCIgeTI9IjkwIiBzdHJva2U9IiM5MGE0YWUiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHJlY3QgeD0iMjYiIHk9IjUwIiB3aWR0aD0iMTMiIGhlaWdodD0iMzUiIGZpbGw9IiNlZjUzNTAiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHJlY3QgeD0iMjYiIHk9IjEwNSIgd2lkdGg9IjEzIiBoZWlnaHQ9IjQwIiBmaWxsPSIjZWY1MzUwIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMSIvPjxyZWN0IHg9IjQ0IiB5PSI0NSIgd2lkdGg9IjEzIiBoZWlnaHQ9IjQwIiBmaWxsPSIjNDJhNWY1IiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMSIvPjxyZWN0IHg9IjQ0IiB5PSIxMTAiIHdpZHRoPSIxMyIgaGVpZ2h0PSIzNSIgZmlsbD0iIzQyYTVmNSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjEiLz48cmVjdCB4PSI2MiIgeT0iNTAiIHdpZHRoPSIxMyIgaGVpZ2h0PSIzNSIgZmlsbD0iIzY2YmI2YSIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjEiLz48cmVjdCB4PSI2MiIgeT0iMTA1IiB3aWR0aD0iMTMiIGhlaWdodD0iNDAiIGZpbGw9IiM2NmJiNmEiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHJlY3QgeD0iODAiIHk9IjQ1IiB3aWR0aD0iMTMiIGhlaWdodD0iNDAiIGZpbGw9IiNmZmE3MjYiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHJlY3QgeD0iODAiIHk9IjExMCIgd2lkdGg9IjEzIiBoZWlnaHQ9IjM1IiBmaWxsPSIjZmZhNzI2IiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIxNSwxOTApIHNjYWxlKDEuMzUpIj48cmVjdCB4PSItMTEiIHk9Ii00NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjMjYzMjM4Ii8+PHJlY3QgeD0iMSIgeT0iLTQ0IiB3aWR0aD0iMTAiIGhlaWdodD0iNDIiIGZpbGw9IiMyNjMyMzgiLz48ZWxsaXBzZSBjeD0iLTYiIGN5PSIwIiByeD0iOCIgcnk9IjMuNiIgZmlsbD0iIzIxMjEyMSIvPjxlbGxpcHNlIGN4PSI2IiBjeT0iMCIgcng9IjgiIHJ5PSIzLjYiIGZpbGw9IiMyMTIxMjEiLz48cmVjdCB4PSItMTYiIHk9Ii05MCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjUwIiByeD0iOCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjNTQ2ZTdhIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwb2x5Z29uIHBvaW50cz0iMCwtODggLTQsLTgwIDAsLTU2IDQsLTgwIiBmaWxsPSIjYzYyODI4Ii8+PGxpbmUgeDE9Ii0xNiIgeTE9Ii04NCIgeDI9Ii0zMiIgeTI9Ii02NiIgc3Ryb2tlPSIjNTQ2ZTdhIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iLTE2IiB5MT0iLTg0IiB4Mj0iLTMyIiB5Mj0iLTY2IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iOC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSItMzIiIGN5PSItNjYiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48bGluZSB4MT0iMTYiIHkxPSItODQiIHgyPSIyOCIgeTI9Ii02MCIgc3Ryb2tlPSIjNTQ2ZTdhIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMTYiIHkxPSItODQiIHgyPSIyOCIgeTI9Ii02MCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjguNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjgiIGN5PSItNjAiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cmVjdCB4PSItNCIgeT0iLTkyIiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZjYzk5Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMDMiIHI9IjE1IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTS0xNSwtMTA2IFEtMTYsLTEyMyAwLC0xMjMgUTE2LC0xMjMgMTUsLTEwNiBROCwtMTEzIDAsLTExMyBRLTgsLTExMyAtMTUsLTEwNiBaIiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTAzIiByPSIxLjkiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEwMyIgcj0iMS45IiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTAzIiByPSI0LjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEwMyIgcj0iNC44IiBmaWxsPSJub25lIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iMS4zIi8+PGxpbmUgeDE9Ii0wLjIiIHkxPSItMTAzIiB4Mj0iMC4yIiB5Mj0iLTEwMyIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0tNSAtOTYuNSBRMCAtOTIgNSAtOTYuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1OCwxMDApIHJvdGF0ZSgtOCkiPjxyZWN0IHg9Ii0yNiIgeT0iLTIwIiB3aWR0aD0iNTIiIGhlaWdodD0iNDAiIHJ4PSIzIiBmaWxsPSIjZmY3MDQzIiBzdHJva2U9IiNiZjM2MGMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHJlY3QgeD0iLTIyIiB5PSItMTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjMyIiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjQiLz48cmVjdCB4PSItMTAiIHk9Ii0xMCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9Ii0xMCIgeT0iMCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjUiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOCIvPjwvZz48Y2lyY2xlIGN4PSIxNzIiIGN5PSIxMDEiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48L3N2Zz4=",
+          "imageAlt": "Seorang bapak guru berpakaian rapi dengan kemeja putih, dasi, dan kacamata sedang membawa buku pelajaran"
+        },
+        {
+          "q": "Bahasa Arab dari kata satpam adalah ....",
+          "options": [
+            "حَارِسٌ / بَوَّابٌ",
+            "مُدَرِّسٌ",
+            "مِقْلَمَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. حَارِسٌ / بَوَّابٌ",
+          "explanation": "Jawaban yang tepat adalah حَارِسٌ / بَوَّابٌ. Satpam dalam bahasa Arab adalah حَارِسٌ atau بَوَّابٌ."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Profesi yang ditunjukkan pada gambar dalam bahasa Arab disebut ....",
+          "options": [
+            "مَدْرَسَةٌ",
+            "حَارِسٌ / بَوَّابٌ",
+            "مُدَرِّسٌ"
+          ],
+          "answer": 1,
+          "hint": "B. حَارِسٌ / بَوَّابٌ",
+          "explanation": "Jawaban yang tepat adalah حَارِسٌ / بَوَّابٌ. Gambar menunjukkan petugas satpam, yaitu حَارِسٌ atau بَوَّابٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzOTAuMCIgeTI9IjMwLjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzODEuMiIgeTI9IjUxLjIiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzNjAuMCIgeTI9IjYwLjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzMzguOCIgeTI9IjUxLjIiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzMzAuMCIgeTI9IjMwLjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMzAiIHgyPSIzMzguOCIgeTI9IjguOCIgc3Ryb2tlPSIjZmJjMDJkIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIzNjAiIHkxPSIzMCIgeDI9IjM2MC4wIiB5Mj0iMC4wIiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjM2MCIgeTE9IjMwIiB4Mj0iMzgxLjIiIHkyPSI4LjgiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIzNjAiIGN5PSIzMCIgcj0iMTYiIGZpbGw9IiNmZmViM2IiIHN0cm9rZT0iI2Y5YTgyNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMCIgeT0iMTk1IiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI1IiBmaWxsPSIjYzhlNmM5Ii8+PGxpbmUgeDE9IjAiIHkxPSIxOTUiIHgyPSI0MDAiIHkyPSIxOTUiIHN0cm9rZT0iIzllOWU5ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iNDAiIHk9IjYwIiB3aWR0aD0iMzIiIGhlaWdodD0iMTM1IiBmaWxsPSIjYmRiZGJkIiBzdHJva2U9IiM2MTYxNjEiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHJlY3QgeD0iMzUiIHk9IjUyIiB3aWR0aD0iNDIiIGhlaWdodD0iMTIiIGZpbGw9IiM5ZTllOWUiIHN0cm9rZT0iIzYxNjE2MSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iMzMwIiB5PSI2MCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjEzNSIgZmlsbD0iI2JkYmRiZCIgc3Ryb2tlPSIjNjE2MTYxIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjMyNSIgeT0iNTIiIHdpZHRoPSI0MiIgaGVpZ2h0PSIxMiIgZmlsbD0iIzllOWU5ZSIgc3Ryb2tlPSIjNjE2MTYxIiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSI3MiIgeT0iNDYiIHdpZHRoPSIyNTgiIGhlaWdodD0iMjYiIHJ4PSI0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiM1ZDQwMzciIHN0cm9rZS13aWR0aD0iMi41Ii8+PHRleHQgeD0iMjAxIiB5PSI2NiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMyZTdkMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNFS09MQUg8L3RleHQ+PGxpbmUgeDE9IjgwIiB5MT0iNzYiIHgyPSI4MCIgeTI9IjE5NSIgc3Ryb2tlPSIjNjA3ZDhiIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMTAwIiB5MT0iNzYiIHgyPSIxMDAiIHkyPSIxOTUiIHN0cm9rZT0iIzYwN2Q4YiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjEyMCIgeTE9Ijc2IiB4Mj0iMTIwIiB5Mj0iMTk1IiBzdHJva2U9IiM2MDdkOGIiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSIxNDAiIHkxPSI3NiIgeDI9IjE0MCIgeTI9IjE5NSIgc3Ryb2tlPSIjNjA3ZDhiIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMTYwIiB5MT0iNzYiIHgyPSIxNjAiIHkyPSIxOTUiIHN0cm9rZT0iIzYwN2Q4YiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjE4MCIgeTE9Ijc2IiB4Mj0iMTgwIiB5Mj0iMTk1IiBzdHJva2U9IiM2MDdkOGIiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSIyMDAiIHkxPSI3NiIgeDI9IjIwMCIgeTI9IjE5NSIgc3Ryb2tlPSIjNjA3ZDhiIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMjIwIiB5MT0iNzYiIHgyPSIyMjAiIHkyPSIxOTUiIHN0cm9rZT0iIzYwN2Q4YiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjI0MCIgeTE9Ijc2IiB4Mj0iMjQwIiB5Mj0iMTk1IiBzdHJva2U9IiM2MDdkOGIiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSIyNjAiIHkxPSI3NiIgeDI9IjI2MCIgeTI9IjE5NSIgc3Ryb2tlPSIjNjA3ZDhiIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iMjgwIiB5MT0iNzYiIHgyPSIyODAiIHkyPSIxOTUiIHN0cm9rZT0iIzYwN2Q4YiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjMwMCIgeTE9Ijc2IiB4Mj0iMzAwIiB5Mj0iMTk1IiBzdHJva2U9IiM2MDdkOGIiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSIzMjAiIHkxPSI3NiIgeDI9IjMyMCIgeTI9IjE5NSIgc3Ryb2tlPSIjNjA3ZDhiIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iNzIiIHkxPSIxMTAiIHgyPSIzMzAiIHkyPSIxMTAiIHN0cm9rZT0iIzYwN2Q4YiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjcyIiB5MT0iMTY1IiB4Mj0iMzMwIiB5Mj0iMTY1IiBzdHJva2U9IiM2MDdkOGIiIHN0cm9rZS13aWR0aD0iMyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMSwyMDUpIHNjYWxlKDEuMDUpIj48cmVjdCB4PSItMTEiIHk9Ii00NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjMjYzMjM4Ii8+PHJlY3QgeD0iMSIgeT0iLTQ0IiB3aWR0aD0iMTAiIGhlaWdodD0iNDIiIGZpbGw9IiMyNjMyMzgiLz48ZWxsaXBzZSBjeD0iLTYiIGN5PSIwIiByeD0iOCIgcnk9IjMuNiIgZmlsbD0iIzIxMjEyMSIvPjxlbGxpcHNlIGN4PSI2IiBjeT0iMCIgcng9IjgiIHJ5PSIzLjYiIGZpbGw9IiMyMTIxMjEiLz48cmVjdCB4PSItMTYiIHk9Ii05MCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjUwIiByeD0iOCIgZmlsbD0iIzM3NDc0ZiIgc3Ryb2tlPSIjNTQ2ZTdhIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9Ii0xNiIgeT0iLTUwIiB3aWR0aD0iMzIiIGhlaWdodD0iNSIgZmlsbD0iIzExMTExMSIvPjxyZWN0IHg9Ii0zIiB5PSItNTEiIHdpZHRoPSI2IiBoZWlnaHQ9IjciIGZpbGw9IiNmZGQ4MzUiLz48cmVjdCB4PSI1IiB5PSItODAiIHdpZHRoPSI4IiBoZWlnaHQ9IjYiIHJ4PSIxIiBmaWxsPSIjZmRkODM1IiBzdHJva2U9IiNmOWE4MjUiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSItMTYiIHkxPSItODQiIHgyPSItMjIiIHkyPSItNDgiIHN0cm9rZT0iIzU0NmU3YSIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9Ii0xNiIgeTE9Ii04NCIgeDI9Ii0yMiIgeTI9Ii00OCIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjguNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iLTIyIiBjeT0iLTQ4IiByPSI1IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS4zIi8+PGxpbmUgeDE9IjE2IiB5MT0iLTg0IiB4Mj0iMjYiIHkyPSItMTE4IiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIxNiIgeTE9Ii04NCIgeDI9IjI2IiB5Mj0iLTExOCIgc3Ryb2tlPSIjMzc0NzRmIiBzdHJva2Utd2lkdGg9IjguNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjYiIGN5PSItMTE4IiByPSI1IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHJlY3QgeD0iLTQiIHk9Ii05MiIgd2lkdGg9IjgiIGhlaWdodD0iOCIgZmlsbD0iI2ZmY2M5OSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTAzIiByPSIxNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik0tMTYsLTEwNyBRLTE2LC0xMjYgMCwtMTI2IFExNiwtMTI2IDE2LC0xMDcgWiIgZmlsbD0iIzI2MzIzOCIgc3Ryb2tlPSIjMTAyMDI3IiBzdHJva2Utd2lkdGg9IjEuMiIvPjxyZWN0IHg9Ii0xNyIgeT0iLTEwOSIgd2lkdGg9IjM0IiBoZWlnaHQ9IjUiIHJ4PSIyIiBmaWxsPSIjMjYzMjM4IiBzdHJva2U9IiMxMDIwMjciIHN0cm9rZS13aWR0aD0iMSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTE3IiByPSIzIiBmaWxsPSIjZmRkODM1Ii8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTAzIiByPSIxLjkiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEwMyIgcj0iMS45IiBmaWxsPSIjMjEyMTIxIi8+PHBhdGggZD0iTS01IC05Ni41IFEwIC05MiA1IC05Ni41IiBmaWxsPSJub25lIiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PC9zdmc+",
+          "imageAlt": "Petugas satpam berseragam hitam dan bertopi berdiri memberi hormat di depan gerbang sekolah"
+        },
+        {
+          "q": "‏... مُدَرِّسٌ؟ لَا، هَذَا طَبِيْبٌ.‏\nKata tanya yang tepat untuk melengkapi titik-titik adalah ....",
+          "options": [
+            "أَيْنَ",
+            "هَلْ",
+            "كَمْ"
+          ],
+          "answer": 1,
+          "hint": "B. هَلْ",
+          "explanation": "Jawaban yang tepat adalah هَلْ. Kalimat tanya \"apakah ... guru?\" memakai kata tanya هَلْ (apakah)."
+        },
+        {
+          "q": "‏... هَذَا مُوَظَّفٌ؟ نَعَمْ، هَذَا مُوَظَّفٌ.‏\nKata tanya yang tepat untuk melengkapi kalimat di atas adalah ....",
+          "options": [
+            "هَلْ",
+            "مِنَ",
+            "أَيْنَ"
+          ],
+          "answer": 0,
+          "hint": "A. هَلْ",
+          "explanation": "Jawaban yang tepat adalah هَلْ. Pertanyaan yang dijawab ya/tidak (نَعَمْ) memakai kata tanya هَلْ (apakah)."
+        },
+        {
+          "q": "Ciri utama lafadz yang termasuk muannats (perempuan) pada kisi-kisi adalah adanya huruf ....",
+          "options": [
+            "Ta marbuthoh (ة)",
+            "Alif lam (ال)",
+            "Ya sukun (يْ)"
+          ],
+          "answer": 0,
+          "hint": "A. Ta marbuthoh (ة)",
+          "explanation": "Jawaban yang tepat adalah Ta marbuthoh (ة). Lafadz muannats ditandai dengan huruf ta marbuthoh (ة) di akhir kata."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Huruf pada gambar disebut ....",
+          "options": [
+            "Ta marbuthoh (ة)",
+            "Ha dhamir (ه)",
+            "Ta maftuhah (ت)"
+          ],
+          "answer": 0,
+          "hint": "A. Ta marbuthoh (ة)",
+          "explanation": "Jawaban yang tepat adalah Ta marbuthoh (ة). Huruf bulat dengan dua titik di atasnya (ة) disebut ta marbuthoh, ciri lafadz muannats.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2ZhZmFmYSIvPjxyZWN0IHg9Ijk1IiB5PSIxNSIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxOTAiIHJ4PSIyMiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMzk0OWFiIiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSIyMDAiIHk9IjE2NSIgZm9udC1zaXplPSIxNzAiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGZpbGw9IiMxYTIzN2UiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGRpcmVjdGlvbj0icnRsIiBmb250LWZhbWlseT0iJ05vdG8gTmFza2ggQXJhYmljJywnRHJvaWQgQXJhYmljIE5hc2toJywnVHJhZGl0aW9uYWwgQXJhYmljJywnQW1pcmknLCdEZWphVnUgU2FucycsJ0FyaWFsJyxzYW5zLXNlcmlmIj7YqTwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Huruf hijaiyah ta marbuthoh bulat dengan dua titik di atasnya"
+        },
+        {
+          "q": "Lafadz berikut yang termasuk muannats karena memiliki ta marbuthoh (ة) adalah ....",
+          "options": [
+            "مُدَرِّسٌ",
+            "مُوَظَّفٌ",
+            "مَدْرَسَةٌ"
           ],
           "answer": 2,
-          "hint": "C. Air",
-          "explanation": "Jawaban yang tepat adalah Air. مَاءٌ (Ma'un) artinya air, sedangkan خُبْزٌ (Khubzun) artinya roti.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMjUiIGZpbGw9IiNGRkZERTciLz4KICA8cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiNEN0NDQzgiLz4KICA8IS0tIFN1c3UgLyBBaXIgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxMDUsMTE1IDE2NSwxMTUgMTU1LDIwNSAxMTUsMjA1IiBmaWxsPSIjRTFGNUZFIiBzdHJva2U9IiMwMjg4RDEiIHN0cm9rZS13aWR0aD0iMyIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTA5LDE0MCAxNjEsMTQwIDE1NSwyMDUgMTE1LDIwNSIgZmlsbD0iIzRGQzNGNyIvPgogIDwhLS0gUm90aSAtLT4KICA8ZWxsaXBzZSBjeD0iMjc1IiBjeT0iMTc1IiByeD0iNTIiIHJ5PSIzMCIgZmlsbD0iI0ZGQjc0RCIgc3Ryb2tlPSIjRTY1MTAwIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8cGF0aCBkPSJNMjQ1IDE2MiBRMjU1IDE3NSAyNDUgMTg4IE0yNzUgMTU4IFEyODUgMTc1IDI3NSAxOTIgTTMwNSAxNjIgUTMxNSAxNzUgMzA1IDE4OCIgc3Ryb2tlPSIjRTY1MTAwIiBzdHJva2Utd2lkdGg9IjIuNSIgZmlsbD0ibm9uZSIvPgo8L3N2Zz4=",
-          "imageAlt": "Segelas air dan sepotong roti"
+          "hint": "C. مَدْرَسَةٌ",
+          "explanation": "Jawaban yang tepat adalah مَدْرَسَةٌ. مَدْرَسَةٌ berakhiran ة, sedangkan مُدَرِّسٌ dan مُوَظَّفٌ tidak."
         },
         {
-          "q": "Bahasa Arab dari kata susu adalah ....",
+          "q": "Lafadz berikut yang termasuk mudzakkar (laki-laki) karena tidak memiliki ta marbuthoh (ة) adalah ....",
           "options": [
-            "حَلِيبٌ",
-            "شَايٌ",
-            "قَهْوَةٌ"
-          ],
-          "answer": 0,
-          "hint": "A. حَلِيبٌ",
-          "explanation": "Jawaban yang tepat adalah حَلِيبٌ (Halibun) yang artinya susu. شَايٌ artinya teh dan قَهْوَةٌ artinya kopi."
-        },
-        {
-          "q": "Makanan pokok masyarakat Indonesia yaitu nasi dalam bahasa Arab disebut ....",
-          "options": [
-            "سَمَكٌ",
-            "أُرْزٌ",
-            "لَحْمٌ"
+            "مِقْلَمَةٌ",
+            "مُدَرِّسٌ",
+            "كَثِيْرَةٌ"
           ],
           "answer": 1,
-          "hint": "B. أُرْزٌ",
-          "explanation": "Jawaban yang tepat adalah أُرْزٌ (Urzun) yang artinya nasi/beras. لَحْمٌ artinya daging."
+          "hint": "B. مُدَرِّسٌ",
+          "explanation": "Jawaban yang tepat adalah مُدَرِّسٌ. مُدَرِّسٌ tidak berakhiran ة, sedangkan مِقْلَمَةٌ dan كَثِيْرَةٌ berakhiran ة."
         },
         {
-          "q": "Perhatikan tanda baca (harakat) pada gambar. Huruf بُ dengan tanda dhammah dibaca ....",
+          "q": "Arti dari lafadz ذَلِكَ فِرْجَارٌ adalah ....",
           "options": [
-            "Ba",
-            "Bi",
-            "Bu"
-          ],
-          "answer": 2,
-          "hint": "C. Bu",
-          "explanation": "Jawaban yang tepat adalah Bu. Tanda baca dhammah (ـُ) menghasilkan bunyi vokal u.",
-          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGM0U1RjUiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjQ1IiBmb250LXNpemU9IjIwIiBmaWxsPSIjNEExNDhDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj5UYW5kYSBCYWNhIChIYXJha2F0KTwvdGV4dD4KICA8cmVjdCB4PSI0NSIgeT0iODAiIHdpZHRoPSI5MCIgaGVpZ2h0PSIxMTAiIHJ4PSIxMiIgZmlsbD0iI0ZGRiIgc3Ryb2tlPSIjN0IxRkEyIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI5MCIgeT0iMTUwIiBmb250LXNpemU9IjU2IiBmaWxsPSIjMjEyMTIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KjZjjwvdGV4dD4KCiAgPHJlY3QgeD0iMTU1IiB5PSI4MCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjExMCIgcng9IjEyIiBmaWxsPSIjRkZGIiBzdHJva2U9IiM3QjFGQTIiIHN0cm9rZS13aWR0aD0iMyIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMTUwIiBmb250LXNpemU9IjU2IiBmaWxsPSIjMjEyMTIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KjZkDwvdGV4dD4KCiAgPHJlY3QgeD0iMjY1IiB5PSI4MCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjExMCIgcng9IjEyIiBmaWxsPSIjRkZGIiBzdHJva2U9IiM3QjFGQTIiIHN0cm9rZS13aWR0aD0iMyIvPgogIDx0ZXh0IHg9IjMxMCIgeT0iMTUwIiBmb250LXNpemU9IjU2IiBmaWxsPSIjMjEyMTIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KjZjzwvdGV4dD4KPC9zdmc+",
-          "imageAlt": "Perbandingan tiga harakat pada huruf ba"
-        },
-        {
-          "q": "Tanda baca yang terletak di bawah huruf hijaiyah dan berbunyi vokal (i) disebut ....",
-          "options": [
-            "Kasrah",
-            "Fathah",
-            "Sukun"
+            "Itu jangka",
+            "Ini kotak pensil",
+            "Itu sekolah"
           ],
           "answer": 0,
-          "hint": "A. Kasrah",
-          "explanation": "Jawaban yang tepat adalah Kasrah (ـِ), yaitu tanda baca garis di bawah huruf yang berbunyi i."
+          "hint": "A. Itu jangka",
+          "explanation": "Jawaban yang tepat adalah Itu jangka. ذَلِكَ berarti itu dan فِرْجَارٌ berarti jangka."
         },
         {
-          "q": "Kata كَبِيرٌ memiliki arti besar. Lawan kata (antonim) dari كَبِيرٌ adalah ....",
+          "q": "Perhatikan gambar berikut! Lafadz yang sesuai dengan benda pada gambar adalah ....",
           "options": [
-            "طَوِيلٌ",
-            "صَغِيرٌ",
-            "جَمِيلٌ"
+            "مِقْلَمَةٌ",
+            "فِرْجَارٌ",
+            "مَدْرَسَةٌ"
           ],
           "answer": 1,
-          "hint": "B. صَغِيرٌ",
-          "explanation": "Jawaban yang tepat adalah صَغِيرٌ (Shaghirun) yang artinya kecil. طَوِيلٌ artinya panjang dan جَمِيلٌ artinya indah/bagus."
+          "hint": "B. فِرْجَارٌ",
+          "explanation": "Jawaban yang tepat adalah فِرْجَارٌ. Benda pada gambar adalah jangka, yaitu فِرْجَارٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2Q3Yjk4ZSIvPjxyZWN0IHg9IjMwIiB5PSIxMiIgd2lkdGg9IjM0MCIgaGVpZ2h0PSIxOTYiIHJ4PSI0IiBmaWxsPSIjZmZmZGU3IiBzdHJva2U9IiNiZGJkYmQiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTSAyNTAgMTk4IEEgOTkgOTkgMCAwIDAgNTIgMTk2IiBmaWxsPSJub25lIiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDUwKSBzY2FsZSgxLjQpIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxsaW5lIHgxPSIwIiB5MT0iMCIgeDI9Ii0zMCIgeTI9Ijg1IiBzdHJva2U9IiM0NTVhNjQiIHN0cm9rZS13aWR0aD0iOSIvPjxsaW5lIHgxPSIwIiB5MT0iMCIgeDI9Ii0zMCIgeTI9Ijg1IiBzdHJva2U9IiM5MGE0YWUiIHN0cm9rZS13aWR0aD0iNiIvPjxsaW5lIHgxPSItMzAiIHkxPSI4NSIgeDI9Ii0zNSIgeTI9IjEwNCIgc3Ryb2tlPSIjMjYzMjM4IiBzdHJva2Utd2lkdGg9IjMuMiIvPjxsaW5lIHgxPSIwIiB5MT0iMCIgeDI9IjMwIiB5Mj0iODUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSI5Ii8+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMzAiIHkyPSI4NSIgc3Ryb2tlPSIjOTBhNGFlIiBzdHJva2Utd2lkdGg9IjYiLz48bGluZSB4MT0iMzAiIHkxPSI4NSIgeDI9IjMzIiB5Mj0iOTYiIHN0cm9rZT0iI2U2NTEwMCIgc3Ryb2tlLXdpZHRoPSI4Ii8+PGxpbmUgeDE9IjMwIiB5MT0iODUiIHgyPSIzMyIgeTI9Ijk2IiBzdHJva2U9IiNmZmE3MjYiIHN0cm9rZS13aWR0aD0iNS41Ii8+PHBvbHlnb24gcG9pbnRzPSIzMCw5NSAzNiw5NSAzNCwxMDYiIGZpbGw9IiM0MjQyNDIiLz48cmVjdCB4PSItMyIgeT0iLTIyIiB3aWR0aD0iNiIgaGVpZ2h0PSIxOCIgcng9IjIiIGZpbGw9IiNlZjUzNTAiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTI0IiByPSI2IiBmaWxsPSIjZWY1MzUwIiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iMCIgY3k9IjAiIHI9IjgiIGZpbGw9IiNjZmQ4ZGMiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIwIiBjeT0iMCIgcj0iMi41IiBmaWxsPSIjNDU1YTY0Ii8+PC9nPjxjaXJjbGUgY3g9IjE1MiIgY3k9IjE5MCIgcj0iMy41IiBmaWxsPSIjNDU1YTY0Ii8+PC9zdmc+",
+          "imageAlt": "Sebuah jangka gambar logam dengan jarum dan pensil di atas selembar kertas bergaris lengkung"
         },
         {
-          "q": "Arti dari kata نَظِيفٌ adalah ....",
+          "q": "Arti dari lafadz كَثِيْرَةٌ adalah ....",
           "options": [
-            "Kotor",
-            "Jauh",
+            "Sedikit",
+            "Banyak",
             "Bersih"
           ],
-          "answer": 2,
-          "hint": "C. Bersih",
-          "explanation": "Jawaban yang tepat adalah Bersih. نَظِيفٌ (Nazhifun) artinya bersih."
+          "answer": 1,
+          "hint": "B. Banyak",
+          "explanation": "Jawaban yang tepat adalah Banyak. كَثِيْرَةٌ berarti banyak."
         },
         {
-          "q": "Kata ganti dalam bahasa Arab untuk 'saya' adalah ....",
+          "q": "Arti dari lafadz مِقْلَمَةٌ adalah ....",
           "options": [
-            "أَنَا",
-            "أَنْتَ",
-            "هُوَ"
+            "Kotak pensil / tempat pena",
+            "Jangka",
+            "Penghapus"
           ],
           "answer": 0,
-          "hint": "A. أَنَا",
-          "explanation": "Jawaban yang tepat adalah أَنَا (Ana) yang artinya saya. أَنْتَ artinya kamu (laki-laki) dan هُوَ artinya dia (laki-laki)."
+          "hint": "A. Kotak pensil / tempat pena",
+          "explanation": "Jawaban yang tepat adalah Kotak pensil / tempat pena. مِقْلَمَةٌ berarti kotak pensil (tempat pena)."
         },
         {
-          "q": "Kalimat أَنَا تِلْمِيذٌ memiliki arti ....",
+          "q": "Perhatikan gambar berikut! Nama benda pada gambar dalam bahasa Arab adalah ....",
           "options": [
-            "Saya seorang guru",
-            "Saya seorang murid laki-laki",
-            "Saya seorang dokter"
-          ],
-          "answer": 1,
-          "hint": "B. Saya seorang murid laki-laki",
-          "explanation": "Jawaban yang tepat adalah Saya seorang murid laki-laki. تِلْمِيذٌ (Tilmidzun) artinya murid laki-laki."
-        },
-        {
-          "q": "Jika murid perempuan ingin mengatakan 'Saya seorang murid perempuan', kata yang digunakan adalah ....",
-          "options": [
-            "تِلْمِيذٌ",
-            "مُدَرِّسَةٌ",
-            "تِلْمِيذَةٌ"
-          ],
-          "answer": 2,
-          "hint": "C. تِلْمِيذَةٌ",
-          "explanation": "Jawaban yang tepat adalah تِلْمِيذَةٌ (Tilmidzatun) yang artinya murid perempuan (ditandai dengan ta marbuthah ة)."
-        },
-        {
-          "q": "Arti dari kata شَمْسٌ adalah ....",
-          "options": [
-            "Matahari",
-            "Bulan",
-            "Bintang"
+            "مِقْلَمَةٌ",
+            "فِرْجَارٌ",
+            "مُوَظَّفٌ"
           ],
           "answer": 0,
-          "hint": "A. Matahari",
-          "explanation": "Jawaban yang tepat adalah Matahari. شَمْسٌ (Syamsun) artinya matahari, قَمَرٌ artinya bulan, dan نَجْمٌ artinya bintang."
+          "hint": "A. مِقْلَمَةٌ",
+          "explanation": "Jawaban yang tepat adalah مِقْلَمَةٌ. Benda pada gambar adalah kotak pensil, yaitu مِقْلَمَةٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2U4ZjVlOSIvPjxyZWN0IHg9IjAiIHk9IjE3NSIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0NSIgZmlsbD0iI2Q3Yjk4ZSIvPjxsaW5lIHgxPSIwIiB5MT0iMTc1IiB4Mj0iNDAwIiB5Mj0iMTc1IiBzdHJva2U9IiNhMTg4N2YiIHN0cm9rZS13aWR0aD0iMyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCwxMjIpIHNjYWxlKDEuMjUpIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMjIsNikgcm90YXRlKC0xNCkiPjxyZWN0IHg9Ii02IiB5PSItNzAiIHdpZHRoPSIxMiIgaGVpZ2h0PSI3MCIgZmlsbD0iI2ZkZDgzNSIgc3Ryb2tlPSIjZjU3ZjE3IiBzdHJva2Utd2lkdGg9IjEuNiIvPjxwb2x5Z29uIHBvaW50cz0iLTYsLTcwIDYsLTcwIDAsLTg2IiBmaWxsPSIjZmZjYzgwIiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBvbHlnb24gcG9pbnRzPSItMi4yLC04MCAyLjIsLTgwIDAsLTg2IiBmaWxsPSIjNDI0MjQyIi8+PHJlY3QgeD0iLTYiIHk9Ii0zIiB3aWR0aD0iMTIiIGhlaWdodD0iNSIgZmlsbD0iI2MwYzBjMCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNCw2KSByb3RhdGUoMTApIj48cmVjdCB4PSItNS41IiB5PSItNzgiIHdpZHRoPSIxMSIgaGVpZ2h0PSI3OCIgcng9IjQiIGZpbGw9IiMxZTg4ZTUiIHN0cm9rZT0iIzBkNDdhMSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cmVjdCB4PSItMyIgeT0iLTkwIiB3aWR0aD0iNiIgaGVpZ2h0PSIxNCIgcng9IjIiIGZpbGw9IiNjZmQ4ZGMiIHN0cm9rZT0iIzYwN2Q4YiIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cmVjdCB4PSIzLjUiIHk9Ii03MiIgd2lkdGg9IjIuNSIgaGVpZ2h0PSIyNiIgcng9IjEiIGZpbGw9IiNiMGJlYzUiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDYsNikgcm90YXRlKDI0KSI+PHJlY3QgeD0iLTUiIHk9Ii02MiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjYyIiByeD0iNCIgZmlsbD0iI2U1MzkzNSIgc3Ryb2tlPSIjN2YwMDAwIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9Ii0yLjUiIHk9Ii03MiIgd2lkdGg9IjUiIGhlaWdodD0iMTIiIHJ4PSIyIiBmaWxsPSIjY2ZkOGRjIiBzdHJva2U9IiM2MDdkOGIiIHN0cm9rZS13aWR0aD0iMSIvPjwvZz48cmVjdCB4PSItNzgiIHk9IjAiIHdpZHRoPSIxNTYiIGhlaWdodD0iNjIiIHJ4PSIxNCIgZmlsbD0iIzI5YjZmNiIgc3Ryb2tlPSIjMDI3N2JkIiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSItNzAiIHk9IjYiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAiIHJ4PSI1IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjI4Ii8+PGxpbmUgeDE9Ii02NiIgeTE9IjIwIiB4Mj0iNjYiIHkyPSIyMCIgc3Ryb2tlPSIjZWNlZmYxIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMyIvPjxsaW5lIHgxPSItNjYiIHkxPSIyMCIgeDI9IjY2IiB5Mj0iMjAiIHN0cm9rZT0iIzYwN2Q4YiIgc3Ryb2tlLXdpZHRoPSIxIi8+PHJlY3QgeD0iNDIiIHk9IjE0IiB3aWR0aD0iMTIiIGhlaWdodD0iMTMiIHJ4PSIzIiBmaWxsPSIjZmRkODM1IiBzdHJva2U9IiNmOWE4MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGNpcmNsZSBjeD0iNDgiIGN5PSIzMyIgcj0iNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjlhODI1IiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSItNDAiIGN5PSI0MiIgcj0iOSIgZmlsbD0iI2ZmZjU5ZCIgc3Ryb2tlPSIjMDI3N2JkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik0tNDQsNDIgTC00MCwzOCBMLTM2LDQyIEwtNDAsNDYgWiIgZmlsbD0iI2Y5YTgyNSIvPjwvZz48L3N2Zz4=",
+          "imageAlt": "Sebuah kotak pensil beresleting berwarna biru berisi pulpen dan pensil"
         },
         {
-          "q": "Ungkapan terima kasih dalam bahasa Arab adalah ....",
+          "q": "Bahasa Arab dari kata pulpen adalah ....",
           "options": [
-            "عَفْوًا",
-            "شُكْرًا",
-            "تَفَضَّلْ"
+            "مِمْسَحَةٌ",
+            "قَلَمٌ",
+            "مِقْلَمَةٌ"
           ],
           "answer": 1,
-          "hint": "B. شُكْرًا",
-          "explanation": "Jawaban yang tepat adalah شُكْرًا (Syukran) yang artinya terima kasih. عَفْوًا artinya sama-sama/maaf dan تَفَضَّلْ artinya silakan."
+          "hint": "B. قَلَمٌ",
+          "explanation": "Jawaban yang tepat adalah قَلَمٌ. Pulpen dalam bahasa Arab adalah قَلَمٌ."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Kata bahasa Arab yang tepat untuk benda pada gambar adalah ....",
+          "options": [
+            "قَلَمٌ",
+            "فِرْجَارٌ",
+            "مَدْرَسَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. قَلَمٌ",
+          "explanation": "Jawaban yang tepat adalah قَلَمٌ. Benda pada gambar adalah pulpen, yaitu قَلَمٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2VjZWZmMSIvPjxyZWN0IHg9IjAiIHk9IjEyMCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNkN2I5OGUiLz48cmVjdCB4PSIwIiB5PSIxMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iNiIgZmlsbD0iI2ExODg3ZiIvPjxsaW5lIHgxPSIwIiB5MT0iMTUwIiB4Mj0iNDAwIiB5Mj0iMTUwIiBzdHJva2U9IiNjNWE1NzIiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDE1MCkgcm90YXRlKC02KSBzY2FsZSgxLjQpIj48ZWxsaXBzZSBjeD0iMCIgY3k9IjE0IiByeD0iMTA1IiByeT0iNSIgZmlsbD0iIzAwMDAwMCIgb3BhY2l0eT0iMC4xMiIvPjxyZWN0IHg9Ii0xMTgiIHk9Ii01IiB3aWR0aD0iOSIgaGVpZ2h0PSIxMCIgcng9IjIiIGZpbGw9IiM3NTc1NzUiLz48cmVjdCB4PSItMTEwIiB5PSItOCIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIxNiIgcng9IjgiIGZpbGw9IiMyMTIxMjEiLz48cmVjdCB4PSItMTAwIiB5PSItMTIiIHdpZHRoPSI1OCIgaGVpZ2h0PSI0LjUiIHJ4PSIyIiBmaWxsPSIjYjBiZWM1IiBzdHJva2U9IiM3ODkwOWMiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHJlY3QgeD0iLTEwMCIgeT0iLTkiIHdpZHRoPSIzIiBoZWlnaHQ9IjUiIGZpbGw9IiNiMGJlYzUiLz48cmVjdCB4PSI1MCIgeT0iLTciIHdpZHRoPSIzNiIgaGVpZ2h0PSIxNCIgZmlsbD0iIzQyNDI0MiIvPjxsaW5lIHgxPSI1OCIgeTE9Ii03IiB4Mj0iNTgiIHkyPSI3IiBzdHJva2U9IiM2MTYxNjEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGxpbmUgeDE9IjY2IiB5MT0iLTciIHgyPSI2NiIgeTI9IjciIHN0cm9rZT0iIzYxNjE2MSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48bGluZSB4MT0iNzQiIHkxPSItNyIgeDI9Ijc0IiB5Mj0iNyIgc3Ryb2tlPSIjNjE2MTYxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iODYsLTcgODYsNyAxMTIsMS41IDExMiwtMS41IiBmaWxsPSIjY2ZkOGRjIiBzdHJva2U9IiM3ODkwOWMiIHN0cm9rZS13aWR0aD0iMSIvPjxwb2x5Z29uIHBvaW50cz0iMTA5LC0xLjIgMTA5LDEuMiAxMTYsMCIgZmlsbD0iIzM3NDc0ZiIvPjxsaW5lIHgxPSItMTAwIiB5MT0iLTMiIHgyPSI0MCIgeTI9Ii0zIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMC4yNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjwvc3ZnPg==",
+          "imageAlt": "Satu buah pulpen hitam diletakkan di atas meja"
+        },
+        {
+          "q": "Bahasa Arab dari ini pulpen (untuk mudzakkar) adalah ....",
+          "options": [
+            "هَذَا قَلَمٌ",
+            "هَذِهِ مِمْسَحَةٌ",
+            "ذَلِكَ فِرْجَارٌ"
+          ],
+          "answer": 0,
+          "hint": "A. هَذَا قَلَمٌ",
+          "explanation": "Jawaban yang tepat adalah هَذَا قَلَمٌ. Pulpen (قَلَمٌ) adalah mudzakkar, sehingga memakai هَذَا: هَذَا قَلَمٌ."
+        },
+        {
+          "q": "Bahasa Arab dari ini penghapus (untuk muannats) adalah ....",
+          "options": [
+            "هَذَا قَلَمٌ",
+            "هَذِهِ مِمْسَحَةٌ",
+            "هَذَا مُدَرِّسٌ"
+          ],
+          "answer": 1,
+          "hint": "B. هَذِهِ مِمْسَحَةٌ",
+          "explanation": "Jawaban yang tepat adalah هَذِهِ مِمْسَحَةٌ. Penghapus (مِمْسَحَةٌ) adalah muannats, sehingga memakai هَذِهِ: هَذِهِ مِمْسَحَةٌ."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Kalimat yang sesuai dengan gambar adalah ....",
+          "options": [
+            "هَذَا قَلَمٌ",
+            "ذَلِكَ فِرْجَارٌ",
+            "هَذِهِ مِمْسَحَةٌ"
+          ],
+          "answer": 2,
+          "hint": "C. هَذِهِ مِمْسَحَةٌ",
+          "explanation": "Jawaban yang tepat adalah هَذِهِ مِمْسَحَةٌ. Benda pada gambar adalah penghapus, yaitu هَذِهِ مِمْسَحَةٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2ZmZjNlMCIvPjxyZWN0IHg9IjAiIHk9IjE3MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MCIgZmlsbD0iI2Q3Yjk4ZSIvPjxyZWN0IHg9IjAiIHk9IjE3MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI2IiBmaWxsPSIjYTE4ODdmIi8+PGxpbmUgeDE9IjAiIHkxPSIyMDAiIHgyPSI0MDAiIHkyPSIyMDAiIHN0cm9rZT0iI2M1YTU3MiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSI4MCIgeT0iMTI4IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjQyIiByeD0iMyIgZmlsbD0iIzQzYTA0NyIgc3Ryb2tlPSIjMWI1ZTIwIiBzdHJva2Utd2lkdGg9IjIuMiIvPjxyZWN0IHg9Ijg2IiB5PSIxNjIiIHdpZHRoPSIyMjgiIGhlaWdodD0iNSIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjYmRiZGJkIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxsaW5lIHgxPSI4NiIgeTE9IjE2NC41IiB4Mj0iMzE0IiB5Mj0iMTY0LjUiIHN0cm9rZT0iI2JkYmRiZCIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMTI0IiByeD0iOTAiIHJ5PSI1IiBmaWxsPSIjMDAwMDAwIiBvcGFjaXR5PSIwLjEyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDEwMCkgcm90YXRlKC00KSBzY2FsZSgxLjEpIj48cmVjdCB4PSItNTIiIHk9Ii0yMiIgd2lkdGg9IjEwNCIgaGVpZ2h0PSI0NCIgcng9IjciIGZpbGw9IiNmNDhmYjEiIHN0cm9rZT0iI2FkMTQ1NyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iLTUyIiB5PSItMjIiIHdpZHRoPSI1MCIgaGVpZ2h0PSI0NCIgcng9IjciIGZpbGw9IiNmOGJiZDAiLz48cGF0aCBkPSJNLTIsLTIyIEw0NSwtMjIgUTUyLC0yMiA1MiwtMTUgTDUyLDE1IFE1MiwyMiA0NSwyMiBMLTIsMjIgWiIgZmlsbD0iIzFlODhlNSIgc3Ryb2tlPSIjMGQ0N2ExIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNiwtMjIgTDIyLC0yMiBMMTAsMjIgTC02LDIyIFoiIGZpbGw9IiM2NGI1ZjYiIG9wYWNpdHk9IjAuOCIvPjxwYXRoIGQ9Ik0zMCwtMjIgTDQ2LC0yMiBMMzQsMjIgTDE4LDIyIFoiIGZpbGw9IiM2NGI1ZjYiIG9wYWNpdHk9IjAuOCIvPjxyZWN0IHg9Ii01MiIgeT0iLTIyIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjQ0IiByeD0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYWQxNDU3IiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGNpcmNsZSBjeD0iMjcwIiBjeT0iMTI0IiByPSIyLjUiIGZpbGw9IiNmNDhmYjEiLz48Y2lyY2xlIGN4PSIyODIiIGN5PSIxMjciIHI9IjIiIGZpbGw9IiNmNDhmYjEiLz48Y2lyY2xlIGN4PSIxMzAiIGN5PSIxMjUiIHI9IjIuMiIgZmlsbD0iI2Y0OGZiMSIvPjwvc3ZnPg==",
+          "imageAlt": "Sebuah penghapus pensil berwarna merah muda dan biru diletakkan di atas buku"
+        },
+        {
+          "q": "Lafadz كَثِيْرَةٌ memiliki tanda muannats berupa ....",
+          "options": [
+            "Ta marbuthoh (ة)",
+            "Tanwin kasrah",
+            "Huruf mad wau"
+          ],
+          "answer": 0,
+          "hint": "A. Ta marbuthoh (ة)",
+          "explanation": "Jawaban yang tepat adalah Ta marbuthoh (ة). Tanda muannats pada كَثِيْرَةٌ adalah ta marbuthoh (ة) di akhir kata."
+        },
+        {
+          "q": "Lafadz مِقْلَمَةٌ termasuk jenis lafadz ....",
+          "options": [
+            "Mudzakkar",
+            "Muannats",
+            "Kata tanya"
+          ],
+          "answer": 1,
+          "hint": "B. Muannats",
+          "explanation": "Jawaban yang tepat adalah Muannats. مِقْلَمَةٌ berakhiran ta marbuthoh (ة), sehingga termasuk muannats."
+        },
+        {
+          "q": "Jika ditanya:\n‏هَلْ هَذَا قَلَمٌ؟‏\ndan jawabannya نَعَمْ (ya), maka jawaban lengkap yang tepat adalah ....",
+          "options": [
+            "نَعَمْ، هَذَا قَلَمٌ",
+            "لَا، هَذِهِ مَدْرَسَةٌ",
+            "نَعَمْ، هَذِهِ مِمْسَحَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. نَعَمْ، هَذَا قَلَمٌ",
+          "explanation": "Jawaban yang tepat adalah نَعَمْ، هَذَا قَلَمٌ. Karena jawabannya \"ya\", bendanya sama dengan yang ditanyakan: نَعَمْ، هَذَا قَلَمٌ."
+        },
+        {
+          "q": "Kata tanya yang artinya apakah dalam bahasa Arab adalah ....",
+          "options": [
+            "أَيْنَ",
+            "هَلْ",
+            "كَمْ"
+          ],
+          "answer": 1,
+          "hint": "B. هَلْ",
+          "explanation": "Jawaban yang tepat adalah هَلْ. هَلْ berarti apakah, أَيْنَ berarti di mana, dan كَمْ berarti berapa."
+        },
+        {
+          "q": "Lafadz مُوَظَّفٌ tidak memiliki huruf ة, sehingga digolongkan sebagai ....",
+          "options": [
+            "Muannats",
+            "Mudzakkar",
+            "Isim isyarah"
+          ],
+          "answer": 1,
+          "hint": "B. Mudzakkar",
+          "explanation": "Jawaban yang tepat adalah Mudzakkar. Lafadz tanpa ta marbuthoh (ة) termasuk mudzakkar."
+        },
+        {
+          "q": "Lafadz الْمَدْرَسَةُ dan مَدْرَسَةٌ memiliki arti yang sama, yaitu ....",
+          "options": [
+            "Sekolah",
+            "Pegawai",
+            "Guru"
+          ],
+          "answer": 0,
+          "hint": "A. Sekolah",
+          "explanation": "Jawaban yang tepat adalah Sekolah. Keduanya berarti sekolah; yang pertama memakai alif lam (ال)."
+        },
+        {
+          "q": "Perhatikan kalimat berikut!\n‏هَلْ هَذِهِ مَدْرَسَةٌ؟ لَا، هَذِهِ ...‏\nJika bukan sekolah, maka pilihan yang paling tepat untuk melengkapi kalimat tersebut adalah ....",
+          "options": [
+            "مَدْرَسَةٌ",
+            "مُدَرِّسٌ",
+            "مِقْلَمَةٌ"
+          ],
+          "answer": 2,
+          "hint": "C. مِقْلَمَةٌ",
+          "explanation": "Jawaban yang tepat adalah مِقْلَمَةٌ. Jawaban \"tidak\" berarti bukan مَدْرَسَةٌ. هَذِهِ dipakai untuk muannats, dan yang muannats hanya مِقْلَمَةٌ; مُدَرِّسٌ adalah mudzakkar."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Dialog yang tepat sesuai gambar adalah:\n‏— هَلْ هَذِهِ مَدْرَسَةٌ؟‏\n‏— ....‏",
+          "options": [
+            "نَعَمْ، هَذِهِ مَدْرَسَةٌ",
+            "لَا، هَذَا قَلَمٌ",
+            "نَعَمْ، هَذَا مُوَظَّفٌ"
+          ],
+          "answer": 0,
+          "hint": "A. نَعَمْ، هَذِهِ مَدْرَسَةٌ",
+          "explanation": "Jawaban yang tepat adalah نَعَمْ، هَذِهِ مَدْرَسَةٌ. Siswi menunjuk gedung sekolah, sehingga jawaban yang benar adalah نَعَمْ، هَذِهِ مَدْرَسَةٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48bGluZSB4MT0iMzYwIiB5MT0iMjgiIHgyPSIzOTAuMCIgeTI9IjI4LjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMjgiIHgyPSIzODEuMiIgeTI9IjQ5LjIiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMjgiIHgyPSIzNjAuMCIgeTI9IjU4LjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMjgiIHgyPSIzMzguOCIgeTI9IjQ5LjIiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMjgiIHgyPSIzMzAuMCIgeTI9IjI4LjAiIHN0cm9rZT0iI2ZiYzAyZCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMzYwIiB5MT0iMjgiIHgyPSIzMzguOCIgeTI9IjYuOCIgc3Ryb2tlPSIjZmJjMDJkIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIzNjAiIHkxPSIyOCIgeDI9IjM2MC4wIiB5Mj0iLTIuMCIgc3Ryb2tlPSIjZmJjMDJkIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIzNjAiIHkxPSIyOCIgeDI9IjM4MS4yIiB5Mj0iNi44IiBzdHJva2U9IiNmYmMwMmQiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMzYwIiBjeT0iMjgiIHI9IjE2IiBmaWxsPSIjZmZlYjNiIiBzdHJva2U9IiNmOWE4MjUiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjAiIHk9IjE5MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMCIgZmlsbD0iI2M4ZTZjOSIvPjxsaW5lIHgxPSIwIiB5MT0iMTkwIiB4Mj0iNDAwIiB5Mj0iMTkwIiBzdHJva2U9IiM5ZTllOWUiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjIyNSIgeT0iOTAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTAwIiBmaWxsPSIjZmZlMGIyIiBzdHJva2U9IiNlNjUxMDAiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBvbHlnb24gcG9pbnRzPSIyMTcsOTAgMzA3LjUsNTggMzk4LDkwIiBmaWxsPSIjYzYyODI4IiBzdHJva2U9IiM3ZjAwMDAiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGxpbmUgeDE9IjMwNy41IiB5MT0iNTgiIHgyPSIzMDcuNSIgeTI9IjM2IiBzdHJva2U9IiM2MTYxNjEiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHJlY3QgeD0iMzA3LjUiIHk9IjM2IiB3aWR0aD0iMTYiIGhlaWdodD0iNS41IiBmaWxsPSIjZTUzOTM1Ii8+PHJlY3QgeD0iMzA3LjUiIHk9IjQxLjUiIHdpZHRoPSIxNiIgaGVpZ2h0PSI1LjUiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2JkYmRiZCIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cmVjdCB4PSIyNzEuNSIgeT0iOTciIHdpZHRoPSI3MiIgaGVpZ2h0PSIxNyIgcng9IjMiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzVkNDAzNyIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48dGV4dCB4PSIzMDcuNSIgeT0iMTEwIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzJlN2QzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U0VLT0xBSDwvdGV4dD48cmVjdCB4PSIyOTQuNSIgeT0iMTQ0IiB3aWR0aD0iMjYiIGhlaWdodD0iNDYiIGZpbGw9IiM2ZDRjNDEiIHN0cm9rZT0iIzNlMjcyMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzE0LjUiIGN5PSIxNjgiIHI9IjIiIGZpbGw9IiNmZGQ4MzUiLz48cmVjdCB4PSIyNDEiIHk9IjEyOCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjYmJkZWZiIiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIyNTYiIHkxPSIxMjgiIHgyPSIyNTYiIHkyPSIxNTYiIHN0cm9rZT0iIzE1NjVjMCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48bGluZSB4MT0iMjQxIiB5MT0iMTQyIiB4Mj0iMjcxIiB5Mj0iMTQyIiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHJlY3QgeD0iMzQ0IiB5PSIxMjgiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyOCIgZmlsbD0iI2JiZGVmYiIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMzU5IiB5MT0iMTI4IiB4Mj0iMzU5IiB5Mj0iMTU2IiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGxpbmUgeDE9IjM0NCIgeTE9IjE0MiIgeDI9IjM3NCIgeTI9IjE0MiIgc3Ryb2tlPSIjMTU2NWMwIiBzdHJva2Utd2lkdGg9IjEuNiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwLDE5MCkgc2NhbGUoMS4wKSI+PHJlY3QgeD0iLTExIiB5PSItNDQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI0MiIgZmlsbD0iIzE1NjVjMCIvPjxyZWN0IHg9IjEiIHk9Ii00NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjMTU2NWMwIi8+PGVsbGlwc2UgY3g9Ii02IiBjeT0iMCIgcng9IjgiIHJ5PSIzLjYiIGZpbGw9IiMyMTIxMjEiLz48ZWxsaXBzZSBjeD0iNiIgY3k9IjAiIHJ4PSI4IiByeT0iMy42IiBmaWxsPSIjMjEyMTIxIi8+PHJlY3QgeD0iLTE2IiB5PSItOTAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI1MCIgcng9IjgiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzU0NmU3YSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48bGluZSB4MT0iLTE2IiB5MT0iLTg0IiB4Mj0iLTI0IiB5Mj0iLTUyIiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSItMTYiIHkxPSItODQiIHgyPSItMjQiIHkyPSItNTIiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI4LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0yNCIgY3k9Ii01MiIgcj0iNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxsaW5lIHgxPSIxNiIgeTE9Ii04NCIgeDI9IjI0IiB5Mj0iLTY4IiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIxNiIgeTE9Ii04NCIgeDI9IjI0IiB5Mj0iLTY4IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iOC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIyNCIgY3k9Ii02OCIgcj0iNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxyZWN0IHg9Ii00IiB5PSItOTIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiNmZmNjOTkiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTEwMyIgcj0iMTUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNLTE1LC0xMDYgUS0xNiwtMTIzIDAsLTEyMyBRMTYsLTEyMyAxNSwtMTA2IFE4LC0xMTMgMCwtMTEzIFEtOCwtMTEzIC0xNSwtMTA2IFoiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMDMiIHI9IjEuOSIgZmlsbD0iIzIxMjEyMSIvPjxjaXJjbGUgY3g9IjUiIGN5PSItMTAzIiByPSIxLjkiIGZpbGw9IiMyMTIxMjEiLz48ZWxsaXBzZSBjeD0iMCIgY3k9Ii05NS41IiByeD0iMyIgcnk9IjIuMiIgZmlsbD0iI2I3MWMxYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTAsMTkwKSBzY2FsZSgxLjApIj48cGF0aCBkPSJNLTE2LC00MiBMMTYsLTQyIEwyMiwtOCBMLTIyLC04IFoiIGZpbGw9IiNjNjI4MjgiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSItOCIgeT0iLTkiIHdpZHRoPSI2IiBoZWlnaHQ9IjkiIGZpbGw9IiNmZmNjOTkiLz48cmVjdCB4PSIyIiB5PSItOSIgd2lkdGg9IjYiIGhlaWdodD0iOSIgZmlsbD0iI2ZmY2M5OSIvPjxlbGxpcHNlIGN4PSItNiIgY3k9IjAiIHJ4PSI4IiByeT0iMy42IiBmaWxsPSIjMjEyMTIxIi8+PGVsbGlwc2UgY3g9IjYiIGN5PSIwIiByeD0iOCIgcnk9IjMuNiIgZmlsbD0iIzIxMjEyMSIvPjxyZWN0IHg9Ii0xNiIgeT0iLTkwIiB3aWR0aD0iMzIiIGhlaWdodD0iNTAiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9Ii0xNiIgeTE9Ii04NCIgeDI9Ii0yNCIgeTI9Ii01MiIgc3Ryb2tlPSIjNTQ2ZTdhIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iLTE2IiB5MT0iLTg0IiB4Mj0iLTI0IiB5Mj0iLTUyIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iOC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSItMjQiIGN5PSItNTIiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48bGluZSB4MT0iMTYiIHkxPSItODQiIHgyPSI1OCIgeTI9Ii0xMDIiIHN0cm9rZT0iIzU0NmU3YSIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE2IiB5MT0iLTg0IiB4Mj0iNTgiIHkyPSItMTAyIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iOC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI1OCIgY3k9Ii0xMDIiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cGF0aCBkPSJNLTIyLC03NiBRLTI0LC0xMjIgMCwtMTI0IFEyNCwtMTIyIDIyLC03NiBRMCwtNjYgLTIyLC03NiBaIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItMTAzIiByeD0iMTMiIHJ5PSIxNCIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEwMyIgcj0iMS45IiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMDMiIHI9IjEuOSIgZmlsbD0iIzIxMjEyMSIvPjxwYXRoIGQ9Ik0tNSAtOTYuNSBRMCAtOTIgNSAtOTYuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxyZWN0IHg9IjM0IiB5PSIyMiIgd2lkdGg9IjU2IiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlnb24gcG9pbnRzPSI1MC44LDY1IDY0LjgsNjUgNDguOCw4MCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjNDU1YTY0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48bGluZSB4MT0iNTEuOCIgeTE9IjY1IiB4Mj0iNjMuOCIgeTI9IjY1IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjYyLjAiIHk9IjUzLjgiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjYzYyODI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4/PC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Dua siswa berdiri di depan gedung sekolah: siswa laki-laki bertanya dengan tanda tanya, siswi berhijab menunjuk ke bangunan sekolah"
+        },
+        {
+          "q": "Mengapa lafadz مَدْرَسَةٌ termasuk muannats sedangkan مُدَرِّسٌ termasuk mudzakkar?",
+          "options": [
+            "Karena مَدْرَسَةٌ diakhiri ta marbuthoh (ة), sedangkan مُدَرِّسٌ tidak",
+            "Karena مُدَرِّسٌ lebih panjang hurufnya daripada مَدْرَسَةٌ",
+            "Karena keduanya memakai alif lam"
+          ],
+          "answer": 0,
+          "hint": "A. Karena مَدْرَسَةٌ diakhiri ta marbuthoh (ة), sedangkan مُدَرِّسٌ tidak",
+          "explanation": "Jawaban yang tepat adalah Karena مَدْرَسَةٌ diakhiri ta marbuthoh (ة), sedangkan مُدَرِّسٌ tidak. Ciri muannats adalah ta marbuthoh (ة) di akhir kata; مُدَرِّسٌ tidak memilikinya sehingga mudzakkar."
+        },
+        {
+          "q": "Manakah pasangan kata dan arti yang tepat berdasarkan kisi-kisi?",
+          "options": [
+            "مُوَظَّفٌ = bapak guru",
+            "مُدَرِّسٌ = bapak guru",
+            "كَثِيْرَةٌ = pulpen"
+          ],
+          "answer": 1,
+          "hint": "B. مُدَرِّسٌ = bapak guru",
+          "explanation": "Jawaban yang tepat adalah مُدَرِّسٌ = bapak guru. مُدَرِّسٌ berarti bapak guru. مُوَظَّفٌ berarti pegawai dan كَثِيْرَةٌ berarti banyak."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Jika seseorang bertanya tentang orang pada gambar dengan pertanyaan berikut,\n‏هَلْ هَذَا مُدَرِّسٌ؟‏\njawaban yang benar adalah ....",
+          "options": [
+            "نَعَمْ، هَذَا مُدَرِّسٌ",
+            "لَا، هَذَا حَارِسٌ / بَوَّابٌ",
+            "نَعَمْ، هَذِهِ مِقْلَمَةٌ"
+          ],
+          "answer": 1,
+          "hint": "B. لَا، هَذَا حَارِسٌ / بَوَّابٌ",
+          "explanation": "Jawaban yang tepat adalah لَا، هَذَا حَارِسٌ / بَوَّابٌ. Orang pada gambar adalah satpam, bukan guru, sehingga dijawab لَا، هَذَا حَارِسٌ / بَوَّابٌ.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSIwIiB5PSIxOTUiIHdpZHRoPSI0MDAiIGhlaWdodD0iMjUiIGZpbGw9IiNjOGU2YzkiLz48bGluZSB4MT0iMCIgeTE9IjE5NSIgeDI9IjQwMCIgeTI9IjE5NSIgc3Ryb2tlPSIjOWU5ZTllIiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIwIiB5PSIxMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iNiIgZmlsbD0iI2JkYmRiZCIvPjxsaW5lIHgxPSIxMCIgeTE9Ijk1IiB4Mj0iMTAiIHkyPSIxOTUiIHN0cm9rZT0iI2NmZDhkYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjM0IiB5MT0iOTUiIHgyPSIzNCIgeTI9IjE5NSIgc3Ryb2tlPSIjY2ZkOGRjIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iNTgiIHkxPSI5NSIgeDI9IjU4IiB5Mj0iMTk1IiBzdHJva2U9IiNjZmQ4ZGMiIHN0cm9rZS13aWR0aD0iNCIvPjxsaW5lIHgxPSI4MiIgeTE9Ijk1IiB4Mj0iODIiIHkyPSIxOTUiIHN0cm9rZT0iI2NmZDhkYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjEwNiIgeTE9Ijk1IiB4Mj0iMTA2IiB5Mj0iMTk1IiBzdHJva2U9IiNjZmQ4ZGMiIHN0cm9rZS13aWR0aD0iNCIvPjxsaW5lIHgxPSIxMzAiIHkxPSI5NSIgeDI9IjEzMCIgeTI9IjE5NSIgc3Ryb2tlPSIjY2ZkOGRjIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iMTU0IiB5MT0iOTUiIHgyPSIxNTQiIHkyPSIxOTUiIHN0cm9rZT0iI2NmZDhkYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjE3OCIgeTE9Ijk1IiB4Mj0iMTc4IiB5Mj0iMTk1IiBzdHJva2U9IiNjZmQ4ZGMiIHN0cm9rZS13aWR0aD0iNCIvPjxsaW5lIHgxPSIyMDIiIHkxPSI5NSIgeDI9IjIwMiIgeTI9IjE5NSIgc3Ryb2tlPSIjY2ZkOGRjIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iMjI2IiB5MT0iOTUiIHgyPSIyMjYiIHkyPSIxOTUiIHN0cm9rZT0iI2NmZDhkYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjI1MCIgeTE9Ijk1IiB4Mj0iMjUwIiB5Mj0iMTk1IiBzdHJva2U9IiNjZmQ4ZGMiIHN0cm9rZS13aWR0aD0iNCIvPjxsaW5lIHgxPSIyNzQiIHkxPSI5NSIgeDI9IjI3NCIgeTI9IjE5NSIgc3Ryb2tlPSIjY2ZkOGRjIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iMjk4IiB5MT0iOTUiIHgyPSIyOTgiIHkyPSIxOTUiIHN0cm9rZT0iI2NmZDhkYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjMyMiIgeTE9Ijk1IiB4Mj0iMzIyIiB5Mj0iMTk1IiBzdHJva2U9IiNjZmQ4ZGMiIHN0cm9rZS13aWR0aD0iNCIvPjxsaW5lIHgxPSIzNDYiIHkxPSI5NSIgeDI9IjM0NiIgeTI9IjE5NSIgc3Ryb2tlPSIjY2ZkOGRjIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iMzcwIiB5MT0iOTUiIHgyPSIzNzAiIHkyPSIxOTUiIHN0cm9rZT0iI2NmZDhkYyIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGxpbmUgeDE9IjM5NCIgeTE9Ijk1IiB4Mj0iMzk0IiB5Mj0iMTk1IiBzdHJva2U9IiNjZmQ4ZGMiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjIwIiB5PSI3MCIgd2lkdGg9Ijk1IiBoZWlnaHQ9IjEyNSIgZmlsbD0iI2ZmZWNiMyIgc3Ryb2tlPSIjZTY1MTAwIiBzdHJva2Utd2lkdGg9IjMiLz48cG9seWdvbiBwb2ludHM9IjEyLDcwIDY3LDM4IDEyMiw3MCIgZmlsbD0iI2M2MjgyOCIgc3Ryb2tlPSIjN2YwMDAwIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjM0IiB5PSI5MiIgd2lkdGg9IjM4IiBoZWlnaHQ9IjMwIiBmaWxsPSIjYmJkZWZiIiBzdHJva2U9IiMxNTY1YzAiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHJlY3QgeD0iMzgiIHk9IjE0MCIgd2lkdGg9IjYyIiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjNWQ0MDM3IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2OSIgeT0iMTUyIiBmb250LXNpemU9IjguNSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxYjVlMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBPUyBTQVRQQU08L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTY1LDIwNSkgc2NhbGUoMS4zKSI+PHJlY3QgeD0iLTExIiB5PSItNDQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI0MiIgZmlsbD0iIzI2MzIzOCIvPjxyZWN0IHg9IjEiIHk9Ii00NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjQyIiBmaWxsPSIjMjYzMjM4Ii8+PGVsbGlwc2UgY3g9Ii02IiBjeT0iMCIgcng9IjgiIHJ5PSIzLjYiIGZpbGw9IiMyMTIxMjEiLz48ZWxsaXBzZSBjeD0iNiIgY3k9IjAiIHJ4PSI4IiByeT0iMy42IiBmaWxsPSIjMjEyMTIxIi8+PHJlY3QgeD0iLTE2IiB5PSItOTAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI1MCIgcng9IjgiIGZpbGw9IiMzNzQ3NGYiIHN0cm9rZT0iIzU0NmU3YSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSItMTYiIHk9Ii01MCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjUiIGZpbGw9IiMxMTExMTEiLz48cmVjdCB4PSItMyIgeT0iLTUxIiB3aWR0aD0iNiIgaGVpZ2h0PSI3IiBmaWxsPSIjZmRkODM1Ii8+PHJlY3QgeD0iNSIgeT0iLTgwIiB3aWR0aD0iOCIgaGVpZ2h0PSI2IiByeD0iMSIgZmlsbD0iI2ZkZDgzNSIgc3Ryb2tlPSIjZjlhODI1IiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iLTE2IiB5MT0iLTg0IiB4Mj0iLTIyIiB5Mj0iLTQ4IiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSItMTYiIHkxPSItODQiIHgyPSItMjIiIHkyPSItNDgiIHN0cm9rZT0iIzM3NDc0ZiIgc3Ryb2tlLXdpZHRoPSI4LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ii0yMiIgY3k9Ii00OCIgcj0iNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxsaW5lIHgxPSIxNiIgeTE9Ii04NCIgeDI9IjMwIiB5Mj0iLTkyIiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIxNiIgeTE9Ii04NCIgeDI9IjMwIiB5Mj0iLTkyIiBzdHJva2U9IiMzNzQ3NGYiIHN0cm9rZS13aWR0aD0iOC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIzMCIgY3k9Ii05MiIgcj0iNSIgZmlsbD0iI2ZmY2M5OSIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxyZWN0IHg9Ii00IiB5PSItOTIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiNmZmNjOTkiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTEwMyIgcj0iMTUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNLTE2LC0xMDcgUS0xNiwtMTI2IDAsLTEyNiBRMTYsLTEyNiAxNiwtMTA3IFoiIGZpbGw9IiMyNjMyMzgiIHN0cm9rZT0iIzEwMjAyNyIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cmVjdCB4PSItMTciIHk9Ii0xMDkiIHdpZHRoPSIzNCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iIzI2MzIzOCIgc3Ryb2tlPSIjMTAyMDI3IiBzdHJva2Utd2lkdGg9IjEiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTExNyIgcj0iMyIgZmlsbD0iI2ZkZDgzNSIvPjxjaXJjbGUgY3g9Ii01IiBjeT0iLTEwMyIgcj0iMS45IiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMDMiIHI9IjEuOSIgZmlsbD0iIzIxMjEyMSIvPjxwYXRoIGQ9Ik0tNSAtOTYuNSBRMCAtOTIgNSAtOTYuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwMCwyMDUpIHNjYWxlKDEuMSkiPjxyZWN0IHg9Ii0xMSIgeT0iLTQ0IiB3aWR0aD0iMTAiIGhlaWdodD0iNDIiIGZpbGw9IiMxNTY1YzAiLz48cmVjdCB4PSIxIiB5PSItNDQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI0MiIgZmlsbD0iIzE1NjVjMCIvPjxlbGxpcHNlIGN4PSItNiIgY3k9IjAiIHJ4PSI4IiByeT0iMy42IiBmaWxsPSIjMjEyMTIxIi8+PGVsbGlwc2UgY3g9IjYiIGN5PSIwIiByeD0iOCIgcnk9IjMuNiIgZmlsbD0iIzIxMjEyMSIvPjxyZWN0IHg9Ii0xNiIgeT0iLTkwIiB3aWR0aD0iMzIiIGhlaWdodD0iNTAiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiM1NDZlN2EiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGxpbmUgeDE9Ii0xNiIgeTE9Ii04NCIgeDI9Ii0yNiIgeTI9Ii01MiIgc3Ryb2tlPSIjNTQ2ZTdhIiBzdHJva2Utd2lkdGg9IjExIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iLTE2IiB5MT0iLTg0IiB4Mj0iLTI2IiB5Mj0iLTUyIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iOC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSItMjYiIGN5PSItNTIiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48bGluZSB4MT0iMTYiIHkxPSItODQiIHgyPSIzMiIgeTI9Ii0xMTIiIHN0cm9rZT0iIzU0NmU3YSIgc3Ryb2tlLXdpZHRoPSIxMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjE2IiB5MT0iLTg0IiB4Mj0iMzIiIHkyPSItMTEyIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iOC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIzMiIgY3k9Ii0xMTIiIHI9IjUiIGZpbGw9IiNmZmNjOTkiIHN0cm9rZT0iIzhkNmU2MyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cmVjdCB4PSItNCIgeT0iLTkyIiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZjYzk5Ii8+PGNpcmNsZSBjeD0iMCIgY3k9Ii0xMDMiIHI9IjE1IiBmaWxsPSIjZmZjYzk5IiBzdHJva2U9IiM4ZDZlNjMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTS0xNSwtMTA2IFEtMTYsLTEyMyAwLC0xMjMgUTE2LC0xMjMgMTUsLTEwNiBROCwtMTEzIDAsLTExMyBRLTgsLTExMyAtMTUsLTEwNiBaIiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iLTUiIGN5PSItMTAzIiByPSIxLjkiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSI1IiBjeT0iLTEwMyIgcj0iMS45IiBmaWxsPSIjMjEyMTIxIi8+PHBhdGggZD0iTS01IC05Ni41IFEwIC05MiA1IC05Ni41IiBmaWxsPSJub25lIiBzdHJva2U9IiNiNzFjMWMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PHJlY3QgeD0iMzAwIiB5PSIyMCIgd2lkdGg9Ijc2IiBoZWlnaHQ9IjQwIiByeD0iMTAiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlnb24gcG9pbnRzPSIzMjIuOCw1OSAzMzYuOCw1OSAzMjAuOCw3NCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjNDU1YTY0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48bGluZSB4MT0iMzIzLjgiIHkxPSI1OSIgeDI9IjMzNS44IiB5Mj0iNTkiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMzM4LjAiIHk9IjQ2LjMiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjYzYyODI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IYWxvITwvdGV4dD48L3N2Zz4=",
+          "imageAlt": "Seorang satpam berseragam berdiri di samping pos penjagaan dekat gerbang, sementara seorang siswa melambaikan tangan menyapanya"
+        },
+        {
+          "q": "Perhatikan pola soal berikut!\n‏... مُدَرِّسٌ؟ لَا، هَذَا طَبِيْبٌ.‏\nMengapa jawaban menggunakan لَا (tidak)?",
+          "options": [
+            "Karena yang ditanyakan adalah apakah dia mudarris, padahal dia dokter (طَبِيْبٌ)",
+            "Karena kata tanya yang dipakai adalah كَمْ",
+            "Karena jawabannya pasti benar"
+          ],
+          "answer": 0,
+          "hint": "A. Karena yang ditanyakan adalah apakah dia mudarris, padahal dia dokter (طَبِيْبٌ)",
+          "explanation": "Jawaban yang tepat adalah Karena yang ditanyakan adalah apakah dia mudarris, padahal dia dokter (طَبِيْبٌ). Yang ditanyakan adalah guru (مُدَرِّسٌ), padahal orangnya dokter (طَبِيْبٌ), sehingga dijawab لَا."
+        },
+        {
+          "q": "Kata tanya yang digunakan untuk menanyakan kepastian jawaban \"ya\" atau \"tidak\" seperti pada contoh berikut adalah ....\n‏... مُدَرِّسٌ؟ لَا، هَذَا طَبِيْبٌ.‏",
+          "options": [
+            "هَلْ",
+            "أَيْنَ",
+            "كَمْ"
+          ],
+          "answer": 0,
+          "hint": "A. هَلْ",
+          "explanation": "Jawaban yang tepat adalah هَلْ. هَلْ (apakah) dipakai untuk pertanyaan ya/tidak. أَيْنَ berarti di mana dan كَمْ berarti berapa."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Ciri bersama yang dimiliki ketiga lafadz pada gambar adalah ....",
+          "options": [
+            "Semuanya berakhiran ta marbuthoh (ة) sebagai ciri muannats",
+            "Semuanya berarti alat tulis",
+            "Semuanya adalah kata tanya"
+          ],
+          "answer": 0,
+          "hint": "A. Semuanya berakhiran ta marbuthoh (ة) sebagai ciri muannats",
+          "explanation": "Jawaban yang tepat adalah Semuanya berakhiran ta marbuthoh (ة) sebagai ciri muannats. مَدْرَسَةٌ، مِقْلَمَةٌ, dan كَثِيْرَةٌ sama-sama berakhiran ta marbuthoh (ة), tanda muannats.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2Y1ZjVmNSIvPjxyZWN0IHg9IjEyIiB5PSIyMiIgd2lkdGg9IjExNiIgaGVpZ2h0PSI5MiIgcng9IjE0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMzOTQ5YWIiIHN0cm9rZS13aWR0aD0iMyIvPjx0ZXh0IHg9IjcwIiB5PSI4NSIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxYTIzN2UiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGRpcmVjdGlvbj0icnRsIiBmb250LWZhbWlseT0iJ05vdG8gTmFza2ggQXJhYmljJywnRHJvaWQgQXJhYmljIE5hc2toJywnVHJhZGl0aW9uYWwgQXJhYmljJywnQW1pcmknLCdEZWphVnUgU2FucycsJ0FyaWFsJyxzYW5zLXNlcmlmIj7ZhdmO2K/Zktix2Y7Ys9mO2KnZjDwvdGV4dD48bGluZSB4MT0iNzAiIHkxPSIxMTYiIHgyPSI3MCIgeTI9IjE0MCIgc3Ryb2tlPSIjZTUzOTM1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iNjQsMTM4IDc2LDEzOCA3MCwxNDgiIGZpbGw9IiNlNTM5MzUiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjE3NiIgcj0iMjciIGZpbGw9IiNmZmViZWUiIHN0cm9rZT0iI2U1MzkzNSIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iNzAiIHk9IjE5MiIgZm9udC1zaXplPSI0OCIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iI2I3MWMxYyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZGlyZWN0aW9uPSJydGwiIGZvbnQtZmFtaWx5PSInTm90byBOYXNraCBBcmFiaWMnLCdEcm9pZCBBcmFiaWMgTmFza2gnLCdUcmFkaXRpb25hbCBBcmFiaWMnLCdBbWlyaScsJ0RlamFWdSBTYW5zJywnQXJpYWwnLHNhbnMtc2VyaWYiPtipPC90ZXh0PjxyZWN0IHg9IjE0MCIgeT0iMjIiIHdpZHRoPSIxMTYiIGhlaWdodD0iOTIiIHJ4PSIxNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMzk0OWFiIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSIxOTgiIHk9Ijg1IiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFhMjM3ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZGlyZWN0aW9uPSJydGwiIGZvbnQtZmFtaWx5PSInTm90byBOYXNraCBBcmFiaWMnLCdEcm9pZCBBcmFiaWMgTmFza2gnLCdUcmFkaXRpb25hbCBBcmFiaWMnLCdBbWlyaScsJ0RlamFWdSBTYW5zJywnQXJpYWwnLHNhbnMtc2VyaWYiPtmF2ZDZgtmS2YTZjtmF2Y7YqdmMPC90ZXh0PjxsaW5lIHgxPSIxOTgiIHkxPSIxMTYiIHgyPSIxOTgiIHkyPSIxNDAiIHN0cm9rZT0iI2U1MzkzNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjE5MiwxMzggMjA0LDEzOCAxOTgsMTQ4IiBmaWxsPSIjZTUzOTM1Ii8+PGNpcmNsZSBjeD0iMTk4IiBjeT0iMTc2IiByPSIyNyIgZmlsbD0iI2ZmZWJlZSIgc3Ryb2tlPSIjZTUzOTM1IiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSIxOTgiIHk9IjE5MiIgZm9udC1zaXplPSI0OCIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iI2I3MWMxYyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZGlyZWN0aW9uPSJydGwiIGZvbnQtZmFtaWx5PSInTm90byBOYXNraCBBcmFiaWMnLCdEcm9pZCBBcmFiaWMgTmFza2gnLCdUcmFkaXRpb25hbCBBcmFiaWMnLCdBbWlyaScsJ0RlamFWdSBTYW5zJywnQXJpYWwnLHNhbnMtc2VyaWYiPtipPC90ZXh0PjxyZWN0IHg9IjI2OCIgeT0iMjIiIHdpZHRoPSIxMTYiIGhlaWdodD0iOTIiIHJ4PSIxNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMzk0OWFiIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSIzMjYiIHk9Ijg1IiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFhMjM3ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZGlyZWN0aW9uPSJydGwiIGZvbnQtZmFtaWx5PSInTm90byBOYXNraCBBcmFiaWMnLCdEcm9pZCBBcmFiaWMgTmFza2gnLCdUcmFkaXRpb25hbCBBcmFiaWMnLCdBbWlyaScsJ0RlamFWdSBTYW5zJywnQXJpYWwnLHNhbnMtc2VyaWYiPtmD2Y7Yq9mQ2YrZktix2Y7YqdmMPC90ZXh0PjxsaW5lIHgxPSIzMjYiIHkxPSIxMTYiIHgyPSIzMjYiIHkyPSIxNDAiIHN0cm9rZT0iI2U1MzkzNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjMyMCwxMzggMzMyLDEzOCAzMjYsMTQ4IiBmaWxsPSIjZTUzOTM1Ii8+PGNpcmNsZSBjeD0iMzI2IiBjeT0iMTc2IiByPSIyNyIgZmlsbD0iI2ZmZWJlZSIgc3Ryb2tlPSIjZTUzOTM1IiBzdHJva2Utd2lkdGg9IjQiLz48dGV4dCB4PSIzMjYiIHk9IjE5MiIgZm9udC1zaXplPSI0OCIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgZmlsbD0iI2I3MWMxYyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZGlyZWN0aW9uPSJydGwiIGZvbnQtZmFtaWx5PSInTm90byBOYXNraCBBcmFiaWMnLCdEcm9pZCBBcmFiaWMgTmFza2gnLCdUcmFkaXRpb25hbCBBcmFiaWMnLCdBbWlyaScsJ0RlamFWdSBTYW5zJywnQXJpYWwnLHNhbnMtc2VyaWYiPtipPC90ZXh0Pjwvc3ZnPg==",
+          "imageAlt": "Tiga lafadz berdampingan: مَدْرَسَةٌ, مِقْلَمَةٌ, dan كَثِيْرَةٌ, masing-masing dengan huruf ة di akhir kata dilingkari merah"
+        },
+        {
+          "q": "Manakah kelompok lafadz yang seluruhnya tergolong mudzakkar (tidak ber-ta marbuthoh)?",
+          "options": [
+            "مُدَرِّسٌ، مُوَظَّفٌ، فِرْجَارٌ",
+            "مَدْرَسَةٌ، مِقْلَمَةٌ، كَثِيْرَةٌ",
+            "مَدْرَسَةٌ، مُوَظَّفٌ، مِقْلَمَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. مُدَرِّسٌ، مُوَظَّفٌ، فِرْجَارٌ",
+          "explanation": "Jawaban yang tepat adalah مُدَرِّسٌ، مُوَظَّفٌ، فِرْجَارٌ. Ketiganya tidak berakhiran ة. Kelompok lain memuat lafadz ber-ta marbuthoh (muannats)."
+        },
+        {
+          "q": "Jika ada lafadz مُعَلِّمَةٌ yang berakhiran ة, maka lafadz tersebut termasuk ....",
+          "options": [
+            "Mudzakkar karena artinya guru",
+            "Muannats karena ada ta marbuthoh (ة)",
+            "Kata tanya karena berharakat tanwin"
+          ],
+          "answer": 1,
+          "hint": "B. Muannats karena ada ta marbuthoh (ة)",
+          "explanation": "Jawaban yang tepat adalah Muannats karena ada ta marbuthoh (ة). Penentu muannats adalah ta marbuthoh (ة) di akhir kata, bukan artinya."
+        },
+        {
+          "q": "Arti dari ذَلِكَ فِرْجَارٌ adalah \"itu jangka\". Jika kata فِرْجَارٌ diganti dengan قَلَمٌ, maka artinya menjadi ....",
+          "options": [
+            "Itu penghapus",
+            "Itu pulpen",
+            "Ini kotak pensil"
+          ],
+          "answer": 1,
+          "hint": "B. Itu pulpen",
+          "explanation": "Jawaban yang tepat adalah Itu pulpen. ذَلِكَ tetap berarti itu, dan قَلَمٌ berarti pulpen: ذَلِكَ قَلَمٌ = itu pulpen."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Pernyataan yang sesuai dengan gambar adalah ....",
+          "options": [
+            "Di kiri فِرْجَارٌ dan di kanan مِقْلَمَةٌ",
+            "Di kiri مِقْلَمَةٌ dan di kanan فِرْجَارٌ",
+            "Keduanya disebut مَدْرَسَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. Di kiri فِرْجَارٌ dan di kanan مِقْلَمَةٌ",
+          "explanation": "Jawaban yang tepat adalah Di kiri فِرْجَارٌ dan di kanan مِقْلَمَةٌ. Pada gambar, jangka (فِرْجَارٌ) ada di kiri dan kotak pensil (مِقْلَمَةٌ) ada di kanan.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2U4ZWFmNiIvPjxyZWN0IHg9IjAiIHk9IjE2OCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI1MiIgZmlsbD0iI2Q3Yjk4ZSIvPjxyZWN0IHg9IjAiIHk9IjE2OCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI2IiBmaWxsPSIjYTE4ODdmIi8+PGxpbmUgeDE9IjAiIHkxPSIxOTgiIHgyPSI0MDAiIHkyPSIxOTgiIHN0cm9rZT0iI2M1YTU3MiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDUsNDApIHNjYWxlKDEuMikiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iLTMwIiB5Mj0iODUiIHN0cm9rZT0iIzQ1NWE2NCIgc3Ryb2tlLXdpZHRoPSI5Ii8+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iLTMwIiB5Mj0iODUiIHN0cm9rZT0iIzkwYTRhZSIgc3Ryb2tlLXdpZHRoPSI2Ii8+PGxpbmUgeDE9Ii0zMCIgeTE9Ijg1IiB4Mj0iLTM1IiB5Mj0iMTA0IiBzdHJva2U9IiMyNjMyMzgiIHN0cm9rZS13aWR0aD0iMy4yIi8+PGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMzAiIHkyPSI4NSIgc3Ryb2tlPSIjNDU1YTY0IiBzdHJva2Utd2lkdGg9IjkiLz48bGluZSB4MT0iMCIgeTE9IjAiIHgyPSIzMCIgeTI9Ijg1IiBzdHJva2U9IiM5MGE0YWUiIHN0cm9rZS13aWR0aD0iNiIvPjxsaW5lIHgxPSIzMCIgeTE9Ijg1IiB4Mj0iMzMiIHkyPSI5NiIgc3Ryb2tlPSIjZTY1MTAwIiBzdHJva2Utd2lkdGg9IjgiLz48bGluZSB4MT0iMzAiIHkxPSI4NSIgeDI9IjMzIiB5Mj0iOTYiIHN0cm9rZT0iI2ZmYTcyNiIgc3Ryb2tlLXdpZHRoPSI1LjUiLz48cG9seWdvbiBwb2ludHM9IjMwLDk1IDM2LDk1IDM0LDEwNiIgZmlsbD0iIzQyNDI0MiIvPjxyZWN0IHg9Ii0zIiB5PSItMjIiIHdpZHRoPSI2IiBoZWlnaHQ9IjE4IiByeD0iMiIgZmlsbD0iI2VmNTM1MCIgc3Ryb2tlPSIjYjcxYzFjIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMjQiIHI9IjYiIGZpbGw9IiNlZjUzNTAiIHN0cm9rZT0iI2I3MWMxYyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48Y2lyY2xlIGN4PSIwIiBjeT0iMCIgcj0iOCIgZmlsbD0iI2NmZDhkYyIgc3Ryb2tlPSIjNDU1YTY0IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjAiIGN5PSIwIiByPSIyLjUiIGZpbGw9IiM0NTVhNjQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjg1LDEwMCkgc2NhbGUoMS4xKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTIyLDYpIHJvdGF0ZSgtMTQpIj48cmVjdCB4PSItNiIgeT0iLTcwIiB3aWR0aD0iMTIiIGhlaWdodD0iNzAiIGZpbGw9IiNmZGQ4MzUiIHN0cm9rZT0iI2Y1N2YxNyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cG9seWdvbiBwb2ludHM9Ii02LC03MCA2LC03MCAwLC04NiIgZmlsbD0iI2ZmY2M4MCIgc3Ryb2tlPSIjOGQ2ZTYzIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxwb2x5Z29uIHBvaW50cz0iLTIuMiwtODAgMi4yLC04MCAwLC04NiIgZmlsbD0iIzQyNDI0MiIvPjxyZWN0IHg9Ii02IiB5PSItMyIgd2lkdGg9IjEyIiBoZWlnaHQ9IjUiIGZpbGw9IiNjMGMwYzAiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQsNikgcm90YXRlKDEwKSI+PHJlY3QgeD0iLTUuNSIgeT0iLTc4IiB3aWR0aD0iMTEiIGhlaWdodD0iNzgiIHJ4PSI0IiBmaWxsPSIjMWU4OGU1IiBzdHJva2U9IiMwZDQ3YTEiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHJlY3QgeD0iLTMiIHk9Ii05MCIgd2lkdGg9IjYiIGhlaWdodD0iMTQiIHJ4PSIyIiBmaWxsPSIjY2ZkOGRjIiBzdHJva2U9IiM2MDdkOGIiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHJlY3QgeD0iMy41IiB5PSItNzIiIHdpZHRoPSIyLjUiIGhlaWdodD0iMjYiIHJ4PSIxIiBmaWxsPSIjYjBiZWM1Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ2LDYpIHJvdGF0ZSgyNCkiPjxyZWN0IHg9Ii01IiB5PSItNjIiIHdpZHRoPSIxMCIgaGVpZ2h0PSI2MiIgcng9IjQiIGZpbGw9IiNlNTM5MzUiIHN0cm9rZT0iIzdmMDAwMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSItMi41IiB5PSItNzIiIHdpZHRoPSI1IiBoZWlnaHQ9IjEyIiByeD0iMiIgZmlsbD0iI2NmZDhkYyIgc3Ryb2tlPSIjNjA3ZDhiIiBzdHJva2Utd2lkdGg9IjEiLz48L2c+PHJlY3QgeD0iLTc4IiB5PSIwIiB3aWR0aD0iMTU2IiBoZWlnaHQ9IjYyIiByeD0iMTQiIGZpbGw9IiMyOWI2ZjYiIHN0cm9rZT0iIzAyNzdiZCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iLTcwIiB5PSI2IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4yOCIvPjxsaW5lIHgxPSItNjYiIHkxPSIyMCIgeDI9IjY2IiB5Mj0iMjAiIHN0cm9rZT0iI2VjZWZmMSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtZGFzaGFycmF5PSIzIDMiLz48bGluZSB4MT0iLTY2IiB5MT0iMjAiIHgyPSI2NiIgeTI9IjIwIiBzdHJva2U9IiM2MDdkOGIiIHN0cm9rZS13aWR0aD0iMSIvPjxyZWN0IHg9IjQyIiB5PSIxNCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEzIiByeD0iMyIgZmlsbD0iI2ZkZDgzNSIgc3Ryb2tlPSIjZjlhODI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxjaXJjbGUgY3g9IjQ4IiBjeT0iMzMiIHI9IjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y5YTgyNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iLTQwIiBjeT0iNDIiIHI9IjkiIGZpbGw9IiNmZmY1OWQiIHN0cm9rZT0iIzAyNzdiZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNLTQ0LDQyIEwtNDAsMzggTC0zNiw0MiBMLTQwLDQ2IFoiIGZpbGw9IiNmOWE4MjUiLz48L2c+PC9zdmc+",
+          "imageAlt": "Sebuah jangka di sebelah kiri dan sebuah kotak pensil di sebelah kanan di atas meja"
+        },
+        {
+          "q": "Manakah terjemahan yang paling tepat untuk lafadz كَثِيْرَةٌ dalam kalimat?",
+          "options": [
+            "Banyak (bentuk muannats)",
+            "Ini pulpen",
+            "Itu jangka"
+          ],
+          "answer": 0,
+          "hint": "A. Banyak (bentuk muannats)",
+          "explanation": "Jawaban yang tepat adalah Banyak (bentuk muannats). كَثِيْرَةٌ berarti banyak dan berbentuk muannats karena ada ta marbuthoh (ة)."
+        },
+        {
+          "q": "Perhatikan gambar berikut! Kalimat bahasa Arab yang tepat untuk menyebutkan benda di sebelah kiri lebih dulu, lalu benda di sebelah kanan, adalah ....",
+          "options": [
+            "هَذَا قَلَمٌ، وَهَذِهِ مِمْسَحَةٌ",
+            "هَذِهِ مِمْسَحَةٌ، وَهَذَا قَلَمٌ",
+            "ذَلِكَ فِرْجَارٌ، وَهَذَا مُوَظَّفٌ"
+          ],
+          "answer": 0,
+          "hint": "A. هَذَا قَلَمٌ، وَهَذِهِ مِمْسَحَةٌ",
+          "explanation": "Jawaban yang tepat adalah هَذَا قَلَمٌ، وَهَذِهِ مِمْسَحَةٌ. Di kiri ada pulpen (هَذَا قَلَمٌ) dan di kanan ada penghapus (وَهَذِهِ مِمْسَحَةٌ).",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjIwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0iI2ZmZjNlMCIvPjxyZWN0IHg9IjAiIHk9IjE0MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI4MCIgZmlsbD0iI2Q3Yjk4ZSIvPjxyZWN0IHg9IjAiIHk9IjE0MCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI2IiBmaWxsPSIjYTE4ODdmIi8+PGxpbmUgeDE9IjAiIHkxPSIxNzAiIHgyPSI0MDAiIHkyPSIxNzAiIHN0cm9rZT0iI2M1YTU3MiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTgsMTM1KSByb3RhdGUoLTIyKSBzY2FsZSgwLjg1KSI+PGVsbGlwc2UgY3g9IjAiIGN5PSIxNCIgcng9IjEwNSIgcnk9IjUiIGZpbGw9IiMwMDAwMDAiIG9wYWNpdHk9IjAuMTIiLz48cmVjdCB4PSItMTE4IiB5PSItNSIgd2lkdGg9IjkiIGhlaWdodD0iMTAiIHJ4PSIyIiBmaWxsPSIjNzU3NTc1Ii8+PHJlY3QgeD0iLTExMCIgeT0iLTgiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYiIHJ4PSI4IiBmaWxsPSIjMjEyMTIxIi8+PHJlY3QgeD0iLTEwMCIgeT0iLTEyIiB3aWR0aD0iNTgiIGhlaWdodD0iNC41IiByeD0iMiIgZmlsbD0iI2IwYmVjNSIgc3Ryb2tlPSIjNzg5MDljIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxyZWN0IHg9Ii0xMDAiIHk9Ii05IiB3aWR0aD0iMyIgaGVpZ2h0PSI1IiBmaWxsPSIjYjBiZWM1Ii8+PHJlY3QgeD0iNTAiIHk9Ii03IiB3aWR0aD0iMzYiIGhlaWdodD0iMTQiIGZpbGw9IiM0MjQyNDIiLz48bGluZSB4MT0iNTgiIHkxPSItNyIgeDI9IjU4IiB5Mj0iNyIgc3Ryb2tlPSIjNjE2MTYxIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxsaW5lIHgxPSI2NiIgeTE9Ii03IiB4Mj0iNjYiIHkyPSI3IiBzdHJva2U9IiM2MTYxNjEiIHN0cm9rZS13aWR0aD0iMS4yIi8+PGxpbmUgeDE9Ijc0IiB5MT0iLTciIHgyPSI3NCIgeTI9IjciIHN0cm9rZT0iIzYxNjE2MSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cG9seWdvbiBwb2ludHM9Ijg2LC03IDg2LDcgMTEyLDEuNSAxMTIsLTEuNSIgZmlsbD0iI2NmZDhkYyIgc3Ryb2tlPSIjNzg5MDljIiBzdHJva2Utd2lkdGg9IjEiLz48cG9seWdvbiBwb2ludHM9IjEwOSwtMS4yIDEwOSwxLjIgMTE2LDAiIGZpbGw9IiMzNzQ3NGYiLz48bGluZSB4MT0iLTEwMCIgeTE9Ii0zIiB4Mj0iNDAiIHkyPSItMyIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48ZWxsaXBzZSBjeD0iMzA1IiBjeT0iMTY4IiByeD0iNjIiIHJ5PSI2IiBmaWxsPSIjMDAwMDAwIiBvcGFjaXR5PSIwLjEyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzA1LDE0MCkgcm90YXRlKDApIHNjYWxlKDEuMCkiPjxyZWN0IHg9Ii01MiIgeT0iLTIyIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjQ0IiByeD0iNyIgZmlsbD0iI2Y0OGZiMSIgc3Ryb2tlPSIjYWQxNDU3IiBzdHJva2Utd2lkdGg9IjIiLz48cmVjdCB4PSItNTIiIHk9Ii0yMiIgd2lkdGg9IjUwIiBoZWlnaHQ9IjQ0IiByeD0iNyIgZmlsbD0iI2Y4YmJkMCIvPjxwYXRoIGQ9Ik0tMiwtMjIgTDQ1LC0yMiBRNTIsLTIyIDUyLC0xNSBMNTIsMTUgUTUyLDIyIDQ1LDIyIEwtMiwyMiBaIiBmaWxsPSIjMWU4OGU1IiBzdHJva2U9IiMwZDQ3YTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik02LC0yMiBMMjIsLTIyIEwxMCwyMiBMLTYsMjIgWiIgZmlsbD0iIzY0YjVmNiIgb3BhY2l0eT0iMC44Ii8+PHBhdGggZD0iTTMwLC0yMiBMNDYsLTIyIEwzNCwyMiBMMTgsMjIgWiIgZmlsbD0iIzY0YjVmNiIgb3BhY2l0eT0iMC44Ii8+PHJlY3QgeD0iLTUyIiB5PSItMjIiIHdpZHRoPSIxMDQiIGhlaWdodD0iNDQiIHJ4PSI3IiBmaWxsPSJub25lIiBzdHJva2U9IiNhZDE0NTciIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
+          "imageAlt": "Sebuah pulpen di sebelah kiri dan sebuah penghapus pensil di sebelah kanan di atas meja"
+        },
+        {
+          "q": "Mengapa ini penghapus menggunakan هَذِهِ sedangkan ini pulpen menggunakan هَذَا?",
+          "options": [
+            "Karena مِمْسَحَةٌ muannats (ada ة) dan قَلَمٌ mudzakkar",
+            "Karena penghapus selalu jauh dan pulpen selalu dekat",
+            "Karena هَذَا hanya untuk manusia"
+          ],
+          "answer": 0,
+          "hint": "A. Karena مِمْسَحَةٌ muannats (ada ة) dan قَلَمٌ mudzakkar",
+          "explanation": "Jawaban yang tepat adalah Karena مِمْسَحَةٌ muannats (ada ة) dan قَلَمٌ mudzakkar. هَذِهِ dipakai untuk muannats (مِمْسَحَةٌ) dan هَذَا untuk mudzakkar (قَلَمٌ)."
+        },
+        {
+          "q": "Perhatikan kalimat berikut!\n‏هَذِهِ مِمْسَحَةٌ.‏\nJika kata مِمْسَحَةٌ diganti مِقْلَمَةٌ, kalimatnya tetap menggunakan هَذِهِ karena ....",
+          "options": [
+            "مِقْلَمَةٌ juga memiliki ta marbuthoh (ة)",
+            "مِقْلَمَةٌ artinya satpam",
+            "هَذِهِ khusus untuk benda tajam"
+          ],
+          "answer": 0,
+          "hint": "A. مِقْلَمَةٌ juga memiliki ta marbuthoh (ة)",
+          "explanation": "Jawaban yang tepat adalah مِقْلَمَةٌ juga memiliki ta marbuthoh (ة). مِقْلَمَةٌ juga muannats karena berakhiran ة, sehingga tetap memakai هَذِهِ."
+        },
+        {
+          "q": "Siswa melihat papan tulis berisi empat kata:\n‏الْمَدْرَسَةُ، مُوَظَّفٌ، مَدْرَسَةٌ، مُدَرِّسٌ‏\nKata yang berarti pegawai adalah ....",
+          "options": [
+            "مُدَرِّسٌ",
+            "الْمَدْرَسَةُ",
+            "مُوَظَّفٌ"
+          ],
+          "answer": 2,
+          "hint": "C. مُوَظَّفٌ",
+          "explanation": "Jawaban yang tepat adalah مُوَظَّفٌ. مُوَظَّفٌ berarti pegawai; مُدَرِّسٌ berarti guru dan الْمَدْرَسَةُ berarti sekolah."
         }
       ],
       "fill": []
