@@ -6118,6 +6118,236 @@
           "answer": 2,
           "hint": "C. Masjid",
           "explanation": "Jawaban yang tepat adalah Masjid. مَسْجِدٌ (Masjidun) artinya masjid."
+        },
+        {
+          "q": "Perhatikan gambar hewan berikut. Bahasa Arab dari hewan kucing adalah ....",
+          "options": [
+            "قِطٌّ",
+            "سَمَكٌ",
+            "طَيْرٌ"
+          ],
+          "answer": 0,
+          "hint": "A. قِطٌّ",
+          "explanation": "Jawaban yang tepat adalah قِطٌّ (Qiththun) yang artinya kucing. سَمَكٌ artinya ikan dan طَيْرٌ artinya burung.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMjAiIGZpbGw9IiNFOEY1RTkiLz4KICA8cmVjdCB5PSIyMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iODAiIGZpbGw9IiNBNUQ2QTciLz4KICA8IS0tIEt1Y2luZyAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTUsMTU1KSI+CiAgICA8ZWxsaXBzZSBjeD0iMCIgY3k9IjI1IiByeD0iMjYiIHJ5PSIyMiIgZmlsbD0iI0ZGOTgwMCIvPgogICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii04IiByPSIyMCIgZmlsbD0iI0ZGOTgwMCIvPgogICAgPHBvbHlnb24gcG9pbnRzPSItMTYsLTIwIC04LC0zNiAtMiwtMjIiIGZpbGw9IiNGRjk4MDAiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTYsLTIwIDgsLTM2IDIsLTIyIiBmaWxsPSIjRkY5ODAwIi8+CiAgICA8Y2lyY2xlIGN4PSItNyIgY3k9Ii0xMCIgcj0iMi41IiBmaWxsPSIjMjEyMTIxIi8+CiAgICA8Y2lyY2xlIGN4PSI3IiBjeT0iLTEwIiByPSIyLjUiIGZpbGw9IiMyMTIxMjEiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iLTMsLTQgMywtNCAwLDAiIGZpbGw9IiNFOTFFNjMiLz4KICAgIDx0ZXh0IHg9IjAiIHk9Ijk1IiBmb250LXNpemU9IjIyIiBmaWxsPSIjMUI1RTIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtmC2ZDYt9mM2ZE8L3RleHQ+CiAgPC9nPgogIDwhLS0gSWthbiAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNzUsMTYwKSI+CiAgICA8ZWxsaXBzZSBjeD0iMCIgY3k9IjAiIHJ4PSIzOCIgcnk9IjIyIiBmaWxsPSIjMDM5QkU1Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM1LDAgNTgsLTE4IDU4LDE4IiBmaWxsPSIjMDI3N0JEIi8+CiAgICA8Y2lyY2xlIGN4PSItMTgiIGN5PSItNSIgcj0iMyIgZmlsbD0iI0ZGRiIvPgogICAgPGNpcmNsZSBjeD0iLTE4IiBjeT0iLTUiIHI9IjEuNSIgZmlsbD0iIzIxMjEyMSIvPgogICAgPHRleHQgeD0iNSIgeT0iOTAiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiMwMTU3OUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYywgQW1pcmksIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCI+2LPZjtmF2Y7Zg9mMPC90ZXh0PgogIDwvZz4KPC9zdmc+",
+          "imageAlt": "Gambar kucing (قط) dan ikan (سمك)"
+        },
+        {
+          "q": "Hewan yang hidup di air dan bernapas dengan insang dalam bahasa Arab disebut ....",
+          "options": [
+            "أَسَدٌ",
+            "سَمَكٌ",
+            "فِيلٌ"
+          ],
+          "answer": 1,
+          "hint": "B. سَمَكٌ",
+          "explanation": "Jawaban yang tepat adalah سَمَكٌ (Samakun) yang artinya ikan. أَسَدٌ artinya singa dan فِيلٌ artinya gajah."
+        },
+        {
+          "q": "Arti dari kata دَجَاجَةٌ adalah ....",
+          "options": [
+            "Kambing",
+            "Sapi",
+            "Ayam betina"
+          ],
+          "answer": 2,
+          "hint": "C. Ayam betina",
+          "explanation": "Jawaban yang tepat adalah Ayam betina. دَجَاجَةٌ (Dajajatun) artinya ayam betina."
+        },
+        {
+          "q": "Perhatikan gambar bangunan tempat tinggal. Bahasa Arab dari kata rumah adalah ....",
+          "options": [
+            "بَيْتٌ",
+            "سُوقٌ",
+            "مَكْتَبَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. بَيْتٌ",
+          "explanation": "Jawaban yang tepat adalah بَيْتٌ (Baitun) yang artinya rumah. سُوقٌ artinya pasar dan مَكْتَبَةٌ artinya perpustakaan.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMjUiIGZpbGw9IiNFMUY1RkUiLz4KICA8cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiM4MUM3ODQiLz4KICA8cmVjdCB4PSIxMTUiIHk9IjExNSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIxMTAiIGZpbGw9IiNGRkY5QzQiIHN0cm9rZT0iI0ZCQzAyRCIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBvbHlnb24gcG9pbnRzPSIxMDAsMTE1IDIwMCw0NSAzMDAsMTE1IiBmaWxsPSIjRDg0MzE1Ii8+CiAgPHJlY3QgeD0iMTgwIiB5PSIxNjAiIHdpZHRoPSI0MCIgaGVpZ2h0PSI2NSIgZmlsbD0iIzZENEM0MSIvPgogIDxyZWN0IHg9IjEzMiIgeT0iMTQwIiB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIGZpbGw9IiM4MUQ0RkEiIHN0cm9rZT0iIzVENDAzNyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjM2IiB5PSIxNDAiIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0iIzgxRDRGQSIgc3Ryb2tlPSIjNUQ0MDM3IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjI3MiIgZm9udC1zaXplPSIyNiIgZmlsbD0iI0JGMzYwQyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj7YqNmO2YrZktiq2Yw8L3RleHQ+Cjwvc3ZnPg==",
+          "imageAlt": "Gambar sebuah rumah (بيت)"
+        },
+        {
+          "q": "Bagian rumah yang digunakan untuk membuka dan menutup jalan masuk disebut بَابٌ, yang artinya ....",
+          "options": [
+            "Jendela",
+            "Pintu",
+            "Atap"
+          ],
+          "answer": 1,
+          "hint": "B. Pintu",
+          "explanation": "Jawaban yang tepat adalah Pintu. بَابٌ (Babun) artinya pintu, sedangkan نَافِذَةٌ artinya jendela."
+        },
+        {
+          "q": "Ruangan di rumah yang digunakan untuk tidur dalam bahasa Arab disebut ....",
+          "options": [
+            "مَطْبَخٌ",
+            "حَمَّامٌ",
+            "غُرْفَةُ النَّوْمِ"
+          ],
+          "answer": 2,
+          "hint": "C. غُرْفَةُ النَّوْمِ",
+          "explanation": "Jawaban yang tepat adalah غُرْفَةُ النَّوْمِ (Ghurfatun naumi) yang artinya kamar tidur. مَطْبَخٌ artinya dapur dan حَمَّامٌ artinya kamar mandi."
+        },
+        {
+          "q": "Perhatikan gambar alat transportasi darat. Bahasa Arab dari mobil adalah ....",
+          "options": [
+            "سَيَّارَةٌ",
+            "دَرَّاجَةٌ",
+            "طَائِرَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. سَيَّارَةٌ",
+          "explanation": "Jawaban yang tepat adalah سَيَّارَةٌ (Sayyaratun) yang artinya mobil. دَرَّاجَةٌ artinya sepeda dan طَائِرَةٌ artinya pesawat terbang.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMTUiIGZpbGw9IiNFQ0VGRjEiLz4KICA8cmVjdCB5PSIyMTUiIHdpZHRoPSI0MDAiIGhlaWdodD0iODUiIGZpbGw9IiM1NDZFN0EiLz4KICA8bGluZSB4MT0iMjAiIHkxPSIyNTUiIHgyPSI5MCIgeTI9IjI1NSIgc3Ryb2tlPSIjRkZGIiBzdHJva2Utd2lkdGg9IjUiLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iMjU1IiB4Mj0iMjMwIiB5Mj0iMjU1IiBzdHJva2U9IiNGRkYiIHN0cm9rZS13aWR0aD0iNSIvPgogIDxsaW5lIHgxPSIyOTAiIHkxPSIyNTUiIHgyPSIzNzAiIHkyPSIyNTUiIHN0cm9rZT0iI0ZGRiIgc3Ryb2tlLXdpZHRoPSI1Ii8+CiAgPCEtLSBNb2JpbCAtLT4KICA8cmVjdCB4PSI5NSIgeT0iMTQ1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjUwIiByeD0iMTIiIGZpbGw9IiNFNTM5MzUiLz4KICA8cGF0aCBkPSJNMTMwIDE0NSBMMTU1IDEwNSBMMjQ1IDEwNSBMMjcwIDE0NSBaIiBmaWxsPSIjRUY1MzUwIi8+CiAgPHJlY3QgeD0iMTYwIiB5PSIxMTIiIHdpZHRoPSIzNSIgaGVpZ2h0PSIyOCIgcng9IjMiIGZpbGw9IiNCM0U1RkMiLz4KICA8cmVjdCB4PSIyMDUiIHk9IjExMiIgd2lkdGg9IjM1IiBoZWlnaHQ9IjI4IiByeD0iMyIgZmlsbD0iI0IzRTVGQyIvPgogIDxjaXJjbGUgY3g9IjE0NSIgY3k9IjE5OCIgcj0iMjAiIGZpbGw9IiMyMTIxMjEiLz48Y2lyY2xlIGN4PSIxNDUiIGN5PSIxOTgiIHI9IjgiIGZpbGw9IiNCREJEQkQiLz4KICA8Y2lyY2xlIGN4PSIyNTUiIGN5PSIxOTgiIHI9IjIwIiBmaWxsPSIjMjEyMTIxIi8+PGNpcmNsZSBjeD0iMjU1IiBjeT0iMTk4IiByPSI4IiBmaWxsPSIjQkRCREJEIi8+CiAgPHRleHQgeD0iMjAwIiB5PSI2NSIgZm9udC1zaXplPSIyOCIgZmlsbD0iI0I3MUMxQyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj7Ys9mO2YrZjtmR2KfYsdmO2KnZjDwvdGV4dD4KPC9zdmc+",
+          "imageAlt": "Gambar sebuah mobil merah (سيارة)"
+        },
+        {
+          "q": "Alat transportasi udara yang terbang tinggi di langit dalam bahasa Arab disebut ....",
+          "options": [
+            "سَفِينَةٌ",
+            "طَائِرَةٌ",
+            "قِطَارٌ"
+          ],
+          "answer": 1,
+          "hint": "B. طَائِرَةٌ",
+          "explanation": "Jawaban yang tepat adalah طَائِرَةٌ (Tha'iratun) yang artinya pesawat terbang. سَفِينَةٌ artinya kapal laut dan قِطَارٌ artinya kereta api."
+        },
+        {
+          "q": "Perhatikan gambar makanan dan minuman. Kata مَاءٌ artinya adalah ....",
+          "options": [
+            "Nasi",
+            "Roti",
+            "Air"
+          ],
+          "answer": 2,
+          "hint": "C. Air",
+          "explanation": "Jawaban yang tepat adalah Air. مَاءٌ (Ma'un) artinya air, sedangkan خُبْزٌ (Khubzun) artinya roti.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMjUiIGZpbGw9IiNGRkZERTciLz4KICA8cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiNEN0NDQzgiLz4KICA8IS0tIFN1c3UgLyBBaXIgLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIxMDUsMTE1IDE2NSwxMTUgMTU1LDIwNSAxMTUsMjA1IiBmaWxsPSIjRTFGNUZFIiBzdHJva2U9IiMwMjg4RDEiIHN0cm9rZS13aWR0aD0iMyIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTA5LDE0MCAxNjEsMTQwIDE1NSwyMDUgMTE1LDIwNSIgZmlsbD0iIzRGQzNGNyIvPgogIDx0ZXh0IHg9IjEzNSIgeT0iODUiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiMwMTU3OUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYywgQW1pcmksIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCI+2YXZjtin2KHZjDwvdGV4dD4KICA8IS0tIFJvdGkgLS0+CiAgPGVsbGlwc2UgY3g9IjI3NSIgY3k9IjE3NSIgcng9IjUyIiByeT0iMzAiIGZpbGw9IiNGRkI3NEQiIHN0cm9rZT0iI0U2NTEwMCIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTI0NSAxNjIgUTI1NSAxNzUgMjQ1IDE4OCBNMjc1IDE1OCBRMjg1IDE3NSAyNzUgMTkyIE0zMDUgMTYyIFEzMTUgMTc1IDMwNSAxODgiIHN0cm9rZT0iI0U2NTEwMCIgc3Ryb2tlLXdpZHRoPSIyLjUiIGZpbGw9Im5vbmUiLz4KICA8dGV4dCB4PSIyNzUiIHk9Ijg1IiBmb250LXNpemU9IjI0IiBmaWxsPSIjRTY1MTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtiu2Y/YqNmS2LLZjDwvdGV4dD4KPC9zdmc+",
+          "imageAlt": "Segelas air (ماء) dan sepotong roti (خبز)"
+        },
+        {
+          "q": "Minuman sehat berwarna putih yang berasal dari sapi dalam bahasa Arab disebut ....",
+          "options": [
+            "حَلِيبٌ",
+            "شَايٌ",
+            "قَهْوَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. حَلِيبٌ",
+          "explanation": "Jawaban yang tepat adalah حَلِيبٌ (Halibun) yang artinya susu. شَايٌ artinya teh dan قَهْوَةٌ artinya kopi."
+        },
+        {
+          "q": "Makanan pokok masyarakat Indonesia yaitu nasi dalam bahasa Arab disebut ....",
+          "options": [
+            "سَمَكٌ",
+            "أُرْزٌ",
+            "لَحْمٌ"
+          ],
+          "answer": 1,
+          "hint": "B. أُرْزٌ",
+          "explanation": "Jawaban yang tepat adalah أُرْزٌ (Urzun) yang artinya nasi/beras. لَحْمٌ artinya daging."
+        },
+        {
+          "q": "Perhatikan tanda baca (harakat) pada gambar. Huruf بُ dengan tanda dhammah dibaca ....",
+          "options": [
+            "Ba",
+            "Bi",
+            "Bu"
+          ],
+          "answer": 2,
+          "hint": "C. Bu",
+          "explanation": "Jawaban yang tepat adalah Bu. Tanda baca dhammah (ـُ) menghasilkan bunyi vokal u.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGM0U1RjUiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjQ1IiBmb250LXNpemU9IjIwIiBmaWxsPSIjNEExNDhDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj5UYW5kYSBCYWNhIChIYXJha2F0KTwvdGV4dD4KICA8cmVjdCB4PSI0NSIgeT0iODAiIHdpZHRoPSI5MCIgaGVpZ2h0PSIxMTAiIHJ4PSIxMiIgZmlsbD0iI0ZGRiIgc3Ryb2tlPSIjN0IxRkEyIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI5MCIgeT0iMTUwIiBmb250LXNpemU9IjU2IiBmaWxsPSIjMjEyMTIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KjZjjwvdGV4dD4KICA8dGV4dCB4PSI5MCIgeT0iMjI1IiBmb250LXNpemU9IjE2IiBmaWxsPSIjNEExNDhDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj5GYXRoYWggKGEpPC90ZXh0PgoKICA8cmVjdCB4PSIxNTUiIHk9IjgwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTEwIiByeD0iMTIiIGZpbGw9IiNGRkYiIHN0cm9rZT0iIzdCMUZBMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iMjAwIiB5PSIxNTAiIGZvbnQtc2l6ZT0iNTYiIGZpbGw9IiMyMTIxMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYywgQW1pcmksIEFyaWFsLCBzYW5zLXNlcmlmIj7YqNmQPC90ZXh0PgogIDx0ZXh0IHg9IjIwMCIgeT0iMjI1IiBmb250LXNpemU9IjE2IiBmaWxsPSIjNEExNDhDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj5LYXNyYWggKGkpPC90ZXh0PgoKICA8cmVjdCB4PSIyNjUiIHk9IjgwIiB3aWR0aD0iOTAiIGhlaWdodD0iMTEwIiByeD0iMTIiIGZpbGw9IiNGRkYiIHN0cm9rZT0iIzdCMUZBMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iMzEwIiB5PSIxNTAiIGZvbnQtc2l6ZT0iNTYiIGZpbGw9IiMyMTIxMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYywgQW1pcmksIEFyaWFsLCBzYW5zLXNlcmlmIj7YqNmPPC90ZXh0PgogIDx0ZXh0IHg9IjMxMCIgeT0iMjI1IiBmb250LXNpemU9IjE2IiBmaWxsPSIjNEExNDhDIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj5EaGFtbWFoICh1KTwvdGV4dD4KPC9zdmc+",
+          "imageAlt": "Perbandingan harakat fathah (بَ), kasrah (بِ), dan dhammah (بُ)"
+        },
+        {
+          "q": "Tanda baca yang terletak di bawah huruf hijaiyah dan berbunyi vokal (i) disebut ....",
+          "options": [
+            "Kasrah",
+            "Fathah",
+            "Sukun"
+          ],
+          "answer": 0,
+          "hint": "A. Kasrah",
+          "explanation": "Jawaban yang tepat adalah Kasrah (ـِ), yaitu tanda baca garis di bawah huruf yang berbunyi i."
+        },
+        {
+          "q": "Kata كَبِيرٌ memiliki arti besar. Lawan kata (antonim) dari كَبِيرٌ adalah ....",
+          "options": [
+            "طَوِيلٌ",
+            "صَغِيرٌ",
+            "جَمِيلٌ"
+          ],
+          "answer": 1,
+          "hint": "B. صَغِيرٌ",
+          "explanation": "Jawaban yang tepat adalah صَغِيرٌ (Shaghirun) yang artinya kecil. طَوِيلٌ artinya panjang dan جَمِيلٌ artinya indah/bagus."
+        },
+        {
+          "q": "Arti dari kata نَظِيفٌ adalah ....",
+          "options": [
+            "Kotor",
+            "Jauh",
+            "Bersih"
+          ],
+          "answer": 2,
+          "hint": "C. Bersih",
+          "explanation": "Jawaban yang tepat adalah Bersih. نَظِيفٌ (Nazhifun) artinya bersih."
+        },
+        {
+          "q": "Kata ganti dalam bahasa Arab untuk 'saya' adalah ....",
+          "options": [
+            "أَنَا",
+            "أَنْتَ",
+            "هُوَ"
+          ],
+          "answer": 0,
+          "hint": "A. أَنَا",
+          "explanation": "Jawaban yang tepat adalah أَنَا (Ana) yang artinya saya. أَنْتَ artinya kamu (laki-laki) dan هُوَ artinya dia (laki-laki)."
+        },
+        {
+          "q": "Kalimat أَنَا تِلْمِيذٌ memiliki arti ....",
+          "options": [
+            "Saya seorang guru",
+            "Saya seorang murid laki-laki",
+            "Saya seorang dokter"
+          ],
+          "answer": 1,
+          "hint": "B. Saya seorang murid laki-laki",
+          "explanation": "Jawaban yang tepat adalah Saya seorang murid laki-laki. تِلْمِيذٌ (Tilmidzun) artinya murid laki-laki."
+        },
+        {
+          "q": "Jika murid perempuan ingin mengatakan 'Saya seorang murid perempuan', kata yang digunakan adalah ....",
+          "options": [
+            "تِلْمِيذٌ",
+            "مُدَرِّسَةٌ",
+            "تِلْمِيذَةٌ"
+          ],
+          "answer": 2,
+          "hint": "C. تِلْمِيذَةٌ",
+          "explanation": "Jawaban yang tepat adalah تِلْمِيذَةٌ (Tilmidzatun) yang artinya murid perempuan (ditandai dengan ta marbuthah ة)."
+        },
+        {
+          "q": "Benda di langit yang bersinar terang pada siang hari dalam bahasa Arab disebut شَمْسٌ, yang artinya ....",
+          "options": [
+            "Matahari",
+            "Bulan",
+            "Bintang"
+          ],
+          "answer": 0,
+          "hint": "A. Matahari",
+          "explanation": "Jawaban yang tepat adalah Matahari. شَمْسٌ (Syamsun) artinya matahari, قَمَرٌ artinya bulan, dan نَجْمٌ artinya bintang."
+        },
+        {
+          "q": "Ungkapan terima kasih dalam bahasa Arab adalah ....",
+          "options": [
+            "عَفْوًا",
+            "شُكْرًا",
+            "تَفَضَّلْ"
+          ],
+          "answer": 1,
+          "hint": "B. شُكْرًا",
+          "explanation": "Jawaban yang tepat adalah شُكْرًا (Syukran) yang artinya terima kasih. عَفْوًا artinya sama-sama/maaf dan تَفَضَّلْ artinya silakan."
         }
       ],
       "fill": []
