@@ -5764,11 +5764,363 @@
       "fill": []
     },
     {
-      "id": "arab",
+      "id": "bahasa-arab",
       "name": "Bahasa Arab",
-      "short": "ARAB",
+      "short": "B. Arab",
       "duration": 60,
-      "status": "unavailable"
+      "questions": [
+        {
+          "q": "Ketika bertemu teman pada pagi hari, sapaan bahasa Arab yang tepat adalah ....",
+          "options": [
+            "صَبَاحُ الْخَيْرِ",
+            "مَسَاءُ الْخَيْرِ",
+            "لَيْلَةٌ سَعِيدَةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. صَبَاحُ الْخَيْرِ",
+          "explanation": "Jawaban yang tepat adalah صَبَاحُ الْخَيْرِ (Shabahul khair) yang artinya selamat pagi. مَسَاءُ الْخَيْرِ artinya selamat sore, dan لَيْلَةٌ سَعِيدَةٌ artinya selamat malam.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFOEY1RTkiLz4KICA8Y2lyY2xlIGN4PSIzNTAiIGN5PSI0NSIgcj0iMjUiIGZpbGw9IiNGRkQ1NEYiLz4KICA8cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiM4MUM3ODQiLz4KICA8cmVjdCB4PSI2NSIgeT0iNDUiIHdpZHRoPSIyNzAiIGhlaWdodD0iNjUiIHJ4PSIxNCIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMkU3RDMyIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSIyMDAiIHk9Ijg4IiBmb250LXNpemU9IjI4IiBmaWxsPSIjMUI1RTIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtin2YTYs9mO2ZHZhNmO2KfZhdmPINi52Y7ZhNmO2YrZktmD2Y/ZhdmSPC90ZXh0PgogIDxwb2x5Z29uIHBvaW50cz0iMTUwLDExMCAxNjUsMTI4IDE3NSwxMTAiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzJFN0QzMiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM1LDE2NSkiPgogICAgPHJlY3QgeD0iLTE4IiB5PSIwIiB3aWR0aD0iMzYiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0iIzFFODhFNSIvPgogICAgPHJlY3QgeD0iLTEyIiB5PSI0OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMzc0NzRGIi8+CiAgICA8cmVjdCB4PSIyIiB5PSI0OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMzc0NzRGIi8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTE2IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPHBhdGggZD0iTS0xNSAtMjIgUTAgLTM0IDE1IC0yMiBaIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiNCREJEQkQiLz4KICAgIDxjaXJjbGUgY3g9Ii01IiBjeT0iLTE0IiByPSIxLjgiIGZpbGw9IiMyMjIiLz4KICAgIDxjaXJjbGUgY3g9IjUiIGN5PSItMTQiIHI9IjEuOCIgZmlsbD0iIzIyMiIvPgogICAgPHBhdGggZD0iTS01IC03IFEwIC0yIDUgLTciIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjY1LDE2NSkiPgogICAgPHJlY3QgeD0iLTE4IiB5PSIwIiB3aWR0aD0iMzYiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0iIzQzQTA0NyIvPgogICAgPHJlY3QgeD0iLTEyIiB5PSI0OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMzc0NzRGIi8+CiAgICA8cmVjdCB4PSIyIiB5PSI0OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjI4IiBmaWxsPSIjMzc0NzRGIi8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTE2IiByPSIxNiIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPHBhdGggZD0iTS0xNSAtMjIgUTAgLTM0IDE1IC0yMiBaIiBmaWxsPSIjMjEyMTIxIi8+CiAgICA8Y2lyY2xlIGN4PSItNSIgY3k9Ii0xNCIgcj0iMS44IiBmaWxsPSIjMjIyIi8+CiAgICA8Y2lyY2xlIGN4PSI1IiBjeT0iLTE0IiByPSIxLjgiIGZpbGw9IiMyMjIiLz4KICAgIDxwYXRoIGQ9Ik0tNSAtNyBRMCAtMiA1IC03IiBzdHJva2U9IiMyMjIiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPC9nPgo8L3N2Zz4=",
+          "imageAlt": "Dua anak saling menyapa dan memberi salam dengan ramah"
+        },
+        {
+          "q": "Jawaban dari ucapan سَلَامٌ عَلَيْكُمْ atau السَّلَامُ عَلَيْكُمْ adalah ....",
+          "options": [
+            "أَهْلًا وَسَهْلًا",
+            "وَعَلَيْكُمُ السَّلَامُ",
+            "صَبَاحُ النُّورِ"
+          ],
+          "answer": 1,
+          "hint": "B. وَعَلَيْكُمُ السَّلَامُ",
+          "explanation": "Jawaban yang tepat adalah وَعَلَيْكُمُ السَّلَامُ (Wa'alaikumussalam) yang artinya dan semoga keselamatan tercurah atas kalian."
+        },
+        {
+          "q": "Arti dari kalimat كَيْفَ حَالُكَ ؟ adalah ....",
+          "options": [
+            "Siapa namamu?",
+            "Di mana rumahmu?",
+            "Bagaimana kabarmu?"
+          ],
+          "answer": 2,
+          "hint": "C. Bagaimana kabarmu?",
+          "explanation": "Jawaban yang tepat adalah Bagaimana kabarmu?. Kalimat كَيْفَ حَالُكَ (Kaifa haluka) digunakan untuk menanyakan kabar kepada laki-laki."
+        },
+        {
+          "q": "Jika seseorang bertanya مَا اسْمُكَ ؟, jawaban yang tepat adalah ....",
+          "options": [
+            "اِسْمِي أَحْمَدُ",
+            "أَنَا بِخَيْرٍ",
+            "أَنَا تِلْمِيذٌ"
+          ],
+          "answer": 0,
+          "hint": "A. اِسْمِي أَحْمَدُ",
+          "explanation": "Jawaban yang tepat adalah اِسْمِي أَحْمَدُ (Ismi Ahmad) yang artinya namaku Ahmad, karena pertanyaan مَا اسْمُكَ menanyakan nama."
+        },
+        {
+          "q": "Kata bahasa Arab untuk ayah dan ibu secara berurutan adalah ....",
+          "options": [
+            "أَخٌ وَ أُخْتٌ",
+            "أَبٌ وَ أُمٌّ",
+            "جَدٌّ وَ جَدَّةٌ"
+          ],
+          "answer": 1,
+          "hint": "B. أَبٌ وَ أُمٌّ",
+          "explanation": "Jawaban yang tepat adalah أَبٌ وَ أُمٌّ. أَبٌ artinya ayah dan أُمٌّ artinya ibu.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIyMjUiIGZpbGw9IiNGRkY4RTEiLz4KICA8cmVjdCB5PSIyMjUiIHdpZHRoPSI0MDAiIGhlaWdodD0iNzUiIGZpbGw9IiNEN0NDQzgiLz4KICA8cmVjdCB4PSIxMTUiIHk9IjIyIiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0ZGOEYwMCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjUxIiBmb250LXNpemU9IjI0IiBmaWxsPSIjRTY1MTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtij2Y/Ys9mS2LHZjtiq2ZDZijwvdGV4dD4KICA8IS0tIEF5YWggLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTUsMTMwKSI+CiAgICA8cmVjdCB4PSItMTYiIHk9IjAiIHdpZHRoPSIzMiIgaGVpZ2h0PSI1MiIgcng9IjgiIGZpbGw9IiMxNTY1QzAiLz4KICAgIDxyZWN0IHg9Ii0xMSIgeT0iNTAiIHdpZHRoPSI5IiBoZWlnaHQ9IjMyIiBmaWxsPSIjMjYzMjM4Ii8+CiAgICA8cmVjdCB4PSIyIiB5PSI1MCIgd2lkdGg9IjkiIGhlaWdodD0iMzIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSItMTUiIHI9IjE1IiBmaWxsPSIjRjZDOUEwIi8+CiAgICA8cmVjdCB4PSItMTMiIHk9Ii0zMSIgd2lkdGg9IjI2IiBoZWlnaHQ9IjgiIHJ4PSIzIiBmaWxsPSIjMjEyMTIxIi8+CiAgICA8Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMyIgcj0iMS42IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMyIgcj0iMS42IiBmaWxsPSIjMjIyIi8+CiAgICA8cGF0aCBkPSJNLTQgLTcgUTAgLTMgNCAtNyIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMCIgeT0iMTEwIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KPZjtio2Yw8L3RleHQ+CiAgPC9nPgogIDwhLS0gSWJ1IC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2NSwxMzApIj4KICAgIDxyZWN0IHg9Ii0xNiIgeT0iMCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjUyIiByeD0iOCIgZmlsbD0iI0FEMTQ1NyIvPgogICAgPHJlY3QgeD0iLTExIiB5PSI1MCIgd2lkdGg9IjkiIGhlaWdodD0iMzIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxyZWN0IHg9IjIiIHk9IjUwIiB3aWR0aD0iOSIgaGVpZ2h0PSIzMiIgZmlsbD0iIzI2MzIzOCIvPgogICAgPHBhdGggZD0iTS0xOCAtMTQgQTE4IDE4IDAgMCAxIDE4IC0xNCBMMTggMTIgTC0xOCAxMiBaIiBmaWxsPSIjRjQ4RkIxIi8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTEzIiByPSIxMiIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPGNpcmNsZSBjeD0iLTQiIGN5PSItMTQiIHI9IjEuNiIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjQiIGN5PSItMTQiIHI9IjEuNiIgZmlsbD0iIzIyMiIvPgogICAgPHBhdGggZD0iTS00IC04IFEwIC00IDQgLTgiIHN0cm9rZT0iIzIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjAiIHk9IjExMCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtij2Y/ZhdmM2ZE8L3RleHQ+CiAgPC9nPgogIDwhLS0gU2F1ZGFyYSBMYWtpLWxha2kgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjM1LDE0Mikgc2NhbGUoMC44NSkiPgogICAgPHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNTIiIHJ4PSI4IiBmaWxsPSIjMDA4OTdCIi8+CiAgICA8cmVjdCB4PSItMTEiIHk9IjUwIiB3aWR0aD0iOSIgaGVpZ2h0PSIzMiIgZmlsbD0iIzI2MzIzOCIvPgogICAgPHJlY3QgeD0iMiIgeT0iNTAiIHdpZHRoPSI5IiBoZWlnaHQ9IjMyIiBmaWxsPSIjMjYzMjM4Ii8+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTE1IiByPSIxNSIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPHBhdGggZD0iTS0xNSAtMTggQTE1IDE1IDAgMCAxIDE1IC0xOCBaIiBmaWxsPSIjM0UyNzIzIi8+CiAgICA8Y2lyY2xlIGN4PSItNSIgY3k9Ii0xMyIgcj0iMS42IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNSIgY3k9Ii0xMyIgcj0iMS42IiBmaWxsPSIjMjIyIi8+CiAgICA8cGF0aCBkPSJNLTQgLTcgUTAgLTMgNCAtNyIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMCIgeT0iMTE1IiBmb250LXNpemU9IjIxIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KPZjtiu2Yw8L3RleHQ+CiAgPC9nPgogIDwhLS0gU2F1ZGFyYSBQZXJlbXB1YW4gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzA1LDE0Mikgc2NhbGUoMC44NSkiPgogICAgPHJlY3QgeD0iLTE2IiB5PSIwIiB3aWR0aD0iMzIiIGhlaWdodD0iNTIiIHJ4PSI4IiBmaWxsPSIjN0IxRkEyIi8+CiAgICA8cmVjdCB4PSItMTEiIHk9IjUwIiB3aWR0aD0iOSIgaGVpZ2h0PSIzMiIgZmlsbD0iIzI2MzIzOCIvPgogICAgPHJlY3QgeD0iMiIgeT0iNTAiIHdpZHRoPSI5IiBoZWlnaHQ9IjMyIiBmaWxsPSIjMjYzMjM4Ii8+CiAgICA8cGF0aCBkPSJNLTE4IC0xNCBBMTggMTggMCAwIDEgMTggLTE0IEwxOCAxMiBMLTE4IDEyIFoiIGZpbGw9IiNDRTkzRDgiLz4KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSItMTMiIHI9IjEyIiBmaWxsPSIjRjZDOUEwIi8+CiAgICA8Y2lyY2xlIGN4PSItNCIgY3k9Ii0xNCIgcj0iMS42IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iNCIgY3k9Ii0xNCIgcj0iMS42IiBmaWxsPSIjMjIyIi8+CiAgICA8cGF0aCBkPSJNLTQgLTggUTAgLTQgNCAtOCIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMCIgeT0iMTE1IiBmb250LXNpemU9IjIxIiBmaWxsPSIjMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KPZj9iu2ZLYqtmMPC90ZXh0PgogIDwvZz4KPC9zdmc+",
+          "imageAlt": "Ilustrasi keluarga: ayah (أب), ibu (أم), saudara laki-laki (أخ), dan saudara perempuan (أخت)"
+        },
+        {
+          "q": "Arti dari kata جَدٌّ dalam anggota keluarga adalah ....",
+          "options": [
+            "Paman",
+            "Nenek",
+            "Kakek"
+          ],
+          "answer": 2,
+          "hint": "C. Kakek",
+          "explanation": "Jawaban yang tepat adalah Kakek. جَدٌّ (Jaddun) artinya kakek, sedangkan جَدَّةٌ (Jaddatun) artinya nenek."
+        },
+        {
+          "q": "Saudara perempuan dalam bahasa Arab disebut ....",
+          "options": [
+            "أُخْتٌ",
+            "أَخٌ",
+            "عَمَّةٌ"
+          ],
+          "answer": 0,
+          "hint": "A. أُخْتٌ",
+          "explanation": "Jawaban yang tepat adalah أُخْتٌ (Ukhtun) yang artinya saudara perempuan. أَخٌ artinya saudara laki-laki."
+        },
+        {
+          "q": "Anggota tubuh yang digunakan untuk melihat adalah عَيْنٌ, yang artinya ....",
+          "options": [
+            "Hidung",
+            "Mata",
+            "Telinga"
+          ],
+          "answer": 1,
+          "hint": "B. Mata",
+          "explanation": "Jawaban yang tepat adalah Mata. عَيْنٌ ('Ainun) artinya mata.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFM0YyRkQiLz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNTUiIHI9Ijc4IiBmaWxsPSIjRjZDOUEwIiBzdHJva2U9IiNEN0E4N0UiIHN0cm9rZS13aWR0aD0iMyIvPgogIDxwYXRoIGQ9Ik0xMjIgMTQwIEE3OCA3OCAwIDAgMSAyNzggMTQwIFEyNDAgMTA1IDIwMCAxMDUgUTE2MCAxMDUgMTIyIDE0MCBaIiBmaWxsPSIjM0UyNzIzIi8+CiAgPCEtLSBUZWxpbmdhIC0tPgogIDxlbGxpcHNlIGN4PSIxMTgiIGN5PSIxNjAiIHJ4PSIxMCIgcnk9IjE4IiBmaWxsPSIjRjZDOUEwIiBzdHJva2U9IiNEN0E4N0UiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxlbGxpcHNlIGN4PSIyODIiIGN5PSIxNjAiIHJ4PSIxMCIgcnk9IjE4IiBmaWxsPSIjRjZDOUEwIiBzdHJva2U9IiNEN0E4N0UiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gTWF0YSAtLT4KICA8ZWxsaXBzZSBjeD0iMTcyIiBjeT0iMTQ4IiByeD0iMTEiIHJ5PSI3IiBmaWxsPSIjRkZGRkZGIi8+CiAgPGNpcmNsZSBjeD0iMTcyIiBjeT0iMTQ4IiByPSI0LjUiIGZpbGw9IiMyMTIxMjEiLz4KICA8ZWxsaXBzZSBjeD0iMjI4IiBjeT0iMTQ4IiByeD0iMTEiIHJ5PSI3IiBmaWxsPSIjRkZGRkZGIi8+CiAgPGNpcmNsZSBjeD0iMjI4IiBjeT0iMTQ4IiByPSI0LjUiIGZpbGw9IiMyMTIxMjEiLz4KICA8IS0tIEhpZHVuZyAtLT4KICA8cGF0aCBkPSJNMjAwIDE1NSBMMTk0IDE3NCBMMjA1IDE3NCIgc3Ryb2tlPSIjQTE2RTRCIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwhLS0gTXVsdXQgLS0+CiAgPHBhdGggZD0iTTE4MCAxOTQgUTIwMCAyMTIgMjIwIDE5NCIgc3Ryb2tlPSIjQzYyODI4IiBzdHJva2Utd2lkdGg9IjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwhLS0gTGFiZWwgcGFuYWggLS0+CiAgPGxpbmUgeDE9IjE2MiIgeTE9IjE0NSIgeDI9IjkyIiB5Mj0iODUiIHN0cm9rZT0iIzE1NjVDMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjUiIHk9IjU1IiB3aWR0aD0iNzUiIGhlaWdodD0iMzQiIHJ4PSI4IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjYyIiB5PSI3OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzBENDdBMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPti52Y7ZitmS2YbZjDwvdGV4dD4KCiAgPGxpbmUgeDE9IjI4NSIgeTE9IjE2MCIgeDI9IjMyNSIgeTI9IjExNSIgc3Ryb2tlPSIjMTU2NUMwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cmVjdCB4PSIzMDUiIHk9IjgwIiB3aWR0aD0iNzUiIGhlaWdodD0iMzQiIHJ4PSI4IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjM0MiIgeT0iMTAzIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMEQ0N0ExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KPZj9iw2Y/ZhtmMPC90ZXh0PgoKICA8bGluZSB4MT0iMTk0IiB5MT0iMTcwIiB4Mj0iOTIiIHkyPSIyMTUiIHN0cm9rZT0iIzE1NjVDMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMjUiIHk9IjIwNSIgd2lkdGg9Ijc1IiBoZWlnaHQ9IjM0IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMTU2NUMwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSI2MiIgeT0iMjI4IiBmb250LXNpemU9IjE4IiBmaWxsPSIjMEQ0N0ExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KPZjtmG2ZLZgdmMPC90ZXh0PgoKICA8bGluZSB4MT0iMjE1IiB5MT0iMjAyIiB4Mj0iMzEwIiB5Mj0iMjMwIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjMwNSIgeT0iMjE1IiB3aWR0aD0iNzUiIGhlaWdodD0iMzQiIHJ4PSI4IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMxNTY1QzAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjM0MiIgeT0iMjM4IiBmb250LXNpemU9IjE4IiBmaWxsPSIjMEQ0N0ExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2YHZjtmF2Yw8L3RleHQ+Cjwvc3ZnPg==",
+          "imageAlt": "Diagram wajah menunjukkan bagian tubuh: mata (عين), telinga (أذن), hidung (أنف), dan mulut (فم)"
+        },
+        {
+          "q": "Kata bahasa Arab yang berarti telinga adalah ....",
+          "options": [
+            "فَمٌ",
+            "أَنْفٌ",
+            "أُذُنٌ"
+          ],
+          "answer": 2,
+          "hint": "C. أُذُنٌ",
+          "explanation": "Jawaban yang tepat adalah أُذُنٌ (Udzunun) yang artinya telinga. فَمٌ artinya mulut dan أَنْفٌ artinya hidung."
+        },
+        {
+          "q": "Bahasa Arab dari kata tangan adalah ....",
+          "options": [
+            "يَدٌ",
+            "رِجْلٌ",
+            "رَأْسٌ"
+          ],
+          "answer": 0,
+          "hint": "A. يَدٌ",
+          "explanation": "Jawaban yang tepat adalah يَدٌ (Yadun) yang artinya tangan. رِجْلٌ artinya kaki dan رَأْسٌ artinya kepala."
+        },
+        {
+          "q": "Perhatikan gambar peralatan sekolah. Kata كِتَابٌ memiliki arti ....",
+          "options": [
+            "Pena",
+            "Buku",
+            "Tas"
+          ],
+          "answer": 1,
+          "hint": "B. Buku",
+          "explanation": "Jawaban yang tepat adalah Buku. كِتَابٌ (Kitabun) artinya buku.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGM0U1RjUiLz4KICA8cmVjdCB5PSIyMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iODAiIGZpbGw9IiNCQ0FBQTQiLz4KICA8IS0tIEJ1a3UgLS0+CiAgPHJlY3QgeD0iNTUiIHk9IjEyNSIgd2lkdGg9IjExMCIgaGVpZ2h0PSI4NSIgcng9IjYiIGZpbGw9IiMxRTg4RTUiIHN0cm9rZT0iIzBENDdBMSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHJlY3QgeD0iNjUiIHk9IjEzMiIgd2lkdGg9IjkwIiBoZWlnaHQ9IjcxIiByeD0iMyIgZmlsbD0iI0ZGRkZGRiIvPgogIDxsaW5lIHgxPSIxMTAiIHkxPSIxMjUiIHgyPSIxMTAiIHkyPSIyMTAiIHN0cm9rZT0iIzBENDdBMSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iMTEwIiB5PSI5NSIgZm9udC1zaXplPSIyMiIgZmlsbD0iIzRBMTQ4QyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj7Zg9mQ2KrZjtin2KjZjDwvdGV4dD4KICA8IS0tIFBlbmEgLyBQZW5zaWwgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYwLDE1NSkgcm90YXRlKC0zNSkiPgogICAgPHJlY3QgeD0iLTU1IiB5PSItOCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxNiIgcng9IjMiIGZpbGw9IiNGRkIzMDAiIHN0cm9rZT0iI0U2NTEwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cG9seWdvbiBwb2ludHM9IjQ1LC04IDY4LDAgNDUsOCIgZmlsbD0iI0Y2QzlBMCIvPgogICAgPHBvbHlnb24gcG9pbnRzPSI2MCwtMyA2OCwwIDYwLDMiIGZpbGw9IiMyMTIxMjEiLz4KICAgIDxyZWN0IHg9Ii02NSIgeT0iLTgiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxNiIgcng9IjIiIGZpbGw9IiNFNTM5MzUiLz4KICA8L2c+CiAgPHRleHQgeD0iMjc1IiB5PSI5NSIgZm9udC1zaXplPSIyMiIgZmlsbD0iIzRBMTQ4QyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj7ZgtmO2YTZjtmF2Yw8L3RleHQ+CiAgPCEtLSBQZW5nZ2FyaXMgLS0+CiAgPHJlY3QgeD0iOTAiIHk9IjI0MiIgd2lkdGg9IjIyMCIgaGVpZ2h0PSIyNiIgcng9IjQiIGZpbGw9IiM0M0EwNDciIHN0cm9rZT0iIzFCNUUyMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjExNSIgeTE9IjI0MiIgeDI9IjExNSIgeTI9IjI1MyIgc3Ryb2tlPSIjRkZGIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iMTQ1IiB5MT0iMjQyIiB4Mj0iMTQ1IiB5Mj0iMjUzIiBzdHJva2U9IiNGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSIxNzUiIHkxPSIyNDIiIHgyPSIxNzUiIHkyPSIyNTMiIHN0cm9rZT0iI0ZGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGxpbmUgeDE9IjIwNSIgeTE9IjI0MiIgeDI9IjIwNSIgeTI9IjI1MyIgc3Ryb2tlPSIjRkZGIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iMjM1IiB5MT0iMjQyIiB4Mj0iMjM1IiB5Mj0iMjUzIiBzdHJva2U9IiNGRkYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSIyNjUiIHkxPSIyNDIiIHgyPSIyNjUiIHkyPSIyNTMiIHN0cm9rZT0iI0ZGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPg==",
+          "imageAlt": "Peralatan sekolah: buku (كتاب), pena (قلم), dan penggaris"
+        },
+        {
+          "q": "Alat tulis yang digunakan untuk menghapus tulisan pensil dalam bahasa Arab disebut ....",
+          "options": [
+            "مِسْطَرَةٌ",
+            "مِقْلَمَةٌ",
+            "مِمْسَحَةٌ"
+          ],
+          "answer": 2,
+          "hint": "C. مِمْسَحَةٌ",
+          "explanation": "Jawaban yang tepat adalah مِمْسَحَةٌ (Mimsahatun) yang artinya penghapus. مِسْطَرَةٌ artinya penggaris dan مِقْلَمَةٌ artinya tempat pensil."
+        },
+        {
+          "q": "Arti dari kalimat هٰذَا قَلَمٌ adalah ....",
+          "options": [
+            "Ini pena",
+            "Itu buku",
+            "Ini penggaris"
+          ],
+          "answer": 0,
+          "hint": "A. Ini pena",
+          "explanation": "Jawaban yang tepat adalah Ini pena. هٰذَا (Hadza) artinya ini (untuk laki-laki/mudzakkar) dan قَلَمٌ (Qalamun) artinya pena."
+        },
+        {
+          "q": "Kata tunjuk yang tepat untuk melengkapi kalimat .... سَبُّورَةٌ (Ini papan tulis) adalah ....",
+          "options": [
+            "هٰذَا",
+            "هٰذِهِ",
+            "ذٰلِكَ"
+          ],
+          "answer": 1,
+          "hint": "B. هٰذِهِ",
+          "explanation": "Jawaban yang tepat adalah هٰذِهِ (Hadzihi). Kata سَبُّورَةٌ berakhiran ta marbuthah (ة) sehingga menggunakan kata tunjuk muannats هٰذِهِ."
+        },
+        {
+          "q": "Perhatikan kartu warna pada gambar. Warna biru dalam bahasa Arab disebut ....",
+          "options": [
+            "أَحْمَرُ",
+            "أَصْفَرُ",
+            "أَزْرَقُ"
+          ],
+          "answer": 2,
+          "hint": "C. أَزْرَقُ",
+          "explanation": "Jawaban yang tepat adalah أَزْرَقُ (Azraqu) yang artinya biru. أَحْمَرُ artinya merah dan أَصْفَرُ artinya kuning.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGQUZBRkEiLz4KICA8cmVjdCB4PSI0NSIgeT0iMzUiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAwIiByeD0iMTQiIGZpbGw9IiNFNTM5MzUiLz4KICA8dGV4dCB4PSIxMTUiIHk9IjkyIiBmb250LXNpemU9IjI0IiBmaWxsPSIjRkZGRkZGIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtij2Y7YrdmS2YXZjtix2Y88L3RleHQ+CgogIDxyZWN0IHg9IjIxNSIgeT0iMzUiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAwIiByeD0iMTQiIGZpbGw9IiMxRTg4RTUiLz4KICA8dGV4dCB4PSIyODUiIHk9IjkyIiBmb250LXNpemU9IjI0IiBmaWxsPSIjRkZGRkZGIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtij2Y7YstmS2LHZjtmC2Y88L3RleHQ+CgogIDxyZWN0IHg9IjQ1IiB5PSIxNjAiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTAwIiByeD0iMTQiIGZpbGw9IiM0M0EwNDciLz4KICA8dGV4dCB4PSIxMTUiIHk9IjIxNyIgZm9udC1zaXplPSIyNCIgZmlsbD0iI0ZGRkZGRiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj7Yo9mO2K7Zkti22Y7YsdmPPC90ZXh0PgoKICA8cmVjdCB4PSIyMTUiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMDAiIHJ4PSIxNCIgZmlsbD0iI0ZERDgzNSIvPgogIDx0ZXh0IHg9IjI4NSIgeT0iMjE3IiBmb250LXNpemU9IjI0IiBmaWxsPSIjMjEyMTIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtij2Y7YtdmS2YHZjtix2Y88L3RleHQ+Cjwvc3ZnPg==",
+          "imageAlt": "Kartu warna bahasa Arab: merah (أحمر), biru (أزرق), hijau (أخضر), dan kuning (أصفر)"
+        },
+        {
+          "q": "Warna daun yang segar pada umumnya adalah أَخْضَرُ, yang berarti ....",
+          "options": [
+            "Hijau",
+            "Hitam",
+            "Putih"
+          ],
+          "answer": 0,
+          "hint": "A. Hijau",
+          "explanation": "Jawaban yang tepat adalah Hijau. أَخْضَرُ (Akhdharu) artinya hijau."
+        },
+        {
+          "q": "Bahasa Arab dari warna putih adalah ....",
+          "options": [
+            "أَسْوَدُ",
+            "أَبْيَضُ",
+            "بُنِّيٌّ"
+          ],
+          "answer": 1,
+          "hint": "B. أَبْيَضُ",
+          "explanation": "Jawaban yang tepat adalah أَبْيَضُ (Abyadhu) yang artinya putih. أَسْوَدُ artinya hitam."
+        },
+        {
+          "q": "Perhatikan urutan angka Arab pada gambar. Angka ٤ dibaca ....",
+          "options": [
+            "ثَلَاثَةٌ",
+            "خَمْسَةٌ",
+            "أَرْبَعَةٌ"
+          ],
+          "answer": 2,
+          "hint": "C. أَرْبَعَةٌ",
+          "explanation": "Jawaban yang tepat adalah أَرْبَعَةٌ (Arba'atun) yang berarti empat (٤).",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFMEYyRjEiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjQyIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMDA0RDQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj5BbmdrYSBBcmFiICjZoSAtINmlKTwvdGV4dD4KICA8ZyBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzOCIgZmlsbD0iIzAwNjk1QyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPgogICAgPHJlY3QgeD0iMjUiIHk9Ijc1IiB3aWR0aD0iNjAiIGhlaWdodD0iOTAiIHJ4PSIxMCIgZmlsbD0iI0ZGRiIgc3Ryb2tlPSIjMDA4OTdCIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPHRleHQgeD0iNTUiIHk9IjEzMiI+2aE8L3RleHQ+CiAgICA8cmVjdCB4PSI5NyIgeT0iNzUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI5MCIgcng9IjEwIiBmaWxsPSIjRkZGIiBzdHJva2U9IiMwMDg5N0IiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICA8dGV4dCB4PSIxMjciIHk9IjEzMiI+2aI8L3RleHQ+CiAgICA8cmVjdCB4PSIxNzAiIHk9Ijc1IiB3aWR0aD0iNjAiIGhlaWdodD0iOTAiIHJ4PSIxMCIgZmlsbD0iI0ZGRiIgc3Ryb2tlPSIjMDA4OTdCIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPHRleHQgeD0iMjAwIiB5PSIxMzIiPtmjPC90ZXh0PgogICAgPHJlY3QgeD0iMjQyIiB5PSI3NSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjkwIiByeD0iMTAiIGZpbGw9IiNGRkYiIHN0cm9rZT0iIzAwODk3QiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgIDx0ZXh0IHg9IjI3MiIgeT0iMTMyIj7ZpDwvdGV4dD4KICAgIDxyZWN0IHg9IjMxNSIgeT0iNzUiIHdpZHRoPSI2MCIgaGVpZ2h0PSI5MCIgcng9IjEwIiBmaWxsPSIjRkZGIiBzdHJva2U9IiMwMDg5N0IiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICA8dGV4dCB4PSIzNDUiIHk9IjEzMiI+2aU8L3RleHQ+CiAgPC9nPgogIDx0ZXh0IHg9IjIwMCIgeT0iMjE4IiBmb250LXNpemU9IjI0IiBmaWxsPSIjMDA0RDQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2YjZjtin2K3ZkNiv2YwgLSDYp9mQ2KvZktmG2Y7Yp9mG2ZAgLSDYq9mO2YTZjtin2KvZjtip2YwgLSDYo9mO2LHZktio2Y7YudmO2KnZjCAtINiu2Y7ZhdmS2LPZjtip2Yw8L3RleHQ+Cjwvc3ZnPg==",
+          "imageAlt": "Deretan angka Arab dari satu (١) sampai lima (٥)"
+        },
+        {
+          "q": "Angka Arab untuk bilangan tujuh adalah ....",
+          "options": [
+            "٧",
+            "٦",
+            "٨"
+          ],
+          "answer": 0,
+          "hint": "A. ٧",
+          "explanation": "Jawaban yang tepat adalah ٧ (Sab'atun = tujuh). Angka ٦ adalah enam dan ٨ adalah delapan."
+        },
+        {
+          "q": "Hasil penjumlahan dari خَمْسَةٌ + ثَلَاثَةٌ adalah ....",
+          "options": [
+            "سَبْعَةٌ",
+            "ثَمَانِيَةٌ",
+            "تِسْعَةٌ"
+          ],
+          "answer": 1,
+          "hint": "B. ثَمَانِيَةٌ",
+          "explanation": "Jawaban yang tepat adalah ثَمَانِيَةٌ (Tsamaniyatun = 8), karena خَمْسَةٌ (5) ditambah ثَلَاثَةٌ (3) sama dengan 8."
+        },
+        {
+          "q": "Perhatikan gambar di kelas. Profesi seseorang yang mengajar murid di sekolah disebut ....",
+          "options": [
+            "طَبِيبٌ",
+            "فَلَّاحٌ",
+            "مُدَرِّسٌ"
+          ],
+          "answer": 2,
+          "hint": "C. مُدَرِّسٌ",
+          "explanation": "Jawaban yang tepat adalah مُدَرِّسٌ (Mudarrisun) yang artinya guru.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGRkYzRTAiLz4KICA8cmVjdCB4PSIzNSIgeT0iMzAiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTI1IiByeD0iOCIgZmlsbD0iIzJFN0QzMiIgc3Ryb2tlPSIjNkQ0QzQxIiBzdHJva2Utd2lkdGg9IjYiLz4KICA8dGV4dCB4PSIxNDAiIHk9Ijk4IiBmb250LXNpemU9IjI2IiBmaWxsPSIjRkZGRkZGIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KfZjtmE2LPZjtmR2YTZjtin2YXZjyDYudmO2YTZjtmK2ZLZg9mP2YXZkjwvdGV4dD4KICA8IS0tIEd1cnUgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzA1LDEzNSkiPgogICAgPHJlY3QgeD0iLTIwIiB5PSIwIiB3aWR0aD0iNDAiIGhlaWdodD0iNjUiIHJ4PSIxMCIgZmlsbD0iIzVENDAzNyIvPgogICAgPHBvbHlnb24gcG9pbnRzPSItNiwwIDYsMCAwLDI1IiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8cmVjdCB4PSItMTQiIHk9IjYzIiB3aWR0aD0iMTEiIGhlaWdodD0iNDIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxyZWN0IHg9IjMiIHk9IjYzIiB3aWR0aD0iMTEiIGhlaWdodD0iNDIiIGZpbGw9IiMyNjMyMzgiLz4KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSItMTgiIHI9IjE4IiBmaWxsPSIjRjZDOUEwIi8+CiAgICA8cmVjdCB4PSItMTYiIHk9Ii0zNiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjEwIiByeD0iMyIgZmlsbD0iIzIxMjEyMSIvPgogICAgPGNpcmNsZSBjeD0iLTYiIGN5PSItMTYiIHI9IjIiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSI2IiBjeT0iLTE2IiByPSIyIiBmaWxsPSIjMjIyIi8+CiAgICA8cGF0aCBkPSJNLTUgLTggUTAgLTMgNSAtOCIgc3Ryb2tlPSIjMjIyIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPGxpbmUgeDE9Ii0yMiIgeTE9IjIyIiB4Mj0iLTY1IiB5Mj0iLTE1IiBzdHJva2U9IiM4RDZFNjMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9nPgogIDx0ZXh0IHg9IjIwMCIgeT0iMjcyIiBmb250LXNpemU9IjI2IiBmaWxsPSIjRTY1MTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiPtmF2Y/Yr9mO2LHZkNmR2LPZjDwvdGV4dD4KPC9zdmc+",
+          "imageAlt": "Seorang guru (مدرس) sedang mengajar di depan papan tulis"
+        },
+        {
+          "q": "Orang yang bekerja mengobati pasien di rumah sakit dalam bahasa Arab disebut ....",
+          "options": [
+            "طَبِيبٌ",
+            "شُرْطِيٌّ",
+            "تَاجِرٌ"
+          ],
+          "answer": 0,
+          "hint": "A. طَبِيبٌ",
+          "explanation": "Jawaban yang tepat adalah طَبِيبٌ (Thabibun) yang artinya dokter. شُرْطِيٌّ artinya polisi dan تَاجِرٌ artinya pedagang."
+        },
+        {
+          "q": "Arti dari kata فَلَّاحٌ adalah ....",
+          "options": [
+            "Nelayan",
+            "Petani",
+            "Tentara"
+          ],
+          "answer": 1,
+          "hint": "B. Petani",
+          "explanation": "Jawaban yang tepat adalah Petani. فَلَّاحٌ (Fallahun) artinya petani."
+        },
+        {
+          "q": "Perhatikan gambar buah-buahan. Bahasa Arab dari buah pisang adalah ....",
+          "options": [
+            "تُفَّاحٌ",
+            "بُرْتُقَالٌ",
+            "مَوْزٌ"
+          ],
+          "answer": 2,
+          "hint": "C. مَوْزٌ",
+          "explanation": "Jawaban yang tepat adalah مَوْزٌ (Mauzun) yang artinya pisang. تُفَّاحٌ artinya apel dan بُرْتُقَالٌ artinya jeruk.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNGMUY4RTkiLz4KICA8cmVjdCB5PSIyMTUiIHdpZHRoPSI0MDAiIGhlaWdodD0iODUiIGZpbGw9IiNEN0NDQzgiLz4KICA8IS0tIEFwZWwgLS0+CiAgPGNpcmNsZSBjeD0iMTA1IiBjeT0iMTY1IiByPSIzOCIgZmlsbD0iI0U1MzkzNSIvPgogIDxyZWN0IHg9IjEwMiIgeT0iMTE0IiB3aWR0aD0iNiIgaGVpZ2h0PSIxNiIgZmlsbD0iIzVENDAzNyIvPgogIDxlbGxpcHNlIGN4PSIxMTgiIGN5PSIxMTgiIHJ4PSIxMiIgcnk9IjYiIGZpbGw9IiM0M0EwNDciIHRyYW5zZm9ybT0icm90YXRlKC0yMCAxMTggMTE4KSIvPgogIDx0ZXh0IHg9IjEwNSIgeT0iMjU1IiBmb250LXNpemU9IjIyIiBmaWxsPSIjMjEyMTIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iTm90byBOYXNraCBBcmFiaWMsIEFtaXJpLCBBcmlhbCwgc2Fucy1zZXJpZiI+2KrZj9mB2Y7Zkdin2K3ZjDwvdGV4dD4KICA8IS0tIEplcnVrIC0tPgogIDxjaXJjbGUgY3g9IjIwNSIgY3k9IjE2OCIgcj0iMzUiIGZpbGw9IiNGQjhDMDAiLz4KICA8Y2lyY2xlIGN4PSIyMDUiIGN5PSIxMzMiIHI9IjQiIGZpbGw9IiMyRTdEMzIiLz4KICA8dGV4dCB4PSIyMDUiIHk9IjI1NSIgZm9udC1zaXplPSIyMiIgZmlsbD0iIzIxMjEyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtio2Y/YsdmS2KrZj9mC2Y7Yp9mE2Yw8L3RleHQ+CiAgPCEtLSBQaXNhbmcgLS0+CiAgPHBhdGggZD0iTTI3NSAxODUgUTMxNSAyMDUgMzQ1IDE0MCBRMzI1IDE3NSAyNzUgMTg1IFoiIGZpbGw9IiNGREQ4MzUiIHN0cm9rZT0iI0Y5QTgyNSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTI3MCAxNzUgUTMwNSAxOTAgMzMwIDEzMCBRMzEyIDE2MiAyNzAgMTc1IFoiIGZpbGw9IiNGRkVFNTgiIHN0cm9rZT0iI0Y5QTgyNSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMzEwIiB5PSIyNTUiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiMyMTIxMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJOb3RvIE5hc2toIEFyYWJpYywgQW1pcmksIEFyaWFsLCBzYW5zLXNlcmlmIj7ZhdmO2YjZktiy2Yw8L3RleHQ+Cjwvc3ZnPg==",
+          "imageAlt": "Tiga buah: apel (تفاح), jeruk (برتقال), dan pisang (موز)"
+        },
+        {
+          "q": "Buah semangka dalam bahasa Arab disebut ....",
+          "options": [
+            "بِطِّيخٌ",
+            "عِنَبٌ",
+            "تَمْرٌ"
+          ],
+          "answer": 0,
+          "hint": "A. بِطِّيخٌ",
+          "explanation": "Jawaban yang tepat adalah بِطِّيخٌ (Biththikhun) yang artinya semangka. عِنَبٌ artinya anggur dan تَمْرٌ artinya kurma."
+        },
+        {
+          "q": "Perhatikan gambar jam dinding. Pukul 03.00 tepat dalam bahasa Arab adalah ....",
+          "options": [
+            "اَلسَّاعَةُ الْوَاحِدَةُ تَمَامًا",
+            "اَلسَّاعَةُ الثَّالِثَةُ تَمَامًا",
+            "اَلسَّاعَةُ الْخَامِسَةُ تَمَامًا"
+          ],
+          "answer": 1,
+          "hint": "B. اَلسَّاعَةُ الثَّالِثَةُ تَمَامًا",
+          "explanation": "Jawaban yang tepat adalah اَلسَّاعَةُ الثَّالِثَةُ تَمَامًا (As-sa'atuts tsalitsatu tamaman) yang artinya jam tiga tepat.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFREU3RjYiLz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNDUiIHI9Ijk1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiM1RTM1QjEiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxjaXJjbGUgY3g9IjIwMCIgY3k9IjE0NSIgcj0iNiIgZmlsbD0iIzMxMUI5MiIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iNzQiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMzMTFCOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiPjEyPC90ZXh0PgogIDx0ZXh0IHg9IjI3NSIgeT0iMTUyIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMzExQjkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PgogIDx0ZXh0IHg9IjIwMCIgeT0iMjI2IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMzExQjkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj42PC90ZXh0PgogIDx0ZXh0IHg9IjEyNSIgeT0iMTUyIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMzExQjkyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIj45PC90ZXh0PgogIDwhLS0gSmFydW0gcGFuamFuZyBrZSAxMiAtLT4KICA8bGluZSB4MT0iMjAwIiB5MT0iMTQ1IiB4Mj0iMjAwIiB5Mj0iODIiIHN0cm9rZT0iIzFFODhFNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8IS0tIEphcnVtIHBlbmRlayBrZSAzIC0tPgogIDxsaW5lIHgxPSIyMDAiIHkxPSIxNDUiIHgyPSIyNTIiIHkyPSIxNDUiIHN0cm9rZT0iI0U1MzkzNSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjI3NSIgZm9udC1zaXplPSIyMiIgZmlsbD0iIzMxMUI5MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj7Yp9mO2YTYs9mO2ZHYp9i52Y7YqdmPINin2YTYq9mO2ZHYp9mE2ZDYq9mO2KnZjyDYqtmO2YXZjtin2YXZi9inPC90ZXh0Pgo8L3N2Zz4=",
+          "imageAlt": "Jam dinding menunjukkan pukul 3 tepat"
+        },
+        {
+          "q": "Hari setelah hari Ahad (الأَحَدُ) adalah hari Senin, yang dalam bahasa Arab disebut ....",
+          "options": [
+            "الثُّلَاثَاءُ",
+            "الأَرْبِعَاءُ",
+            "الإِثْنَيْنِ"
+          ],
+          "answer": 2,
+          "hint": "C. الإِثْنَيْنِ",
+          "explanation": "Jawaban yang tepat adalah الإِثْنَيْنِ (Al-Itsnaini) yang artinya hari Senin."
+        },
+        {
+          "q": "Perhatikan cara menyambung huruf hijaiyah pada gambar. Huruf كَ - تَ - بَ jika disambung menjadi ....",
+          "options": [
+            "كَتَبَ",
+            "كَبَتَ",
+            "بَتَكَ"
+          ],
+          "answer": 0,
+          "hint": "A. كَتَبَ",
+          "explanation": "Jawaban yang tepat adalah كَتَبَ (Kataba). Ketiga huruf tersebut dapat disambung dengan huruf sesudahnya.",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSIzMDAiIGZpbGw9IiNFOEVBRjYiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjQ1IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMUEyMzdFIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIj5NZW55YW1idW5nIEh1cnVmIEhpamFpeWFoPC90ZXh0PgogIDxyZWN0IHg9IjQ1IiB5PSI3NSIgd2lkdGg9Ijc1IiBoZWlnaHQ9Ijc1IiByeD0iMTIiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzM5NDlBQiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iODIiIHk9IjEyOCIgZm9udC1zaXplPSI0NiIgZmlsbD0iIzIxMjEyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtio2Y48L3RleHQ+CiAgPHRleHQgeD0iMTQwIiB5PSIxMjQiIGZvbnQtc2l6ZT0iMzAiIGZpbGw9IiMzOTQ5QUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCI+KzwvdGV4dD4KICA8cmVjdCB4PSIxNjIiIHk9Ijc1IiB3aWR0aD0iNzUiIGhlaWdodD0iNzUiIHJ4PSIxMiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMzk0OUFCIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjEyOCIgZm9udC1zaXplPSI0NiIgZmlsbD0iIzIxMjEyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtiq2Y48L3RleHQ+CiAgPHRleHQgeD0iMjU4IiB5PSIxMjQiIGZvbnQtc2l6ZT0iMzAiIGZpbGw9IiMzOTQ5QUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCI+KzwvdGV4dD4KICA8cmVjdCB4PSIyODAiIHk9Ijc1IiB3aWR0aD0iNzUiIGhlaWdodD0iNzUiIHJ4PSIxMiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMzk0OUFCIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSIzMTciIHk9IjEyOCIgZm9udC1zaXplPSI0NiIgZmlsbD0iIzIxMjEyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtmD2Y48L3RleHQ+CiAgPHRleHQgeD0iMjAwIiB5PSIxOTAiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiMzOTQ5QUIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCI+4qyHPC90ZXh0PgogIDxyZWN0IHg9IjExNSIgeT0iMjA1IiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjcwIiByeD0iMTQiIGZpbGw9IiMzOTQ5QUIiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjI1NSIgZm9udC1zaXplPSI0OCIgZmlsbD0iI0ZGRkZGRiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ik5vdG8gTmFza2ggQXJhYmljLCBBbWlyaSwgQXJpYWwsIHNhbnMtc2VyaWYiPtmD2Y7YqtmO2KjZjjwvdGV4dD4KPC9zdmc+",
+          "imageAlt": "Proses menyambung huruf hijaiyah كَ + تَ + بَ menjadi كَتَبَ"
+        },
+        {
+          "q": "Di antara huruf hijaiyah berikut, huruf yang tidak dapat disambung dengan huruf sesudahnya adalah ....",
+          "options": [
+            "ب",
+            "د",
+            "س"
+          ],
+          "answer": 1,
+          "hint": "B. د",
+          "explanation": "Jawaban yang tepat adalah د (Dal). Huruf د termasuk huruf yang hanya bisa disambung dengan huruf sebelumnya, tidak bisa disambung dengan huruf sesudahnya."
+        },
+        {
+          "q": "Tempat beribadah umat Islam yang dalam bahasa Arab disebut مَسْجِدٌ memiliki arti ....",
+          "options": [
+            "Sekolah",
+            "Rumah",
+            "Masjid"
+          ],
+          "answer": 2,
+          "hint": "C. Masjid",
+          "explanation": "Jawaban yang tepat adalah Masjid. مَسْجِدٌ (Masjidun) artinya masjid."
+        }
+      ],
+      "fill": []
     },
     {
       "id": "akidah-akhlak",
